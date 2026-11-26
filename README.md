@@ -19,7 +19,7 @@ Vietnamese is added above every spoken line.
 | Zou | 1–10 |
 | Whole Cake Island | 1–39 |
 | Reverie | 1–3 |
-| Wano (Extended Cut) | 1–62 |
+| Wano (Extended Cut) | 1–63 |
 | End of Wano | 4 (Final Curtain) |
 
 The Vietnamese is translated by AI (Claude), following a shared
