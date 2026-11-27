@@ -1,23 +1,53 @@
 ---
 name: translate-arc
-description: Translate a One Pace arc's English subtitles to Vietnamese and build the dual subs, using as little usage as possible. Use when the user asks to do a new arc or episodes, e.g. "/translate-arc Wano 1-30".
+description: Translate a One Pace arc's English subtitles to Vietnamese and build the dual subs, using as little usage as possible. Use when the user asks to do a new arc or episodes, e.g. "/translate-arc Wano 1-30" or "/translate-arc Onigashima 30-45 D:\Videos\Onigashima".
 ---
 
 # Translate an arc (low-usage procedure)
 
-Arguments: arc name as in One Pace file names (e.g. `Wano`) and an episode range.
+Arguments: arc name as in the video file names (e.g. `Wano`, `Onigashima`), an episode range, and the video folder if the videos are on this machine.
 
-1. Export: `python dualsub.py export <range> --arc <Arc>` from the project folder. If the user's videos are on this machine, add `--video-dir <folder>` so the English comes from the videos themselves (the repo's wording can differ from a release). Note the line count per episode from the output; don't read the .en.txt files yourself.
+Work from the project folder. Keep your own context small: never read whole .en.txt/.vi.txt files or crop sheets you don't need.
 
-2. Translate with helpers. Spawn them in ONE message, all with `model: "sonnet"`, about 3 episodes (~1,100 lines) each. Batching keeps overhead down: every helper pays to read the glossary and system prompt. Use this prompt, filling in ARC and EPISODES:
+## 0. Where does the English come from?
 
-   > Translate One Pace English subtitles to natural, spoken Vietnamese (viewer hears Japanese audio). Folder: C:\Users\isaac\OneDrive\Dokumenter\Projects\onepace-dualsubs. Read glossary.md once and follow its terms and pronoun rules. For each episode NN in EPISODES: read `work\ARC\NN.en.txt` once, then write `work\ARC\NN.vi.txt` with the Write tool: same line numbers, format `N|text`, one line per input line, no `|` inside text, keep `--`, `...` and the honorifics. Write each file once; do not read it back, do not run any commands. Reply with at most 8 lines: only new recurring terms as `English = Vietnamese`, or "done".
+Check one video in the folder: `python dualsub.py transcribe` is only for videos **with the English burned into the picture and no subtitles anywhere** (no subtitle track, and One Pace's subtitle repo doesn't have the episodes; e.g. the Onigashima release by HatSubs). For normal One Pace videos skip to step 1.
 
-3. Validate everything in one command: `python dualsub.py build <range> --arc <Arc>`. Any `!` line means missing lines: send only those line numbers back to that helper (SendMessage), don't redo the episode.
+### Burned-in videos: read the English off the video (cheap)
 
-4. Consistency pass: collect the new terms from the helpers' replies. Where two helpers translated the same term differently, pick one, fix it with a single regex script over `work\<Arc>\*.vi.txt`, and add it to glossary.md under a section for this arc.
+a. `python dualsub.py transcribe <range> --arc <Arc> --video-dir "<folder>"` — about 2 minutes per episode, no Claude usage. If it says packages are missing: `python -m pip install -r requirements.txt`. Episodes already transcribed are left as is.
 
-Don't read whole translated files to review them; spot-check 10-20 lines with a script if needed.
+b. For each episode it lists the lines whose reading looks doubtful in `english/<Arc>/check/NN.txt` (`N|text`) with a numbered picture `NN.png` (`NN-2.png`, ...). Look at the pictures (that's the only image reading needed) and edit the .txt so each listed line has the text shown on screen. Write `N|-` to delete a line: opening/ending song lyrics, credits ("Edited by", "Subtitles by"), and pictures with no subtitle in them. Lines already right can stay as they are.
+
+c. Song lyrics usually aren't flagged, so also print the first ~40 and last ~15 lines' text (`grep "^Dialogue" work/<Arc>/NN.en.ass | cut -d, -f2,10- | nl`) and add `N|-` for every opening/ending lyric line (they come in a block in the first 90 seconds, in a different font). The user doesn't want songs, signs or captions translated.
+
+d. `python dualsub.py transcribe <range> --arc <Arc> --apply` writes the corrections into `work/<Arc>/NN.en.ass` (kept in git).
+
+## 1. Export
+
+`python dualsub.py export <range> --arc <Arc>`. For normal One Pace videos on this machine add `--video-dir "<folder>"` so the English comes from the videos themselves (the repo's wording can differ from a release). Note the line count per episode from the output.
+
+## 2. Translate with helpers
+
+Spawn them in ONE message, all with `model: "sonnet"`, about 3 episodes (~1,000 lines) each. Batching keeps overhead down: every helper pays to read the glossary and system prompt. Use this prompt, filling in PROJECT, ARC and EPISODES:
+
+> Translate One Pace English subtitles to natural, spoken Vietnamese (viewer hears Japanese audio). Folder: PROJECT. Read glossary.md once and follow its terms and pronoun rules. For each episode NN in EPISODES: read `work\ARC\NN.en.txt` once, then write `work\ARC\NN.vi.txt` with the Write tool: same line numbers, format `N|text`, one line per input line, no `|` inside text, keep `--`, `...` and the honorifics. Write each file once; do not read it back, do not run any commands. Reply with at most 8 lines: only new recurring terms as `English = Vietnamese`, or "done".
+
+PROJECT is the full path of this project folder on this machine.
+
+## 3. Validate
+
+One command: `python dualsub.py build <range> --arc <Arc>`. Any `!` line means missing lines: send only those line numbers back to that helper (SendMessage), don't redo the episode.
+
+## 4. Consistency pass
+
+Collect the new terms from the helpers' replies. Where two helpers, or a helper and earlier episodes of the arc, translated the same term differently (grep `work\<Arc>\*.vi.txt`), pick the one already used, fix it with a single regex script, and add it to glossary.md under a section for this arc.
+
+Spot-check 10-20 lines with a script if needed; don't read whole translated files.
+
+## 5. Videos
+
+If the videos are on this machine: `python dualsub.py mux <range> --video-dir "<folder>"`. They go into `<folder>\dual\` with a playlist and a "Continue <Arc>.bat".
 
 ## Lines without Vietnamese
-Combining matches lines worded differently in the user's video by timing, and prints how many. If many lines still show "! N lines have no Vietnamese", the video's English is genuinely different (new lines); ask the user whether that's acceptable before re-translating anything.
+Combining matches lines worded differently in the user's video by timing, and prints how many. A few English-only lines per episode (sound effects, captions, songs) are fine and wanted. If many lines show "! N lines have no Vietnamese", ask the user before re-translating anything.

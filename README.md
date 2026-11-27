@@ -20,6 +20,7 @@ Vietnamese is added above every spoken line.
 | Whole Cake Island | 1–39 |
 | Reverie | 1–3 |
 | Wano (Extended Cut) | 1–63 |
+| Onigashima (HatSubs) | 30 |
 | End of Wano | 4 (Final Curtain) |
 
 The Vietnamese is translated by AI (Claude), following a shared
@@ -92,6 +93,22 @@ pack) have the English burned into the picture instead of as a subtitle track.
 placed just above the burned-in English, and the English for translating comes from
 the matching episode in One Pace's subtitle repository (the Extended Cut version for
 Extended Cut episodes).
+
+### Burned-in English that isn't in One Pace's subtitle repo
+
+Some releases (like the Onigashima episodes, subtitled by HatSubs) have the English burned in
+and no subtitle file anywhere. Then the English is read off the video itself:
+
+```
+python -m pip install -r requirements.txt          (once)
+python dualsub.py transcribe 30-45 --video-dir "D:\Videos\Onigashima"
+```
+
+It times every line and reads it with Windows' built-in text recognition, about 2 minutes per
+episode. Lines it isn't sure of are listed in `english/<Arc>/check/NN.txt` with a picture
+`NN.png`; correct them there (`N|-` deletes a line, e.g. song lyrics), then run
+`python dualsub.py transcribe 30-45 --arc Onigashima --apply`. `/translate-arc` in Claude Code
+does all of this for you.
 
 ## Regular anime episodes
 

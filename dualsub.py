@@ -580,6 +580,10 @@ def export(arc, ep, src, args):
     else:
         lines = src.read_text(encoding="utf-8-sig").splitlines()
     items = translatable(lines)
+    unchecked = sum(text == "#CHECK" for _, text in items)
+    if unchecked:
+        print(f"  ! {arc} {ep:02d}: {unchecked} lines still read #CHECK in {src.name}: fix or delete them first")
+        return
     (WORK / arc).mkdir(parents=True, exist_ok=True)
     out = WORK / arc / f"{ep:02d}.en.txt"
     if out.with_name(f"{ep:02d}.vi.txt").exists():
@@ -1064,12 +1068,52 @@ def detect_arc(video_dir):
     for arc in arcs:
         if any(arc.lower() in name.lower() for name in names):
             return arc
+    # A new arc: the name before the episode number, as in "[1015-1017] Onigashima 30 - This is Otama!!.mp4".
+    for v in video_dir.iterdir():
+        m = re.search(r"\] ?([A-Za-z][A-Za-z' ]*?) 0*\d+(?: \[| - |\.)", v.name)
+        if v.suffix.lower() in (".mkv", ".mp4") and m:
+            return m.group(1).strip()
     return None
+
+
+def transcribe_videos(arc, spec, video_dir, apply=False):
+    """English for burned-in videos without subtitles anywhere: read off the video (see transcribe.py).
+    With apply, the corrected check lists (english/<arc>/check/NN.txt) are written back instead."""
+    import transcribe
+    videos = transcribe.episodes_in(video_dir, arc) if video_dir else {}
+    every = spec.strip().lower() in ("", "all")
+    if apply and every:
+        wanted = sorted(int(f.stem) for f in (ENGLISH / arc / "check").glob("[0-9]*.txt") if f.stem.isdigit())
+    else:
+        wanted = sorted(videos) if every else parse_episodes(spec, arc)
+    marker = WORK / arc / "hardsub"
+    marker.parent.mkdir(parents=True, exist_ok=True)
+    if not marker.exists():
+        marker.write_text("This arc's videos have the English burned in: the English is read off the videos "
+                          "(work/<arc>/NN.en.ass) and the subtitles show Vietnamese only.\n", encoding="utf-8")
+    for ep in wanted:
+        out = WORK / arc / f"{ep:02d}.en.ass"
+        listing = ENGLISH / arc / "check" / f"{ep:02d}.txt"
+        if apply:
+            if out.exists() and listing.exists():
+                changed, deleted = transcribe.apply(out, listing)
+                print(f"  {arc} {ep:02d}: {changed} lines corrected, {deleted} deleted")
+            continue
+        if ep not in videos:
+            print(f"  ! no video for {arc} {ep:02d} in {video_dir}")
+            continue
+        if out.exists():
+            print(f"  {arc} {ep:02d}: already transcribed ({out.name}), left as is")
+            continue
+        print(f"{arc} {ep:02d}: reading the English off {videos[ep].name} (a minute or two)...", flush=True)
+        lines, doubtful = transcribe.transcribe(videos[ep], out, ENGLISH / arc / "check", ep)
+        print(f"  -> {out.relative_to(HERE)}: {lines} lines" + (
+            f", {doubtful} to check: english/{arc}/check/{ep:02d}.png and {ep:02d}.txt" if doubtful else ""))
 
 
 def main():
     p = argparse.ArgumentParser(description="English + Vietnamese dual subs for One Pace.")
-    p.add_argument("command", choices=["export", "build", "mux"])
+    p.add_argument("command", choices=["transcribe", "export", "build", "mux"])
     p.add_argument("episodes", nargs="?", default="all", help="e.g. 16, 1-48 or 3,5,7; default: all translated")
     p.add_argument("--arc", help="arc name as in One Pace's file names; with --video-dir it's found automatically")
     p.add_argument("--video-dir", type=Path, help="folder with the videos; output is saved next to the matching one")
@@ -1080,10 +1124,12 @@ def main():
                    "ones like Wano (default 48; 40 when the English is burned in; English is 55)")
     p.add_argument("--keep-songs", action="store_true",
                    help="regular anime episodes: keep the opening and ending in the videos (cut by default)")
+    p.add_argument("--apply", action="store_true",
+                   help="transcribe: write the corrected check lists (english/<arc>/check/NN.txt) into the English")
     args = p.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
-    if args.command == "mux" and not args.video_dir:
-        p.error("mux needs --video-dir")
+    if (args.command == "mux" or args.command == "transcribe" and not args.apply) and not args.video_dir:
+        p.error(f"{args.command} needs --video-dir")
     if args.video_dir and not args.video_dir.is_dir():
         p.error(f"folder not found: {args.video_dir}")
     if not args.arc:
@@ -1093,6 +1139,9 @@ def main():
             p.error(f"couldn't tell which arc this is; put the arc name in the folder name "
                     f"or pass --arc. Translated arcs: {arcs}")
         print(f"Arc: {args.arc}")
+    if args.command == "transcribe":
+        transcribe_videos(args.arc, args.episodes, args.video_dir, args.apply)
+        return
 
     # With "all", episodes missing from a partial download are skipped without a warning.
     args.all_episodes = args.episodes.strip().lower() in ("", "all")

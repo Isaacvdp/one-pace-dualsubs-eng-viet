@@ -206,3 +206,14 @@ Keep lines short like subtitles. Keep Japanese honorifics the English subs keep
 - Lucci, CP0: ta/ngươi. Kaku to Zoro: tôi/cậu.
 - Buggy: ta/các ngươi, blustering; his crew calls him "Đội trưởng Buggy".
 - Opening and ending lyrics aren't translated (they're cut out of the videos). The next-episode narration and other repeated lines are translated once and reused by later episodes.
+
+## Onigashima (HatSubs release, English read off the video)
+| English | Vietnamese |
+|---|---|
+| Flying Six | Tobiroppo |
+| Gifters / Gifters Elite Corps | Gifters / Đội Tinh Nhuệ Gifters |
+| Klima Takt / Weather Egg | Klima Takt / Weather Egg (keep) |
+| Kibi Dango | Kibi Dango |
+| tanuki (Queen and others calling Chopper) | tanuki |
+
+- Yamato to Kaido: con/cha; Kaido to Yamato: ta/con.

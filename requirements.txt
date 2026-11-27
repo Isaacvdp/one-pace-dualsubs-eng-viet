@@ -1,0 +1,11 @@
+# Only needed to read burned-in English off videos (python dualsub.py transcribe).
+# Install once: python -m pip install -r requirements.txt
+opencv-python
+numpy
+winrt-runtime
+winrt-Windows.Foundation
+winrt-Windows.Foundation.Collections
+winrt-Windows.Globalization
+winrt-Windows.Graphics.Imaging
+winrt-Windows.Media.Ocr
+winrt-Windows.Storage.Streams
