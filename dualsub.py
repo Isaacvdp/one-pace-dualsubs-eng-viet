@@ -9,6 +9,7 @@ typesetting) and puts the Vietnamese translation above every spoken line.
     python dualsub.py build 1-30 --arc Wano     # just the .ass files, into out/<arc>/
 """
 import argparse
+import collections
 import difflib
 import json
 import re
@@ -208,6 +209,34 @@ def vi_style_line(font, size, scale=1.0, margin=120):
     m = round(margin * scale)
     return (f"Style: {VI_STYLE},{font},{round(size * scale)},&H00A0F0FF,&H000000FF,&H00000000,&H78000000,"
             f"0,0,0,0,100,100,0,0,1,{r(2.2)},{r(0.6)},2,{m},{m},{round(18 * scale)},1")
+
+
+def one_pace_english(lines):
+    """Regular anime releases: draw their English dialogue the way One Pace does (Impress BT, the
+    "Main" style's size, outline and shadow), keeping each style's position and italics.
+    Signs and other typesetting styles are left alone."""
+    scale = canvas_scale(lines)
+    styles = {f[0]: f for l in lines if l.startswith("Style:") for f in [[x.strip() for x in l[6:].split(",")]]}
+    uses = collections.Counter(split_dialogue(l)[3].strip() for l in lines if l.startswith("Dialogue: "))
+    main = next((s for s, _ in uses.most_common() if s in styles), None)
+    if not main:
+        return lines
+    dialogue_font = styles[main][1]   # e.g. Crunchyroll's Roboto Medium: Default, On Top, Italics, DefaultLow
+    r = lambda v: f"{v * scale:g}"
+    m = round(120 * scale)
+    out = []
+    for line in lines:
+        if line.startswith("Style:"):
+            f = [x.strip() for x in line[6:].split(",")]
+            if f[1] == dialogue_font and f[18] in ("2", "8"):
+                f[1], f[2] = "Impress BT", r(55)
+                f[3], f[5], f[6] = "&H00FFFFFF", "&H00000000", "&H78000000"
+                f[7] = "0"
+                f[16], f[17] = r(2.5), r(2.5)
+                f[19], f[20], f[21] = str(m), str(m), str(round(18 * scale))
+                line = "Style: " + ",".join(f)
+        out.append(line)
+    return out
 
 
 def play_res(lines):
@@ -646,6 +675,8 @@ def build(arc, ep, src, args, out=None, reference=None, video=None):
         print(f"  ! {arc} {ep:02d} isn't translated yet, skipped")
         return None
     lines = src.read_text(encoding="utf-8-sig").splitlines()
+    if getattr(args, "anime", False) and not args.anime_font:
+        lines = one_pace_english(lines)
     items = translatable(lines)
     ref = timed_lines(reference, found) if reference else []
     ref_starts = {}
@@ -981,7 +1012,8 @@ def mux(arc, ep, src, args):
     cmd += [str(video),
             "--language", "0:vi", "--track-name", "0:Tiếng Việt + English",
             "--default-track-flag", "0:yes", str(ass)]
-    if not info.get("attachments"):  # mkv releases bring their own fonts
+    # One Pace's mkvs bring their own fonts; mp4s and anime releases (restyled to Impress BT) don't.
+    if not info.get("attachments") or args.anime and not args.anime_font:
         for font in dialogue_fonts():
             cmd += ["--attachment-mime-type", "font/ttf", "--attach-file", str(font)]
     cmd += ["--track-order", ",".join([f"0:{t}" for t in others] + ["1:0"] + [f"0:{t}" for t in subs])]
@@ -1124,6 +1156,8 @@ def main():
                    "ones like Wano (default 48; 40 when the English is burned in; English is 55)")
     p.add_argument("--keep-songs", action="store_true",
                    help="regular anime episodes: keep the opening and ending in the videos (cut by default)")
+    p.add_argument("--anime-font", action="store_true",
+                   help="regular anime episodes: keep the release's own English font instead of One Pace's")
     p.add_argument("--apply", action="store_true",
                    help="transcribe: write the corrected check lists (english/<arc>/check/NN.txt) into the English")
     args = p.parse_args()

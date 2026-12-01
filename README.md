@@ -119,7 +119,9 @@ notices this by itself. Episodes keep the anime's numbers (`Egghead 1086.mkv`), 
 opening and ending songs are cut out of the new videos, so each episode goes straight
 from the recap to the story and from "To Be Continued" to the next-episode preview.
 It finds the songs by comparing the picture with other episodes, so keep the whole arc
-in one folder. To keep the songs in:
+in one folder.
+The anime's English is shown in One Pace's font and size, like the other arcs
+(add `--anime-font` to keep the release's own font). To keep the songs in:
 
 ```
 python dualsub.py mux --video-dir "D:\Anime\Egghead" --keep-songs
