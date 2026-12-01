@@ -22,6 +22,7 @@ Vietnamese is added above every spoken line.
 | Wano (Extended Cut) | 1–63 |
 | Onigashima (HatSubs) | 30 |
 | End of Wano | 4 (Final Curtain) |
+| Egghead (regular anime episodes) | 1086–1155 |
 
 The Vietnamese is translated by AI (Claude), following a shared
 [glossary](glossary.md) so names, terms and pronouns stay consistent.
