@@ -1,0 +1,349 @@
+1|You almost stepped on us, man!
+2|My bad, my bad!
+3|My...
+4|You've certainly grown...
+5|I'm not letting you take Apple Gramps.
+6|I'd appreciate it if you'd just...
+7|let me do my job, please.
+8|No can do!
+9|Whoa, now...
+10|Here we go!
+11|Go easy on me...
+12|if you wouldn't mind!
+13|Look at him go!
+14|We gotta run before it's too late!
+15|Yeah, while Luffy is keeping Kizaru busy!
+16|We'll have to be careful carrying Robin!
+17|Where are you going, Atlas?!
+18|I'm going down there to take back control of the pacifista!
+19|Otherwise...
+20|as soon as the barrier goes down...
+21|they'll blast us with their lasers!
+22|What a capital idea!
+23|Vegapunk's the highest authority on this here island!
+24|And whoever controls the pacifista wins!
+25|Damn right! I'm off!
+26|Wait, Atlas!
+27|Er, what I mean is...
+28|I... I'll go with you!
+29|– What?! – What?!
+30|There's no way you're going!
+31|Why not?
+32|This whole thing is happening because they're trying to kill you!
+33|Yes, but...
+34|Hey, Franky!
+35|Franky, can you hear me?!
+36|Yeah!
+37|It seems like Bonney is down there!
+38|She's alive?! That's great news!
+39|Kizaru kicked her hard—right into the barrier!
+40|He kicked her?!
+41|Aren't you a grown man?! How could you let her get kicked?!
+42|I get it, man! My bad!
+43|I'll go save her right now!
+44|You'd better!
+45|But there's still the barrier...
+46|That's it! I'm going too!
+47|What?
+48|Edison can deactivate the barrier.
+49|This is Sanji speaking!
+50|If you're gonna rescue Bonney, count me in!
+51|Vegapunk. We've picked up the luggage you mentioned.
+52|I'll head toward the rear exit!
+53|Let's all meet up there!
+54|Go, go, go!
+55|Oh, crap!
+56|What was that?
+57|Hey, you there!
+58|Get a move on! It's this way!
+59|Yes, sir!
+60|Guess I'm not safe here, either.
+61|Over here!
+62|What was that?!
+63|You little...
+64|Hey, stop!
+65|You're...
+66|Jewelry–
+67|Town central team! Give me a status report!
+68|W-Well...
+69|Why, you...!
+70|D-Dammit...
+71|Report!
+72|We've all been turned into children and seniors!
+73|Dammit!
+74|Stay away from the center of town!
+75|We believe the pirate Jewelry Bonney is there!
+76|She must be hiding somewhere! Be on guard!
+77|She'll manipulate your age!
+78|Where'd that blasted kid get off to?
+79|It's too heavy!
+80|She must be nearby!
+81|Find Bonney and take her out!
+82|Damn...
+83|Hey, over here!
+84|Sentomaru has been located!
+85|But...
+86|he's burned to a crisp.
+87|Sentomaru...
+88|S-Sentomaru!
+89|Bonney...
+90|Run...
+91|The Marines are coming...
+92|Sentomaru!
+93|What should I do?
+94|Was she there?
+95|No, sir!
+96|Go check that way!
+97|Yes, sir!
+98|Can I stay hidden until this all blows over?
+99|Hey!
+100|Get out here already!
+101|Let us do our job, Roronoa.
+102|Don't get in our way!
+103|It doesn't matter if you hide...
+104|It doesn't matter if you move around...
+105|I know exactly where you are...
+106|because you stink like an animal!
+107|You're really going at it!
+108|Zoro! Want a hand?
+109|I'm just... fine!
+110|Just focus on Kizaru!
+111|If this is the best you can do,
+112|don't expect to get another shot at facing our captain.
+113|Whatever you say.
+114|You're still an Emperor's right-hand man.
+115|You're well worth killing on your own.
+116|Seems like...
+117|I'm falling toward the ocean.
+118|What the?!
+119|– Sacred Murakumo Sword. – Sacred Murakumo Sword.
+120|Ouch! That smarts!
+121|Gum-Gum...
+122|Dawn...
+123|Whip!
+124|It didn't work!
+125|Was it a holo-holo?!
+126|So shiny!
+127|It's so bright!
+128|Whoopsie!
+129|This again?
+130|Well, that's fine. A bigger target makes my job easier.
+131|Appreciate the help.
+132|Which one's real?!
+133|Just kidding!
+134|Tricked ya!
+135|Gum-Gum...
+136|Dawn...
+137|Stamp!
+138|Did I get the real one too?
+139|I'm the one who got tricked!
+140|Now, that's strange.
+141|Where did Vegapunk go?
+142|Could you tell me?
+143|L-Luffy!
+144|Apple Gramps!
+145|Wait! Let me in, Vegapunk!
+146|What's going on?!
+147|You seem pissed!
+148|You better keep your hands off her, you lousy Marines!
+149|I'm coming to save you, Bonney!
+150|How could I leave that innocent child to die?!
+151|Innocent child?
+152|Get in already!
+153|I'll let you ride with us! Just squeeze yourself in wherever!
+154|Squeeze myself in?
+155|What are you doing?! Stay in the lab!
+156|You're gonna get yourself killed!
+157|Where do you think you're going...
+158|Vegapunk?
+159|Crap, crap, crap! We gotta move, Stella!
+160|He's back already?!
+161|Stella?!
+162|Lilith!
+163|Use the General Franky to carry the ship!
+164|I'll catch this ride and meet you there!
+165|You got it!
+166|Edison! Now!
+167|Comin' right up!
+168|Frontier Dome,
+169|partially deactivatin'!
+170|Initiatin' reactivation!
+171|We're falling! We're falling!
+172|H-Hey, look!
+173|Wait a second...
+174|I-I thought so... That's...
+175|Dr. Vegapunk!
+176|This is the Fabriophase team on the island!
+177|I have a report!
+178|Dr. Vegapunk is descending from the Labophase!
+179|Prepare to attack! Aim!
+180|Attention, all pacifista!
+181|Vegapunk has new orders for you!
+182|Wipe out every Marine...
+183|on this entire island!
+184|Oh no...
+185|It's our turn now...
+186|Objective updated.
+187|Wipe out all Marines.
+188|Get away from the pacifista!
+189|Vegapunk must have overridden their orders!
+190|Shit! I can't believe we lost the pacifista!
+191|Damn you, Vegapunk!
+192|That's the stuff, pacifista!
+193|Keep givin' 'em hell!
+194|Looks like it worked!
+195|Yeah!
+196|Hey!
+197|How are we going straight down?!
+198|Shouldn't we be falling?!
+199|A property of island clouds is that they stick to each other.
+200|The tires on the Vegatank are made of island clouds, so it won't fall!
+201|But enough about that. Atlas! Locate Bonney!
+202|She must feel alone and scared!
+203|Bonney!
+204|Where are you?! Bonney!
+205|Bonney!
+206|Bonney...!
+207|I have to focus!
+208|Feel her essence!
+209|I have to give Bonney...
+210|my entire heart and soul!
+211|I got a ping on my lady-dar!
+212|I found her!
+213|Where is she?!
+214|All I see are Marines!
+215|Are you sure, Sanji?!
+216|Has my radar ever been wrong?!
+217|Well, no...
+218|Scientific or not... I'll trust you anyway!
+219|Appreciate that!
+220|Although, this tank...
+221|is too slow to keep up with my impatient heart!
+222|I'll be right there, Bonney!
+223|What a relief...
+224|The pacifista are on our side again.
+225|I finally found you!
+226|The pirate... Jewelry Bonney!
+227|How dare you do that to my men!
+228|Found her! She's over here!
+229|Near-Death Experience!
+230|Hey! What happened to you guys?!
+231|I saw the river Styx...
+232|Get back here, Bonney!
+233|You will not escape!
+234|What?!
+235|Why?!
+236|It might be just the one, but I can control it no matter what the authority hierarchy says!
+237|I command anything I ride!
+238|I'm a driver lady who ate the Ride-Ride Fruit!
+239|If I kill you, will it lift the curse you placed on our men?!
+240|Dad...
+241|Give them back their proper ages!
+242|Bonney, you need to pay attention!
+243|Black Leg!
+244|Y'know, I heard Kuma is your father.
+245|But you have to remember those aren't him! Or else you...
+246|Otter Hammer!
+247|They just keep coming!
+248|Guess we should run for it!
+249|Don't let them escape, pacifista!
+250|What?!
+251|Bonney!
+252|Sanji, Bonney! Get in!
+253|The pacifista are on our side now! Let's head back up!
+254|Shake it off already!
+255|Ouch!
+256|There's no use resisting!
+257|You don't stand a chance!
+258|This guy never learns.
+259|We have our own reasons for doing this too, you know.
+260|Don't care!
+261|This is the end of the line for you guys!
+262|You can bark all you want!
+263|Apologies, but if I spend all my time on you, I won't be able to complete my mission.
+264|That's the idea!
+265|My mission is to waste your time!
+266|What to do...?
+267|Hold it!
+268|What's the matter, Chopper?
+269|Well...
+270|I'm not sure what it is, but...
+271|What is this haunting presence?
+272|Stand down, pacifista.
+273|What?!
+274|The pacifista have stopped escorting us!
+275|Come on, pacifista!
+276|You're supposed to keep us safe!
+277|I gave you an order!
+278|What's up with this?!
+279|The only ones above us in the authority hierarchy...
+280|are...
+281|the Five Elders!
+282|Are we under attack?!
+283|A summoning circle?!
+284|What the hell?!
+285|Something's off! We need to get to higher ground!
+286|Right!
+287|Attention, all Marines on land!
+288|St. Saturn of the Five Elders will make landfall on Egghead shortly!
+289|No one below the rank of commodore is permitted to behold him!
+290|An Elder?!
+291|St. Saturn of the Five Elders will make landfall on Egghead shortly!
+292|What the hell is up with that explosion?!
+293|The Five Elders?! One of them came all the way to the island?!
+294|"Five Elders"?!
+295|Who the hell are they?!
+296|Only the highest authority in the world!
+297|What?!
+298|Something's coming out...!
+299|What is that?!
+300|It's a monster...!
+301|Don't say that!
+302|It has to be...
+303|The surface...
+304|It has been a while...
+305|Is that some kind of monster?!
+306|Look up!
+307|Swerve!
+308|Oops...
+309|That was close...
+310|Oh no! The island clouds...!
+311|Kizaru!
+312|Hold it right there, Kizaru!
+313|You have to be reaching your limit with that form by now...
+314|Please, Luffy!
+315|Do something!
+316|I'm on it–
+317|Gum-Gum...
+318|Star...
+319|Gun!
+320|Well now... this isn't good.
+321|Nika...
+322|Time's up...
+323|Are you okay, Vegapunk?!
+324|Not to worry, I'm alright.
+325|Atlas, are you hurt?!
+326|I'm fine!
+327|Are you St. Saturn?
+328|Indeed I am.
+329|I was certain we had killed you already, Vegapunk.
+330|I gave you an order, Vegapunk.
+331|Bonney!
+332|You are not to leave him an ounce of free will!
+333|But if I do that, then Kuma...
+334|St. Saturn!
+335|Below In the Fabriophase
+336|Below In the Fabriophase
+337|Labophase
+338|Labophase
+339|Off the Coast of Egghead
+340|Off the Coast of Egghead
+341|Vice Admiral Pomsky Marine Headquarters
+342|Vice Admiral Pomsky Marine Headquarters
+343|Vice Admiral Bluegrass Marine Headquarters
+344|Vice Admiral Bluegrass Marine Headquarters
+345|Labophase
+346|Labophase
+347|St. Jaygarcia Saturn Godhead of Science and Defense Five Elders, Highest Authority of the World Government
+348|St. Jaygarcia Saturn Godhead of Science and Defense Five Elders, Highest Authority of the World Government
+349|St. Jaygarcia Saturn Godhead of Science and Defense Five Elders, Highest Authority of the World Government

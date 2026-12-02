@@ -1,0 +1,516 @@
+1|Tiếc quá nhỉ!
+2|Lại là tao thắng!
+3|Bọn mày rảnh thật đấy.
+4|Giao chìa khóa phòng giam ra đây.
+5|Hả?
+6|Mày là cái quái gì vậy?
+7|Này.
+8|Ai cho phép lũ ngu chúng mày lên tiếng?
+9|Mày nói gì?!
+10|Cô gái này gan thật đấy.
+11|Hay là nói đơn giản "Im đi" cho dễ hiểu nhỉ?
+12|Quỳ xuống trước mặt ta.
+13|Negative...
+14|Hollow!
+15|Negative! Negative!
+16|Negative! Negative!
+17|Xin lỗi vì tôi hèn nhát hơn cả con bọ nước...
+18|Tôi muốn bỏ nghề hải tặc và sống nốt đời trong tù...
+19|Được rồi, xong rồi!
+20|Đi thôi, các cậu.
+21|Chỗ này vắng vẻ quá...
+22|Này! Cậu kia!
+23|Hả?
+24|Đau quá. Ui da, ui da...
+25|Này, cậu.
+26|Hả?
+27|Cậu là...
+28|Có phải cậu là Koby Anh Hùng không?!
+29|Tôi sẽ thả cậu ra, nên cậu phải thả ngài Moria ra khỏi phòng giam!
+30|Moria?
+31|Gecko Moria ở đây sao?
+32|Đúng vậy!
+33|Tính mạng ngài Moria đang gặp nguy hiểm!
+34|Thả ông ta ra...?
+35|Tin lớn đây!
+36|Đại úy Koby đã trốn thoát!
+37|Thật á?!
+38|Hắn trốn rồi nên không còn là phần thưởng của chuẩn tướng nữa, đúng không?!
+39|Bắt được hắn thì được bao nhiêu?!
+40|Thôi, không cần treo thưởng cho hắn đâu!
+41|Cross Guild sẽ trả thay chúng ta!
+42|Tao đã đặt cược hắn thắng rồi!
+43|Tiền thưởng sẽ khủng lắm đấy!
+44|Giết hắn thì được bao nhiêu?!
+45|Nghe này, bất ngờ lắm đấy!
+46|Hắn có tiền truy nã năm sao!
+47|Nghĩa là năm rương kho báu! Tổng cộng 500 triệu Beri!
+48|Truy nã năm sao á?!
+49|Thường thì đại úy chỉ đáng một sao thôi mà!
+50|Được rồi! Trúng độc đắc rồi!
+51|Cuộc săn bắt đầu!
+52|Tôi thấy nhột nhột bên trái ngực.
+53|Đó là chỗ giam nô lệ trước khi bán...
+54|Chúng đang vượt ngục sao?!
+55|Nô lệ trốn thoát rồi á?!
+56|Bọn tôi săn chúng được không, Pizarro?!
+57|Đừng có ngu!
+58|Bọn mày tham quá!
+59|Bắt hết chúng về đây!
+60|Đến Koby cũng không được giết...
+61|nếu không tao sẽ mách Teach!
+62|Sao ngọn núi lại biết nói thế...?
+63|Hắn biết chúng ta ở đây!
+64|Mau lên!
+65|Gì vậy?
+66|Chúng tôi hết đường rồi...
+67|Cứ chạy đi trước khi bọn tôi làm vướng chân các cậu.
+68|Đừng bỏ cuộc.
+69|Tôi sẽ dụ hết bọn chúng đi...
+70|nên hãy đảm bảo mọi người thoát được!
+71|Vậy thì...
+72|Hẹn gặp lại!
+73|Cảm ơn!
+74|Cảm ơn Đại úy Koby...
+75|Cậu là thánh nhân!
+76|Lẽ ra ngươi phải tự bắt chúng đi, Pizarro.
+77|Như tao nói, Teach sẽ nổi điên đấy.
+78|Tao cứ di chuyển là phá đồ thôi meo.
+79|Hả?
+80|Để tao thử một phát nhé?
+81|Vasco Shot... Mày định làm gì meo?
+82|Đốt cả thị trấn thì chúng đâu chạy được.
+83|Này, đừng làm thế! Cháy lớn lắm đấy meo!
+84|Teach sẽ nổi giận mất!
+85|Không sao. Cứ để tao lo.
+86|Thôi đi! Bọn này vừa sửa xong Cảng Đá mà!
+87|Hay là để Wolf làm?
+88|Wolf?
+89|Không đời nào meo!
+90|Thế thì mày phá luôn cả thị trấn cho rồi meo!
+91|Thấy hắn rồi!
+92|Chết tiệt! Chắc mình không chạy thoát nổi!
+93|Bằng cách nào đó...
+94|mình phải cầm chân chúng đến khi mọi người ra được biển!
+95|Koby Anh Hùng!
+96|Koby Anh Hùng, tôi muốn biến hòn đảo này...
+97|Đảo Hải Tặc này...
+98|thành một quốc gia chính thức!
+99|Một quốc gia trực thuộc Chính phủ Thế giới!
+100|Sẽ là Vương quốc Râu Đen...
+101|với tôi làm vua!
+102|Thấy sao?
+103|Đừng nói bậy nữa.
+104|Không thể nào được!
+105|Đó sẽ là một đất nước của tội phạm!
+106|Này, đừng giẫm lên giấc mơ của người khác!
+107|Tôi sẽ lấy cậu làm con tin để thương lượng với chúng.
+108|Nếu chính phủ hay Hải Quân nhượng bộ khủng bố thì tất cả chúng ta tiêu đời!
+109|Dù sao thì ông cũng phí công thôi.
+110|Vì...
+111|Tôi là thành viên của SWORD!
+112|SWORD?
+113|Cái quái gì thế?
+114|À, ra vậy...
+115|Hả?
+116|Chuyện này sẽ không êm đâu.
+117|Từ bỏ vụ trao đổi đi, Teach.
+118|Ý hắn là...
+119|hắn là Hải Quân nhưng cũng không phải.
+120|Hắn đã bỏ lý tưởng Hải Quân.
+121|SWORD là nhóm Hải Quân đã nộp đơn từ chức từ trước.
+122|Nghĩa là họ có thể đối đầu cả Tứ Hoàng mà không cần xin phép.
+123|Họ muốn hành động thế nào cũng được và phớt lờ mọi mệnh lệnh.
+124|Họ là những kẻ tự do.
+125|Đổi lại...
+126|Hải Quân hoàn toàn không chịu trách nhiệm về hành động của họ...
+127|và có thể sa thải họ bất cứ lúc nào.
+128|Ra thế!
+129|Vậy là có lũ ngốc bình thường ngồi chờ được cho phép,
+130|và có bọn mày, lao vào mà không nghĩ hai lần!
+131|Giờ thì hiểu rồi, tao thích phong cách của bọn mày!
+132|Nhưng mà...
+133|tao sẽ không đổi kế hoạch!
+134|Tao vẫn sẽ làm!
+135|Dù cậu thuộc SWORD,
+136|người dân vẫn gọi cậu là anh hùng.
+137|Không biết Hải Quân có thể bỏ rơi cậu thật không.
+138|Hỏi công chúng thử xem nhé?!
+139|Như vậy chính phủ sẽ không thể phủi tay được!
+140|Cho đến lúc đó, nhốt hắn lại!
+141|Tôi nóng lòng quá!
+142|Đừng để hắn trốn!
+143|Quay lại đây, Koby!
+144|Này!
+145|Tôi sẽ thả cậu ra, nên cậu phải thả ngài Moria ra khỏi phòng giam!
+146|Có thể tôi đã hợp tác với hải tặc...
+147|nhưng việc cần làm thì phải làm!
+148|Gì vậy?
+149|Có ba Hải Quân xuất hiện ở cảng!
+150|Gì? Hải Quân á?! Không thể nào!
+151|Nhanh lên!
+152|Họ mạnh lắm! Cẩn thận!
+153|Có ai đến cứu mình sao?
+154|Không, không!
+155|Mình thật kiêu ngạo!
+156|Mình xấu hổ quá!
+157|Họ là ai?!
+158|Sao họ mạnh thế?!
+159|Họ đang tiến về trung tâm thị trấn!
+160|Họ muốn gì?!
+161|Ai mà biết?! Chặn họ lại!
+162|Gì vậy?
+163|Súng vô dụng với họ!
+164|Chỉ đến đây thôi!
+165|Hắn chém đứt đầu rồi!
+166|Tôi hạ được một tên!
+167|Cho chừa!
+168|Đau đấy...
+169|Gì?!
+170|Logia á?!
+171|Thằng này là sao vậy?!
+172|Cứ như làm bằng đất sét ấy!
+173|Cậu ở đâu, Koby?!
+174|N-Này...
+175|Mấy tòa nhà đó đang di chuyển sao?!
+176|Không, đồ ngốc! Làm gì có chuyện đó!
+177|Mày uống nhiều quá rồi!
+178|Đi nào! Ngoan nào cậu bé!
+179|Nhanh chân lên!
+180|Bà cô lạ thật. Ai vậy?
+181|Nào, đứng thẳng lên!
+182|Trông thảm hại quá!
+183|Nào! Nào! Nào!
+184|Cô ta đang quất một tòa nhà...
+185|Gì đây? Nhìn chằm chằm sao?
+186|Gì? Không, tôi...
+187|C-Cô ta là Hải Quân?!
+188|Hải tặc nhìn thấy Hải Quân hiếm đến thế sao?
+189|Lại đây với ta.
+190|Dễ thương quá.
+191|Ta sẽ quất cho ngươi vào khuôn khổ.
+192|Cậu bị dồn vào đường cùng rồi, Koby!
+193|Ôi không! Mình bị bao vây rồi!
+194|Nhắm bắn!
+195|Đây là hết rồi sao?
+196|Khi tôi ra lệnh!
+197|Bắn!
+198|Gì?!
+199|Gì?
+200|Gì?
+201|Gì? Gì?
+202|Gì?!
+203|Đẹp quá!
+204|Khoan, không!
+205|Sao hoa lại mọc ra từ nòng súng?!
+206|Không, khoan...
+207|Đây là...
+208|một phát minh của Tiến sĩ Vegapunk!
+209|Nó đã giúp ông ấy nhận giải Mobel Hòa bình!
+210|Tôi không hỏi chuyện đó!
+211|Ai làm vậy?!
+212|Koby!
+213|Lại đây!
+214|Khoan, không!
+215|Em không có ý gì kỳ lạ đâu!
+216|Hibari! Em làm gì ở đây?!
+217|Đừng nói là...
+218|Vâng!
+219|Em đã bắn đạn hoa, khiến thuốc súng nở thành hoa!
+220|Chúng không dùng vũ khí được nữa!
+221|Chạy đi khi còn kịp!
+222|V-Và...
+223|nếu anh đói thì em...
+224|đã làm...
+225|bữa trưa cho anh!
+226|Hả?
+227|Không, ý em là...
+228|Hoàng tử! Có tiến triển gì chưa?
+229|Ừ, bên này xong rồi.
+230|Koby cũng an toàn!
+231|N-Này... Quảng trường này vốn có hình dạng thế này à?
+232|Gì?
+233|Tòa nhà kia không phải đang di chuyển sao?
+234|N-Này, khoan!
+235|Ô-Ôi không...
+236|Chúng ta không ra khỏi đây được!
+237|Giờ thì sẵn sàng lúc nào cũng được!
+238|Đến ngay chính giữa!
+239|Tôi liên lạc được với Hoàng tử rồi!
+240|Mọi thứ sẵn sàng!
+241|Phó Đô đốc Garp!
+242|Mọi người, bám chắc vào!
+243|Xung phong!
+244|Nào! Nhanh lên!
+245|Rời khỏi đây thôi!
+246|Nhìn lên kìa!
+247|Hảảả?!
+248|– Hảảả?! – Hảảả?!
+249|Một tàu Hải Quân đang bay trên trời!
+250|Sao lại thế?! Làm sao có thể?!
+251|Ai ở trên đó?!
+252|Nó không phải đang rơi xuống chỗ chúng ta sao?
+253|C-Chạy đi!
+254|Nhìn kìa!
+255|Trên tàu!
+256|Không thể nào! Tưởng ông ấy nghỉ hưu rồi!
+257|Huyền thoại...
+258|Anh hùng!
+259|Phó Đô đốc Garp!
+260|Koby!
+261|Ông đến cứu cháu đây!
+262|Chạy! Cứ chạy đi!
+263|Không thể...
+264|Không có đường thoát!
+265|Này, lũ hải tặc khốn kiếp!
+266|Ông ta đến rồi! Chạy đi!
+267|Phó Đô đốc Garp...
+268|Sao ạ? Cháu đâu đáng được cứu...
+269|Lũ ngốc chúng bây!
+270|Có biết chúng bây bắt cóc ai không hả?!
+271|Koby là tương lai của Hải Quân!
+272|Hơn nữa...
+273|còn là đệ tử quý giá của ta!
+274|Galaxy...
+275|Impact!
+276|Cumulo-glorpus!
+277|Đồ khốn Garp!
+278|Ông ta điên rồi!
+279|Tao sẽ bắt lão già đó trả giá!
+280|Đứng yên, lũ hải tặc!
+281|Kháng cự chỉ gây thêm thiệt hại thôi!
+282|Thảm hại hết sức...
+283|Ta thực sự đã rỉ sét rồi.
+284|Cút đi!
+285|Còn gì để mà thiệt hại nữa chứ!
+286|Phó Đô đốc Garp!
+287|Ôi, Koby!
+288|Cháu không sao chứ!
+289|Ơn trời!
+290|Chúng không giết cậu ấy!
+291|Thật là...
+292|Ông ấy làm quá rồi.
+293|Ông thật là hư đốn, Garp!
+294|Garp nói Koby là tương lai của Hải Quân. Tôi không chịu đâu!
+295|Tôi sẽ phá hỏng cậu ta!
+296|Mấy chuyện đó phải giữ trong lòng chứ, đồ trẻ hư.
+297|Như vậy mới đáng yêu.
+298|Koby!
+299|Đại úy Koby!
+300|Koby!
+301|Tashigi!
+302|Cả những người không thuộc SWORD cũng đến...
+303|Này Koby! Sao cậu lại lê cái thứ đó theo thế?
+304|Phó Đô đốc Garp!
+305|Chúng cháu đã thử mọi cách mà không tháo được cái còng!!
+306|Làm ơn...
+307|hãy...
+308|làm...
+309|gì đó...
+310|Hibari...!
+311|Hibari!
+312|Hibari!
+313|Kuzan.
+314|Kuzan!
+315|Làm ơn rã đông cho cô ấy ngay!
+316|Là Aokiji!
+317|Đại úy Kuzan!
+318|Kuzan!
+319|Đừng làm tôi gặp rắc rối, Koby.
+320|Tôi không thể để cậu chạy lung tung...
+321|khi Teach đi vắng.
+322|Hai năm trước, Đô đốc Akainu và Đô đốc Aokiji...
+323|đã tranh vị trí Thủy sư Đô đốc kế tiếp của Tổng bộ Hải Quân.
+324|Cuộc tử chiến kéo dài mười ngày mới phân thắng bại:
+325|Akainu.
+326|Tuy nhiên, Aokiji từ chối phục vụ dưới quyền hắn.
+327|Vì thế ông ấy rời Hải Quân.
+328|Cái gì...?!
+329|Râu Đen đến rồi!
+330|Chạy đi! Ra khỏi thị trấn!
+331|Này!
+332|Chuyện gì xảy ra ở đây?
+333|Khoan! Ai làm chuyện này?!
+334|Không, không cần hỏi...
+335|Trên đời chỉ có một người làm được thế này!
+336|Là ông!
+337|Aokiji!
+338|Thuyền viên của tôi đóng băng cứng ngoài kia!
+339|Giải băng đi!
+340|Ngươi làm ta phiền đấy.
+341|Đừng nghĩ đến chuyện dùng sức mạnh của ngươi.
+342|Thuyền viên của ngươi sẽ vỡ nát mà chết.
+343|Ngươi là thuyền trưởng của chúng nên chắc biết rõ.
+344|Ngươi nghĩ ta là người bắt đầu sao?
+345|Hơn nữa, ngươi biết rồi mà, đúng không?
+346|Tôi không chỉ đau lòng mà còn đang rất tức giận.
+347|Đoán xem ai mới là người thực sự gây ra chuyện này.
+348|Thêm một lượt ở đây!
+349|Ông uống khỏe thật đấy, Ice Pop!
+350|Cậu cũng không tệ đâu, đồ khốn!
+351|Rồi Akainu nói gì tiếp?
+352|"Hai người nhập ngũ cùng năm mà phải đánh nhau sống mái...
+353|Mắt tôi cay xè vì nước mắt."
+354|Và tôi nói: "Ừ, đó là vì...
+355|dung nham của ông đang chảy!"
+356|Và giờ nhìn tôi này!
+357|Tôi chỉ còn một chân!
+358|Vậy đó, hai đô đốc đánh nhau là thế!
+359|Còn Akainu thì sao?
+360|Ông có ít nhất xé được một cánh tay của hắn không?!
+361|Không...
+362|Nhưng chắc chắn hắn có sẹo khủng khiếp.
+363|Nói đến sẹo, hắn có thể biết Sẹo Bỏng, Chuẩn tướng.
+364|Hả? Sẹo Bỏng?
+365|Trên thế giới có bốn Road Poneglyph đỏ quan trọng.
+366|Big Mom và Kaido giữ hai cái...
+367|Nhưng chúng ta không tìm ra hai cái còn lại!
+368|Định mệnh lại một lần nữa trỗi dậy...
+369|Ừ...
+370|Và họ nói Người Có Sẹo Bỏng giữ một cái trong số đó.
+371|Là tôi sao?
+372|Cậu vừa mới có vết sẹo đó thôi, đồ ngốc!
+373|Có tin đồn rằng...
+374|hắn đi một con tàu đen như mực.
+375|Và khi lại gần, hắn tạo xoáy nước khổng lồ nuốt chửng bạn.
+376|Có thể hắn đã ăn một Trái Ác Quỷ...
+377|Tôi tin hắn làm việc cho chính phủ.
+378|Dù sao thì Chính phủ Thế giới cũng có những bí mật đen tối.
+379|Nếu họ giữ dù chỉ một phiến đá,
+380|thì không hải tặc nào đến được One Piece, kho báu bí ẩn vĩ đại nhất.
+381|Poneglyph... Tôi chỉ có những ký ức cay đắng về chúng.
+382|Nếu thấy phiến đá đỏ như thế ở Ohara, tôi sẽ nhớ.
+383|Tất cả những gì tôi nhớ...
+384|là một người bạn tốt đã chống lại chính phủ...
+385|và một cô bé có đôi mắt đầy tuyệt vọng...
+386|mà số phận nằm trong tay tôi.
+387|Chuyện gì mà chán thế?!
+388|Chuẩn tướng, chúng ta nên làm gì?
+389|Hả?
+390|Nếu lấy sức mạnh của hắn về phía mình, sẽ là một tài sản đáng kể...
+391|Tao nghe thấy rồi đấy, lũ nhớt nhát!
+392|Tao tiễn chúng mày xuống địa ngục băng giá nhé?!
+393|Dừng lại, dừng lại, dừng lại!
+394|Đúng vậy, tôi đã nghe chuyện các cậu săn sức mạnh Trái Ác Quỷ.
+395|Lại đây nào!
+396|Khoan!
+397|Xin lỗi ông!
+398|Lời thuyền viên của tôi thật vô lý.
+399|Tôi không bao giờ làm thế.
+400|Điều tôi thực sự muốn hỏi là...
+401|Ông có muốn ra khơi cùng chúng tôi không?
+402|Gì?! Thuyền trưởng, anh có bị điên không?!
+403|Ông mất chức rồi, đúng không?
+404|Ông có chỗ nào để đi không?
+405|Giờ ông định làm gì?
+406|Những người bảo vệ công lý đã bỏ rơi ông rồi!
+407|Trời, chắc đây là đáy rồi.
+408|Một tên hải tặc lo cho tương lai của tôi.
+409|Dù ông đi đâu, làm gì,
+410|rắc rối cũng luôn tìm đến ông!
+411|Vậy ông sẽ chiến đấu dưới lá cờ nào?
+412|Hả?!
+413|Tôi khác Hải Quân!
+414|Tôi có công lý của riêng mình!
+415|Đừng ngu ngốc!
+416|Chỉ vì uống với nhau vài ly không có nghĩa tao tin lũ cặn bã như mày!
+417|Ôi, ôi!
+418|Ông hiểu lầm về hải tặc rồi.
+419|Ở đây đâu phải ai cũng là bạn bè!
+420|Thứ duy nhất một băng hải tặc cần...
+421|là có chung lợi ích!
+422|Giờ ông tự do rồi...
+423|nên ông muốn làm gì?
+424|Này, Kuzan!
+425|Rã đông cho Hibari!
+426|Để Koby trốn thoát!
+427|Quay về Hải Quân đi!
+428|Cậu chẳng thay đổi gì cả. Lúc nào cũng nói thẳng ruột ngựa.
+429|Nhưng tôi không thể để chuyện đó xảy ra, Garp!
+430|Tôi luôn yêu mến...
+431|sự thẳng thắn của ông...
+432|và chính vì thế mà giờ tôi sống theo ý mình!
+433|Đồ đầu đất...
+434|Ice...
+435|Ball!
+436|Phó Đô đốc Garp!
+437|Phó Đô đốc Garp!
+438|Để cứu đệ tử yêu quý,
+439|ông có thể giết học trò cưng cũ không?!
+440|Đừng sống trong quá khứ, đồ ngốc!
+441|Ta đã dạy cậu sống trong khoảnh khắc!
+442|Không có tác dụng!
+443|Nghe này, Kuzan!
+444|Do dự là dấu hiệu...
+445|của yếu đuối!
+446|Blue Hole!
+447|Trong lúc đó, tại Đảo Winner...
+448|Không có tàu thì sao gọi là băng hải tặc được!
+449|Các người không có đường thoát đâu!
+450|Một trăm hải tặc mà các người đã đánh cắp trái tim ở Cảng Đá...
+451|vẫn đang sống trong sợ hãi trên Đảo Hải Tặc!
+452|Nhưng nếu tao mang trái tim của mày cho chúng, chúng chắc chắn sẽ nâng ly!
+453|Mày thật sự làm nó cho tao!
+454|Nhưng tôi không đảm bảo nó hiệu quả.
+455|Giờ thì...
+456|Tao đang khó quyết định nên bán hay dùng Trái Phẫu Thuật.
+457|Nó còn cho tao tuổi trẻ vĩnh cửu được, đúng không?!
+458|Bỏ tay...
+459|khỏi thuyền trưởng của tôi!
+460|Bepo...
+461|Gì?! Sulong?!
+462|Không thể nào! Trăng còn chưa mọc!
+463|Khoan, khoan, khoan, khoan!
+464|Thuyền trưởng!
+465|Chết tiệt! Chúng chạy ra biển rồi!
+466|Đừng để hắn thoát!
+467|Quay lại đi, Bepo...
+468|Tôi không thể... bỏ lại... thuyền viên...
+469|Tôi sẽ không quay lại!
+470|Hãy tin họ, thuyền trưởng!
+471|Từ cái cảng phía bắc giá lạnh đó cho đến tận bây giờ...
+472|chúng ta luôn sống sót!
+473|Vì thế...
+474|không ai trong chúng ta sẽ chết ở đây!
+475|Chúng ta đã vượt qua biết bao điều cùng nhau!
+476|Vậy nên, thuyền trưởng!
+477|Đừng chết!
+478|Làm ơn...
+479|đừng chết!
+480|Tại Đảo Winner ở Tân Thế Giới...
+481|tàu ngầm của băng Heart, Polar Tang,
+482|đã bị đánh chìm.
+483|Băng Heart do Trafalgar Law dẫn đầu...
+484|đã bị đánh bại.
+485|"Công chúa Ma" Perona Trái Hollow-Hollow
+486|"Công chúa Ma" Perona Trái Hollow-Hollow
+487|Đại úy Koby Tổng bộ Hải Quân (SWORD)
+488|Đại úy Koby Tổng bộ Hải Quân (SWORD)
+489|Beehive, Đảo Hải Tặc Tân Thế Giới
+490|Beehive, Đảo Hải Tặc Tân Thế Giới
+491|Shiryu Mưa Trái Tàng Hình Người Vô Hình
+492|Shiryu Mưa Trái Tàng Hình Người Vô Hình
+493|"Vua Tham Nhũng" Avalo Pizarro Trái Đảo-Đảo Người Đảo
+494|"Vua Tham Nhũng" Avalo Pizarro Trái Đảo-Đảo Người Đảo
+495|"Bợm Nhậu" Vasco Shot Trái Ừng Ực Người Rượu
+496|"Bợm Nhậu" Vasco Shot Trái Ừng Ực Người Rượu
+497|"Thiết Giáp Hạm Khổng Lồ" Sanjuan Wolf Trái Khổng Lồ-Khổng Lồ Người Khổng Lồ Hóa
+498|"Thiết Giáp Hạm Khổng Lồ" Sanjuan Wolf Trái Khổng Lồ-Khổng Lồ Người Khổng Lồ Hóa
+499|Chuẩn Đô đốc Kujaku Tổng bộ Hải Quân (SWORD) Cháu gái "Quân Sư" Tsuru Trái Roi-Roi Người Kỷ Luật
+500|Chuẩn Đô đốc Kujaku Tổng bộ Hải Quân (SWORD) Cháu gái "Quân Sư" Tsuru Trái Roi-Roi Người Kỷ Luật
+501|Trái Glorp-Glorp
+502|Trái Glorp-Glorp
+503|Trái Glorp-Glorp
+504|Người Đất Sét
+505|Người Đất Sét
+506|Người Đất Sét
+507|Con Rối Bùn (Golem)
+508|Con Rối Bùn (Golem)
+509|Con Rối Bùn (Golem)
+510|Một Hòn Đảo, Tân Thế Giới
+511|Một Hòn Đảo, Tân Thế Giới
+512|Một Hòn Đảo, Tân Thế Giới
+513|Kuzan Đại úy Tàu Thứ Mười Băng Râu Đen
+514|Kuzan Đại úy Tàu Thứ Mười Băng Râu Đen
+515|Đảo Winner Tân Thế Giới
+516|Đảo Winner Tân Thế Giới

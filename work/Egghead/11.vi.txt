@@ -1,0 +1,441 @@
+1|Stella!
+2|Cậu có đó không?
+3|Trời ơi...
+4|Chúng gây thiệt hại nặng thật.
+5|Dù được sinh ra ở đây, các Seraphim vẫn không nương tay...
+6|Có tiếng nổ?!
+7|Trả lời đi!
+8|Cậu ổn không, Pythagoras?!
+9|Trả lời đi!
+10|Pythagoras!
+11|Trả lời tôi đi!
+12|Chuyện gì xảy ra vậy?!
+13|Tòa C, ốc sên camera số 12, quét khu vực đó.
+14|Tìm Pythagoras!
+15|Là tai nạn sao?
+16|Mong là cậu ấy không bị cuốn vào...
+17|Tôi vừa thấy cái gì đó!
+18|Một bóng người?!
+19|Này!
+20|Ốc sên camera bị phá hỏng rồi...
+21|Sao vậy, Luffy?
+22|Cái này hỏng rồi.
+23|Cậu đi đâu vậy?
+24|Tôi đi gặp Mũ Sắt một chút.
+25|Cậu ở đâu, Vegapunk?
+26|Trời...
+27|Chẳng thấy ông ấy đâu cả.
+28|Tôi chẳng biết tìm ở đâu nữa.
+29|Ừ, chỗ này rộng thật.
+30|Mà chơi trốn tìm ở đây thì không bao giờ xong!
+31|Sao vậy, Nami?
+32|Tìm thấy rồi!
+33|Đâu?! Đâu?!
+34|Châu báu!
+35|Này! Đâu phải thứ bọn mình đang tìm!
+36|Tôi lấy được không?
+37|Sau "Châu báu!" phải là "Wow, đẹp quá!" chứ không phải vầy!
+38|Có sao đâu, đúng không?
+39|Dù sao mọi người cũng sắp rời đảo mà!
+40|Mình mang theo đi.
+41|Dù đúng là vậy...
+42|nhưng cậu bị chập mạch rồi hả?!
+43|Được rồi...
+44|Nặng quá! Mình quay lại nhé?
+45|Bọn tôi vẫn đang tìm Stella mà!
+46|Đành chịu vậy...
+47|Tôi để nó lại đây, nhưng lát nữa mình nhớ ghé lại nhé!
+48|Tôi hứa sẽ quay lại đón em, báu vật của tôi.
+49|Nói trước nhé, đó là kim cương nhân tạo dùng trong công nghiệp.
+50|Cái gì?!
+51|Có thể chế tạo kim cương sao...?
+52|Đúng là giấc mơ thành sự thật!
+53|Mắt cậu bị sao vậy?!
+54|Tương lai đầy những giấc mơ...
+55|Mấy người điên hết rồi!
+56|Stella! Cậu ở đâu?!
+57|Phòng thí nghiệm này tuyệt thật!
+58|Đúng là đỉnh cao của khoa học.
+59|Này, Atlas.
+60|Lúc nãy Lucci đánh cậu thê thảm lắm...
+61|Mặt cậu là mặt nạ hay sao vậy?!
+62|Tôi có thể đổi mặt và cơ thể tùy ý!
+63|Đó là tương lai đấy!
+64|Ồ... Đây là...
+65|Vegapunk?
+66|Đâu, Robin?!
+67|Không phải.
+68|Đó là organoid.
+69|Là cơ quan nhân tạo!
+70|Organoid sao...
+71|Đó là công nghệ thiết yếu cho tương lai y học!
+72|Cái gì?!
+73|Có thể nuôi cấy cơ quan sao?!
+74|Tuyệt quá!
+75|Công nghệ thật đáng kinh ngạc.
+76|Mà thôi, nhẹ cả người.
+77|Tôi cứ tưởng...
+78|đây là một mảnh thân thể bị cắt rời của Vegapunk...
+79|Đáng sợ quá, thôi đi!
+80|Này! Mũ Sắt!
+81|Có chuyện gì vậy?
+82|Edison, Shaka đây! Trả lời đi!
+83|Có chuyện gì xảy ra à?
+84|Bộ đàm không dùng được.
+85|À, cái này đúng không?
+86|Mới một phút trước tôi còn nghe mọi người rõ mà...
+87|vậy mà giờ chẳng nghe thấy gì.
+88|Nhưng tôi chắc là tôi không làm hỏng nó!
+89|Không...
+90|Thật sự không phải tôi!
+91|Tôi đâu có đập nó vào đâu!
+92|Tôi biết.
+93|Cậu xem này.
+94|Các camera giám sát...
+95|đang tắt dần từng cái một.
+96|Tại sao?
+97|Có ai đó ở đây...
+98|bên trong phòng thí nghiệm.
+99|Cái gì?!
+100|Vegapunk!
+101|Ông ở đâu?!
+102|Tôi chưa từng nghĩ sẽ cùng chị ra khơi, chị Stussy!
+103|Hồi ở tiệc của Big Mom, cậu có mặt đúng không?
+104|Cứ gọi tôi là chó của chị cũng được.
+105|Cứ giúp tôi tìm Stella đi.
+106|Cậu bé ngốc này.
+107|Phòng thí nghiệm này rộng quá.
+108|Lục từng ngóc ngách thì mất cả đời.
+109|Đây là tầng phát triển vũ khí, nên đừng gây ra sóng xung kích lớn.
+110|Này! Vegapunk!
+111|Ông ở đâu, Vegapunk?!
+112|Cảnh giác lên, York!
+113|Vâng, thưa chị...
+114|Ông ấy đi đâu rồi?
+115|Nếu không đi sớm, chính phủ sẽ bắt bọn mình.
+116|Vậy thì dùng cái này!
+117|Cái gì vậy?!
+118|Đây là súng bong bóng!
+119|Súng bong bóng?
+120|Tuyệt quá!
+121|Đúng vậy đó!
+122|Bé cưng này bắn ra những bong bóng thượng hạng!
+123|Chúng bật ngược mọi thứ lại được!
+124|Loại tấn công gì mà chỉ bật mọi thứ lại vậy?
+125|Nếu cậu không hình dung nổi, chắc muốn xem tận mắt nhỉ?
+126|Thật hả?!
+127|Đó là một phát minh của Vegapunk!
+128|Chắc chắn là vũ khí tuyệt vời!
+129|Chà, cậu hứng thú ghê nhỉ...
+130|Này! Ở đây!
+131|Chuyện gì vậy?
+132|Cậu tìm thấy Stella chưa?
+133|Trông tệ quá!
+134|Chuyện gì xảy ra vậy?
+135|Cái gì?!
+136|Có vẻ vừa có một vụ nổ lớn!
+137|Là kẻ địch sao?
+138|Whoa, whoa, whoa, chuyện gì vậy?!
+139|Có người nằm trên sàn!
+140|Này, đừng nói là...
+141|Pythagoras?!
+142|Này, cố lên...
+143|Đầu cậu ấy mất rồi!
+144|Tàn nhẫn quá...
+145|Họ thổi bay đầu cậu ấy sao?!
+146|Chắc đó là tiếng nổ lúc nãy!
+147|Này, Pythagoras! Tỉnh lại đi!
+148|Ai đó?!
+149|Khoan, đừng bắn!
+150|Là tôi đây.
+151|Đừng nói là...
+152|Cậu còn sống!
+153|Pythagoras!
+154|Cái đầu của cậu ấy?!
+155|Cái gì?!
+156|Chuyện gì đã xảy ra?
+157|Là tai nạn sao?
+158|Không, nhìn thế này thì chắc cậu bị tấn công đúng không?!
+159|Nhưng vô lý quá!
+160|Thật khó tin...
+161|nhưng tôi chắc là mình không nhầm...
+162|Chuyện gì? Nói đi!
+163|Chúng ta mắc lỗi trong thiết kế sao?
+164|Không thể nào đúng được, vậy mà...
+165|Chuyện gì vậy?!
+166|York đâu?
+167|Hửm?
+168|Lúc nãy Edison chẳng bảo cậu dừng lại sao?
+169|Lẽ ra cậu phải đợi bọn tôi ở ngoài.
+170|Ôi, dễ thương quá...
+171|York, cậu định làm gì vậy?!
+172|À thì...
+173|Tôi tìm thấy cậu nhóc dễ thương này.
+174|Love-Love...
+175|Mellow!
+176|Ôi không!
+177|York!
+178|Tại sao?!
+179|Cậu là Seraphim!
+180|Cái gì?!
+181|Dừng lại, Seraphim!
+182|Sao... sao cậu vẫn cử động được?!
+183|Tại sao?!
+184|Vô lý quá!
+185|Tôi là Vegapunk!
+186|Giúp tôi với, Luffy!
+187|Có chuyện gì vậy, Zoro?!
+188|Bọn họ giờ là kẻ địch sao?!
+189|Hai người kia!
+190|S-Hawk!
+191|S-Bear!
+192|Dừng lại!
+193|Ai đang ra lệnh cho các cậu?
+194|Nói vậy thì chúng có dừng không?
+195|Chúng cũng nhắm vào CP0 mà.
+196|Nếu để họ chết khi còn bị còng tay...
+197|thì sẽ để lại dư vị khó chịu.
+198|Không thể nào!
+199|Chúng không nghe lời cậu!
+200|Thấy chưa?!
+201|Cô ta không chịu nghe lệnh bọn tôi!
+202|Hover!
+203|Dùng giày dom của cậu đi!
+204|Được!
+205|Rồi!
+206|K-Khoan, đợi chút đã–
+207|Ôi không!
+208|Tôi tưởng mình thấy ánh sáng rồi...
+209|Shaka?
+210|Trả lời đi!
+211|Không được rồi!
+212|Liên lạc bị cắt rồi!
+213|Chết tiệt!
+214|Tình hình thay đổi rồi!
+215|Tôi phản công được chứ?
+216|Nhóc con đáng ghét!
+217|Đừng đùa nữa!
+218|Cậu không thể thắng trận này đâu!
+219|Chúng tôi tạo ra chúng để trở thành...
+220|hình thái tối thượng của nhân loại!
+221|Suýt nữa thì toi!
+222|Tình huống này rất rắc rối...
+223|Chúng không nghe lệnh của tôi...
+224|Nghĩa là...
+225|một trong các Vegapunk khác đang ra lệnh cho chúng.
+226|Cái gì?
+227|Việc mất liên lạc...
+228|Bị nhốt trong kết giới...
+229|Biết đâu tất cả đều được tính toán sẵn?
+230|Như vậy nghĩa là có kẻ...
+231|muốn giết tất cả chúng ta!
+232|Cái gì?!
+233|Giết tất cả chúng ta?
+234|Lũ Seraphim đáng ghét...
+235|Nhảm nhí hết sức!
+236|Này, Mũ Rơm. Roronoa.
+237|Hay là mình tạm gác thù hận một lát...
+238|...và lập liên minh tạm thời nhé?
+239|Nếu các cậu tháo còng cho bọn tôi...
+240|tôi nghĩ các cậu sẽ thấy bọn tôi hữu ích đấy.
+241|– Trông họ bực mình kìa! – Trông họ bực mình kìa!
+242|Dù bọn tôi có tháo còng và cùng chiến đấu...
+243|thì các người cũng đâu để bọn tôi còng lại nữa.
+244|Không phải vậy đâu.
+245|Khi thoát khỏi tình thế này...
+246|bọn tôi sẽ ngoan ngoãn để các cậu còng lại.
+247|Được! Tôi đồng ý!
+248|Rõ ràng là nói dối mà!
+249|Đó là...
+250|chiêu của gã đầu trọc?!
+251|Sức mạnh của Trái Xúc Xắc!
+252|Đói... quá...
+253|Đã hai tháng rồi...
+254|không có một bữa ăn tử tế...
+255|Mình ra được không?
+256|Mình sẽ chết ở đây sao?
+257|Hai tháng trước...
+258|sau khi điều tra Egghead...
+259|bọn tôi rời đảo...
+260|nhưng bị các Hải Thú vũ khí hóa truy đuổi...
+261|Nên bọn tôi quay lại đảo.
+262|Các đặc vụ Cipher Pol khác đến điều tra vụ mất tích của bọn tôi...
+263|rốt cuộc cũng bị nhốt ở đây.
+264|Xin lỗi... Tôi luôn tưởng ông là kẻ chủ mưu...
+265|Tiến sĩ Vegapunk!
+266|Ừ...
+267|Tôi xin lỗi.
+268|Tôi hoàn toàn không biết.
+269|Tôi không nhận ra...
+270|chuyện này đang xảy ra ở Egghead.
+271|Trời ơi...
+272|Giờ nghĩ lại thì cũng thấy lạ...
+273|Không đời nào nghiên cứu Poneglyph của chúng ta...
+274|lại bị lộ cho chính phủ.
+275|Các tàu đã rời Chi nhánh Hải Quân G-9!
+276|Số tàu lớn nhỏ đang hướng đến Egghead...
+277|đã vượt quá một trăm chiếc!
+278|Cậu từng thấy sức mạnh đó chưa?
+279|Rồi.
+280|Gã kiếm sĩ...
+281|của Baroque Works!
+282|Zoro!
+283|Này, cậu làm gì Lucci rồi?!
+284|Tôi bỏ hắn ở đằng kia.
+285|Cái gì?!
+286|Đồ khốn!
+287|Chết tiệt!
+288|Thấy chưa, Roronoa?!
+289|Cậu không biết bảo vệ bọn tôi khi bị còng khổ thế nào à?!
+290|CP0.
+291|Cho tôi hỏi...
+292|nhiệm vụ của các người là gì?
+293|Tiêu diệt...
+294|cả bảy Vegapunk.
+295|Đừng nói trước mặt ông ấy, Lucci!
+296|Và vì Stussy đã phản bội các người...
+297|cô ta cũng nằm trong danh sách, đúng không?
+298|Ừ.
+299|Bọn tôi sẽ bắt cô ta trả giá!
+300|Này! Bản năng sinh tồn của cậu đâu rồi?!
+301|Nami!
+302|Cái gì?!
+303|Mình chỉ cần chạy thôi!
+304|Không đời nào!
+305|Chắc chắn là Nami...
+306|Nghĩa là không chỉ hai người này.
+307|Cả bốn người họ...
+308|đang nổi điên.
+309|Chúng ta phải bảo vệ các Vegapunk.
+310|Hơn nữa...
+311|Còn bao nhiêu nữa?
+312|Đó là...
+313|Mũ Sắt!
+314|Chìa khóa còng tay.
+315|Tôi tin vào phán đoán của cậu.
+316|Mũ Rơm Luffy.
+317|Xin hãy bảo vệ Stella bằng mọi giá!
+318|Ừ! Cứ tin tôi!
+319|Này!
+320|Sau khi xử lý xong cả bốn người họ...
+321|cậu sẽ không thua rồi quay sang tấn công mọi người chỉ vì không đánh lại tôi đâu, đúng không?
+322|Này, đồ ngốc.
+323|Họ sẽ không mắc bẫy kiểu đó đâu...
+324|Tất nhiên là không rồi!
+325|Mày là kẻ tao sẽ giết đầu tiên...
+326|Mũ Rơm!
+327|Và khi mày chết,
+328|bạn bè mày cũng coi như chết theo!
+329|Hắn mắc bẫy rồi!
+330|Được rồi!
+331|Giờ không phải lúc làm chuyện này!
+332|Ursus...
+333|Shock!
+334|Gear Fourth!
+335|Boundman!
+336|Xin lỗi, Bonney!
+337|Tôi tới đây!
+338|Đừng cản đường tôi.
+339|Mày nghĩ đang nói chuyện với ai hả?!
+340|Luyện Ngục Oni Giri!
+341|Cước Phong Bão: Sấm Trắng!
+342|Gomu Gomu...
+343|Six King...
+344|...Kong...
+345|– ...Gun! – ...Gun!
+346|Tại một hòn đảo nọ ở Tân Thế Giới...
+347|chúng ta thấy một quán rượu ở bến cảng nhỏ.
+348|Đồ khốn kiếp!
+349|Tôi nghiêm túc mà!
+350|Cho tôi đi cùng, cho tôi đi cùng!
+351|Cho tôi đi theo với!
+352|Chuyến ra khơi tới hãy mang tôi theo!
+353|Không đời nào.
+354|Ta không nhận thằng nhóc nóng tính như mày đâu.
+355|Bỏ cuộc đi.
+356|Cậu sẽ làm các thuyền trưởng của bọn tôi nổi giận đấy!
+357|Không đời nào!
+358|Tôi muốn giống hệt thủ lĩnh!
+359|Tôi cũng đã rèn luyện cho cứng cáp rồi!
+360|Tôi sẽ là người giỏi nhất băng!
+361|Các người sẽ hối hận!
+362|Này, nói gì đi! Làm tôi tức điên lên rồi!
+363|Thấy chưa? Nóng tính mà.
+364|Ôi, thôi nào!
+365|Chết tiệt!
+366|Xin lỗi vì làm phiền!
+367|Thủ lĩnh!
+368|Thằng khốn đó tấn công bọn tôi!
+369|Đám trẻ đang trả đũa ngoài kia, nhưng chúng tức vì bị đánh úp.
+370|Giờ phải làm sao?
+371|Sắp thành một trận đánh rồi!
+372|Chà...
+373|Không biết lúc này là may hay xui...
+374|Bọn ta vừa định rời đi...
+375|Chắc ta mải nói chuyện quá.
+376|Nhưng ta gặp lại mấy người bạn cũ, cả hai bên đều tưởng đối phương đã chết.
+377|Trách ta được sao?
+378|Kẻ địch chắc đang điên tiết.
+379|Anh nói được chắc, Beck!
+380|Anh nghĩ hắn đang giận ai chứ?!
+381|Ra khơi thôi.
+382|Mình sẽ đánh sao, thủ lĩnh?!
+383|Sẽ thành chiến tranh sao, Shanks?!
+384|Ta sẽ không biến hòn đảo này thành chiến trường.
+385|Wow! Anh ấy đẹp trai quá!
+386|Ta không muốn gây thiệt hại lớn ở đây.
+387|Đây là vùng đất của những chiến binh kiêu hãnh.
+388|Elbaph.
+389|Hai người giúp bọn ta nhé?
+390|Dorry. Brogy.
+391|Không vấn đề gì, anh em!
+392|Ngài định đánh họ sao, Tóc Đỏ?!
+393|Này. Đi hỏi hắn một chuyện trước đã.
+394|Được, hỏi thuyền trưởng Kid sao?
+395|Chuyện gì vậy?
+396|Ừ...
+397|Hỏi hắn thế này.
+398|Ngươi thật sự muốn đánh với ta lúc này sao?
+399|Hay muốn để lại các Poneglyph và cút đi?
+400|Chọn đi!
+401|Vài chiếc tàu thấy được ngoài bờ...
+402|và những chiếc đang bắn qua loa vào bọn tôi...
+403|đều là...
+404|hải tặc phục vụ dưới trướng Tứ Hoàng Tóc Đỏ.
+405|Và có vẻ họ khá nổi danh.
+406|Là thủ lĩnh!
+407|Mừng quá, ngài về rồi, thủ lĩnh!
+408|Cả anh nữa, Beckman!
+409|Tránh xa thủ lĩnh và băng của ngài ấy ra!
+410|Bọn tôi muốn nộp tiền bảo kê cho các ngài!
+411|Bọn tao không làm mấy chuyện đó!
+412|Lần trước, bọn tao còn chưa thấy mặt thủ lĩnh của chúng, Tóc Đỏ...
+413|mà vẫn bị đánh tơi tả.
+414|Chúng còn lấy mất một cánh tay của ngài.
+415|Lần này sẽ không chỉ là một cánh tay.
+416|Chúng sẽ lấy mạng ngài!
+417|Có thể đúng vậy...
+418|nhưng chỉ khi ta thua thôi, đúng không?!
+419|Tòa C
+420|Tòa B
+421|Tòa A
+422|Tầng ba Tòa A
+423|Tầng ba Tòa A
+424|Tầng hai Tòa A
+425|Tầng hai Tòa A
+426|Phòng điều khiển Tầng bốn Tòa A
+427|Phòng điều khiển Tầng bốn Tòa A
+428|Tầng hai Tòa B (Bên phải)
+429|Tầng hai Tòa B (Bên phải)
+430|Tầng ba Tòa C (Bên trái)
+431|Tầng ba Tòa C (Bên trái)
+432|Bên trong Phòng thí nghiệm
+433|Bên trong Phòng thí nghiệm
+434|Điệp viên Tình báo Chính phủ Thế giới CP5, CP7 và CP8
+435|Điệp viên Tình báo Chính phủ Thế giới CP5, CP7 và CP8
+436|Tầng ba, Tòa A
+437|Tầng ba, Tòa A
+438|Tầng ba, Tòa C
+439|Tầng ba, Tòa C
+440|Elbaph, Vùng đất Chiến tranh Tân Thế Giới
+441|Elbaph, Vùng đất Chiến tranh Tân Thế Giới

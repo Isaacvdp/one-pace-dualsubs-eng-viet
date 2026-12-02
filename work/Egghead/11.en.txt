@@ -1,0 +1,441 @@
+1|Stella!
+2|Are you there?
+3|Dear me...
+4|They sure caused a lot of damage.
+5|Even though they were born here, the seraphim didn't hold back...
+6|An explosion?!
+7|Come in!
+8|Are you okay, Pythagoras?!
+9|Come in!
+10|Pythagoras!
+11|Answer me!
+12|What happened?!
+13|Building C, camsnail 12, scan the area.
+14|Find Pythagoras!
+15|Was it an accident?
+16|I hope he wasn't caught in it...
+17|I just saw something!
+18|A figure?!
+19|Hey!
+20|The camsnail was destroyed...
+21|What's wrong, Luffy?
+22|This thing is broken.
+23|Where are you going?
+24|I'm gonna go see Helmet for a bit.
+25|Where are you, Vegapunk?
+26|Geez...
+27|He's nowhere to be found.
+28|I don't even know where to look.
+29|Yeah, this place is pretty big.
+30|If we played hide and seek in here, it would never end!
+31|What is it, Nami?
+32|Found you!
+33|Where?! Where?!
+34|Jewels!
+35|Hey! That ain't what we're looking for!
+36|Can I have them?
+37|"Jewels!" oughta be followed by "Wow, so pretty!" Not this!
+38|It's fine, isn't it?
+39|You're all leaving the island anyway!
+40|Let's take them with us.
+41|Even if that's true...
+42|are your wires crossed or something?!
+43|All right...
+44|It's heavy! Shall we go back?
+45|We're still lookin' for Stella!
+46|I have no choice...
+47|I'll leave it here, but we'd better come back this way later!
+48|I promise I'll come for you, my treasure.
+49|Just so you know, those are man-made diamonds for industrial use.
+50|What?!
+51|You can make diamonds...?
+52|It's a dream come true!
+53|What's wrong with your eyes?!
+54|The future is full of dreams...
+55|Y'all are off your rockers!
+56|Stella! Where are you?!
+57|This lab really is amazing!
+58|It's truly the peak of scientific advancement.
+59|Hey, Atlas.
+60|Lucci beat you up pretty bad earlier...
+61|Was your face a mask or something?!
+62|I can change my face and body to whatever I want!
+63|That's the future for you!
+64|Oh... Is this...
+65|Vegapunk?
+66|Where, Robin?!
+67|It's not.
+68|That's an organoid.
+69|It's an artificial organ!
+70|An organoid...
+71|It's vital technology for the future of medicine!
+72|What?!
+73|You can grow organs?!
+74|Awesome!
+75|What an astounding bit of technology.
+76|Anyway, that's a relief.
+77|I thought...
+78|this was a dismembered piece of Vegapunk...
+79|That's too scary, come on!
+80|Hey! Helmet!
+81|What's going on?
+82|Edison, this is Shaka! Come in!
+83|Did something happen?
+84|The radio isn't working.
+85|Oh, this thing, right?
+86|I could hear everyone fine up until a minute ago...
+87|but now I can't hear anything.
+88|But I'm pretty sure I didn't break it!
+89|No...
+90|I really didn't!
+91|I didn't slam it into anything!
+92|I know.
+93|Look at this.
+94|The camera feeds...
+95|are going out one by one.
+96|Why?
+97|There's someone here...
+98|inside the lab.
+99|What?!
+100|Vegapunk!
+101|Where are you?!
+102|I never thought we'd sail the seas together, Mistress Stussy!
+103|You were at Big Mom's party, weren't you?
+104|Feel free to call me your dog.
+105|Just help me look for Stella.
+106|You silly boy.
+107|This laboratory is huge.
+108|Searching every nook and cranny will take forever.
+109|We're on a weapons-development floor, so don't cause any big shock waves.
+110|Hey! Vegapunk!
+111|Where are you, Vegapunk?!
+112|Stay vigilant, York!
+113|Yes, ma'am...
+114|Where did he go?
+115|If we don't leave soon, the government will capture us.
+116|Then let's use this!
+117|What's that?!
+118|This is a bubble gun!
+119|A bubble gun?
+120|Awesome!
+121|Damn straight!
+122|This baby fires the finest bubbles!
+123|They can bounce anything back!
+124|What kind of attack just bounces things back?
+125|If you can't picture it, maybe you'd like to see it in action?
+126|Do you mean it?!
+127|It's one of Vegapunk's inventions!
+128|It must be an awesome weapon!
+129|Well now, you sure are interested...
+130|Hey! Over here!
+131|What is it?
+132|Did you find Stella?
+133|That looks bad!
+134|What happened?
+135|What?!
+136|It looks like there was just a huge explosion!
+137|Was it an enemy?
+138|Whoa, whoa, whoa, what's going on?!
+139|Someone's on the floor!
+140|Hey, don't tell me that's...
+141|Pythagoras?!
+142|Hey, hang in...
+143|His head is gone!
+144|How cruel...
+145|They blew his head off?!
+146|That must have been the explosion we heard!
+147|Hey, Pythagoras! Stay with us!
+148|Who is it?!
+149|Wait, don't shoot!
+150|It's me.
+151|Don't tell me...
+152|You're alive!
+153|Pythagoras!
+154|His head?!
+155|What?!
+156|What happened?
+157|Was it an accident?
+158|No, from the looks of it, you must have been attacked, right?!
+159|It doesn't make sense, though!
+160|It's hard to believe...
+161|but I'm sure I'm not mistaken...
+162|What is it? Spit it out!
+163|Did we make an error in our design?
+164|It really can't be true, and yet...
+165|What is it?!
+166|Where's York?
+167|Hmm?
+168|Didn't Edison tell you to stand down earlier?
+169|You should be waiting outside for us.
+170|Aww, you're so cute...
+171|York, what are you up to?!
+172|Well...
+173|I found this cutie here.
+174|Love-Love...
+175|Mellow!
+176|Oh no!
+177|York!
+178|Why?!
+179|You're a seraphim!
+180|What?!
+181|Halt, seraphim!
+182|Wh... Why are you still moving?!
+183|Why?!
+184|This makes no sense!
+185|I'm Vegapunk!
+186|Help me out, Luffy!
+187|What's the matter, Zoro?!
+188|Are they our enemies now?!
+189|You two!
+190|S-Hawk!
+191|S-Bear!
+192|Stand down!
+193|Who is commanding you?
+194|Is that going to stop them?
+195|They were going after CP0, too.
+196|If we let them die with handcuffs on...
+197|it'll leave a bad aftertaste.
+198|Impossible!
+199|They're not listening to you!
+200|See?!
+201|She won't obey our orders!
+202|Hover!
+203|Use your dom shoes!
+204|Okay!
+205|All right!
+206|W-Wait, hold on just a–
+207|Oh no!
+208|I think I saw the light...
+209|Shaka?
+210|Come in!
+211|It's not working!
+212|Communications are out!
+213|Damn!
+214|Looks like things have changed!
+215|Is it cool if I fight back?
+216|That little brat!
+217|Quit joking around!
+218|That's not a fight you can win!
+219|We made them to be...
+220|the ultimate form of humanity!
+221|That was close!
+222|This is a very troubling situation...
+223|They're not following my orders...
+224|Which means...
+225|one of the other Vegapunks is giving them orders.
+226|What?
+227|The communication failure...
+228|Being trapped inside the barrier...
+229|What if it was all calculated?
+230|That means somebody...
+231|wants to kill us all!
+232|What?!
+233|Kill us all?
+234|Damn seraphim...
+235|What a load of hogwash!
+236|Hey, Straw Hat. Roronoa.
+237|Why don't we bury the hatchet for a moment...
+238|...and form a temporary alliance?
+239|If you uncuff us...
+240|I think you'd find us useful.
+241|– They look annoyed! – They look annoyed!
+242|Even if we do uncuff you guys and fight together...
+243|it's not like you're going to let us cuff you again.
+244|That's just not true.
+245|Once we're out of the woods...
+246|we'll play nice and let you cuff us again.
+247|Okay! Sounds good to me.
+248|That was obviously bullshit!
+249|Is that...
+250|baldy's technique?!
+251|The Dice-Dice Fruit's power!
+252|Need... food...
+253|It's been two months...
+254|without a good meal...
+255|Can we get out?
+256|Are we gonna die in here?
+257|Two months ago...
+258|after we investigated Egghead...
+259|we left the island...
+260|but were chased down by the weaponized sea beasts...
+261|So we headed back to the island.
+262|The other Cipher Pol agents who came to investigate our disappearance...
+263|all ended up here too.
+264|I'm sorry... I always assumed you were the mastermind...
+265|Dr. Vegapunk!
+266|Yeah...
+267|I'm sorry.
+268|I had no idea.
+269|I didn't realize...
+270|this was happening on Egghead.
+271|Oh, dear...
+272|I suppose it was odd...
+273|There's no way that our poneglyph research...
+274|could've been leaked to the government.
+275|The ships have departed from Marine Branch G-9!
+276|The number of vessels, large and small, headed for Egghead...
+277|now exceeds one hundred!
+278|Have you seen his power before?
+279|Yeah.
+280|The blade man...
+281|from Baroque Works!
+282|Zoro!
+283|Hey, what did you do with Lucci?!
+284|I left him over there.
+285|What?!
+286|You bastard!
+287|Dammit!
+288|See, Roronoa?!
+289|Don't you get how much trouble it is to keep defending us while we're cuffed?!
+290|CP0.
+291|Can I ask...
+292|what your mission is?
+293|The elimination...
+294|of all seven Vegapunks.
+295|Not to his face, Lucci!
+296|And since Stussy betrayed you...
+297|she's on the hook as well, right?
+298|Yeah.
+299|We'll make her pay!
+300|Hey! Where's your survival instinct?!
+301|Nami!
+302|What?!
+303|We just gotta run!
+304|No way!
+305|That was definitely Nami...
+306|That means it's not just these two.
+307|All four of them...
+308|are on a rampage.
+309|We have to protect the Vegapunks.
+310|Plus...
+311|How many more?
+312|That's...
+313|Helmet!
+314|Cuff keys.
+315|I'll defer to your judgment.
+316|Straw Hat Luffy.
+317|Please protect Stella at any cost!
+318|Yeah! Count on me!
+319|Hey!
+320|After we take care of all four of them...
+321|you won't be a sore loser and go after everyone just because you can't beat me, right?
+322|Hey, idiot.
+323|They're not gonna fall for that kind of bait...
+324|Of course we won't!
+325|You're the one I'm gonna kill first...
+326|Straw Hat!
+327|And once you're dead,
+328|your friends are as good as dead too!
+329|He fell for it!
+330|Alright!
+331|Now's not the time for this!
+332|Ursus...
+333|Shock!
+334|Gear Fourth!
+335|Boundman!
+336|Sorry, Bonney!
+337|Here I come!
+338|Don't get in my way.
+339|Who do you think you're talking to?!
+340|Purgatorial Oni Giri!
+341|Tempest Kick: White Thunder!
+342|Gum-Gum...
+343|Six King...
+344|...Kong...
+345|– ...Gun! – ...Gun!
+346|On a certain island in the New World...
+347|we find a bar at a small port.
+348|You freakin' jerk!
+349|I'm serious!
+350|Take me, take me!
+351|Take me with you!
+352|Take me on your next voyage!
+353|Not a chance.
+354|There's no way I'd take a hot-headed brat like you.
+355|Give it up already.
+356|You're going to upset our captains!
+357|No way!
+358|I want to be just like the chief!
+359|I've been toughening up too!
+360|I'll be the best one on the crew!
+361|You'll regret this!
+362|Hey, say something! You're pissing me off!
+363|See? Hot-headed.
+364|Oh, come on!
+365|Dammit!
+366|Sorry to interrupt!
+367|Chief!
+368|That bastard attacked us!
+369|The youngsters are retaliating out there, but they're mad about getting blindsided.
+370|What should we do?
+371|This is gonna turn into a fight!
+372|Yeesh...
+373|I don't know whether this is good or bad timing...
+374|We were just about to leave...
+375|I guess I got carried away talking.
+376|But I ran into some old friends, and we both thought the other was dead.
+377|Can you blame me?
+378|Our enemy must be pissed.
+379|Like you can talk, Beck!
+380|Who do you think he's mad at?!
+381|Let's set sail.
+382|Are we gonna fight, Chief?!
+383|Is it gonna be a war, Shanks?!
+384|I'm not gonna turn this island into a battlefield.
+385|Wow! He's so dreamy!
+386|I don't wanna cause any major damage here.
+387|This is a land of proud warriors.
+388|Elbaph.
+389|Would you help us?
+390|Dorry. Brogy.
+391|No problem, Brother!
+392|Are you gonna fight them, Red Hair?!
+393|Hey. Go check with him on something first.
+394|Sure, with Captain Kid?
+395|What is it?
+396|Yeah...
+397|Ask him this.
+398|Do you really want to fight me now?
+399|Or do you want to leave your lode poneglyphs and get lost?
+400|Make your choice!
+401|The few ships visible on the shore...
+402|and the ones lazily shooting at us...
+403|are all...
+404|pirates serving in Emperor Red Hair's fleet.
+405|And they seem to be of some renown.
+406|It's the chief!
+407|I'm so glad you're back, Chief!
+408|You too, Beckman!
+409|Stay away from the chief and his crew!
+410|We want to pay you protection money!
+411|We don't do stuff like that!
+412|Last time, we couldn't even catch a glimpse of their chief, Red Hair...
+413|and we still got trounced.
+414|They even took one of your arms.
+415|This time, it'll be more than just an arm.
+416|They'll take your life!
+417|That might be true...
+418|but only if I lose, right?!
+419|Building C
+420|Building B
+421|Building A
+422|Third Floor Building A
+423|Third Floor Building A
+424|Second Floor Building A
+425|Second Floor Building A
+426|Control Room Fourth Floor Building A
+427|Control Room Fourth Floor Building A
+428|Second Floor Building B (Right)
+429|Second Floor Building B (Right)
+430|Third Floor Building C (Left)
+431|Third Floor Building C (Left)
+432|Inside the Laboratory
+433|Inside the Laboratory
+434|CP5, CP7, and CP8 World Government Intelligence Agents
+435|CP5, CP7, and CP8 World Government Intelligence Agents
+436|Third Floor, Building A
+437|Third Floor, Building A
+438|Third Floor, Building C
+439|Third Floor, Building C
+440|Elbaph, the Land of War New World
+441|Elbaph, the Land of War New World

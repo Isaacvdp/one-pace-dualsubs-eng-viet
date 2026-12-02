@@ -1,0 +1,332 @@
+1|Damn Revolutionary!
+2|Give back those keys!
+3|You're Sabo, right?!
+4|Huh?
+5|Aren't you...
+6|Jewelry Bonney?!
+7|You know me? Good, that'll save us some time.
+8|I think we might be after the same thing.
+9|Intruders in the guards' quarters!
+10|They stole the keys to the slave collars!
+11|Apprehend them!
+12|I always heard Kuma had a daughter.
+13|I've been keeping tabs on the Revolutionary Army for a while now.
+14|That's how I know I can trust you guys!
+15|Please, save my father!
+16|We will. That's why we're here.
+17|What?!
+18|Karasu!
+19|Yes.
+20|Take these keys!
+21|Tell Morley and the others...
+22|once you unlock the collars to Kuma and the slaves, head straight back to headquarters.
+23|Your mission ends there!
+24|What about you, Sabo?
+25|Gotta take care of something first!
+26|Understood! Be careful!
+27|So what's your next move, Bonney?
+28|I'm going to Egghead!
+29|All by yourself?
+30|Yes!
+31|Sure you'll be all right? That's World Government turf.
+32|I have to ask Vegapunk how to restore my father's consciousness!
+33|It's the whole reason I set out to sea!
+34|Wait... are you telling me there's a way to get Kuma back to normal?
+35|If there isn't already, I'll make him figure something out! If he can't...
+36|There they are!
+37|This way!
+38|Hurry up!
+39|Where'd they go?!
+40|No one's here!
+41|How bizarre...
+42|I could've sworn I saw them...
+43|S-Sorry about that.
+44|I can't believe they reduced the security in this tower again.
+45|Even though there's so much ground to cover.
+46|What? Don't you know?
+47|It's because of you-know-what.
+48|You-know-what?
+49|They saw, y'know, it.
+50|Saw what exactly?
+51|The Lost Chamber.
+52|You idiot! Don't even joke about that!
+53|Thanks.
+54|Egghead is in the New World.
+55|We're heading in the opposite direction.
+56|Be careful.
+57|Yeah.
+58|Best of luck to you.
+59|Man, this is freaky.
+60|Huh?
+61|Why are you being so nice to me?
+62|Pirates I get, but a Revolutionary?
+63|We both want to save Kuma.
+64|Yeah.
+65|Take care of my father!
+66|What would you like to ask us?
+67|Speak, King Cobra of Alabasta.
+68|Well...
+69|Where should I begin?
+70|History tells us that eight centuries ago,
+71|twenty monarchs came together to found the World Government.
+72|As the creators of this new world,
+73|these monarchs relocated their families to Mary Geoise,
+74|reigning over all thereafter as the Celestial Dragons.
+75|Among themselves, the twenty treated each other as equals, taking measures to ensure
+76|a sole monarch could never subjugate the others.
+77|They intentionally erected an empty throne, fencing it off with each of their weapons
+78|to symbolize that no one man could sit above all others.
+79|Meanwhile, in the twenty countries that lost their royal families,
+80|new monarchs were anointed and have ruled ever since.
+81|Because of this, the names of the First Twenty's royal families
+82|have been erased from their home countries.
+83|But Alabasta was different.
+84|Although Queen Nefertari Lili was counted amongst the First Twenty,
+85|she chose to return to Alabasta, rejecting the mantle of Celestial Dragon.
+86|As such, the Nefertari family continues there to this day.
+87|For that reason, only nineteen weapons surround the throne, technically speaking.
+88|All you have said is true.
+89|But what of it?
+90|Well, I've been poring over Alabasta's oldest texts.
+91|Our only glimpses into the Void Century are the books written in its aftermath.
+92|But I couldn't find her.
+93|Queen Lili wasn't mentioned once!
+94|You see, she never made it back to Alabasta.
+95|Thereafter, her younger brother ruled the country in her stead.
+96|Is there anything you can tell me about her?
+97|Is that what you wanted to ask us?
+98|About some matter 800 years past?
+99|It is indeed true that Queen Nefertari Lili alone chose to remain in her home country,
+100|but we were also under the impression she had returned to Alabasta.
+101|Her reasoning and destination...
+102|Well, I'm afraid these things are lost to time.
+103|Apologies.
+104|We have no idea.
+105|Then... what is the D?
+106|In truth, she penned a short letter 800 years ago.
+107|It has been passed down through our royal family for generations.
+108|Stop! I'm begging you!
+109|Please!
+110|Please!
+111|You're hurting me!
+112|Somebody, I implore you! Help me!
+113|I did it! Father, I did it!
+114|I didn't give up,
+115|and I nabbed myself a giant mermaid!
+116|Well done, Charlos!
+117|Somebody, please help me!
+118|Oh no...
+119|My dear Princess Shirahoshi...
+120|Whatever should I feed you?
+121|From this day forth, you shall serve as my personal steed into and around town!
+122|Shirahoshi is mine!
+123|Out of my way at once!
+124|This is exquisite!
+125|If you disobey me, I'll make you regret it!
+126|I refuse!
+127|Somebody, please!
+128|Somebody, please help me!
+129|Oh no!
+130|Daddy and our guards are in the Conference Tower...
+131|Please!
+132|Somebody!
+133|We can't just stand by...!
+134|Please...
+135|Let's run the hell away!
+136|No!
+137|Hey, mermaid!
+138|I heard you defy me just now!
+139|Disobedient wench!
+140|Begging for our help?! Honestly, how rude can you be?!
+141|It's not like she was gonna marry us anyway!
+142|Quite right!
+143|Who cares if that floozy survives?!
+144|Out of my way!
+145|Fools like you are as pliable as kelp!
+146|The Ryugu Kingdom!
+147|Don't defy them! They'll destroy your whole country!
+148|Huh?!
+149|Sorry! We should've never let you out of our sight!
+150|Brothers!
+151|Apologies for the wait!
+152|Now that we're here, everything will be all right!
+153|Let's go home!
+154|We'll leave this dreadful place forever!
+155|Brother Fukaboshi...
+156|I agree. You three should go home.
+157|But the mermaid stays. She's my newest pet, you see.
+158|Celestial Dragon scum!
+159|How dare you do that to our sister?!
+160|We'll make you pay!
+161|Get rid of them!
+162|Invincible Slave Kuma!
+163|Big Brother!
+164|Shirahoshi!
+165|Lady Rebecca!
+166|Don't worry! I'm coming!
+167|Rebecca! It's that man from before!
+168|How infuriating! I'll make him pay for this!
+169|Hey, Mjosgard!
+170|I can beat him up this time, right?!
+171|Certainly! I'll take full responsibility!
+172|The former Warlord of the Sea, Bartholomew Kuma...!
+173|You have my pity!
+174|But it changes nothing! Forward, my brothers!
+175|– Right! – Right!
+176|You have my permission to kill them, Kuma!
+177|They may be royals, but we can just buy our way out of trouble!
+178|They're only fishmen after all!
+179|Damn you!
+180|Prince Fukaboshi!
+181|You must remember your station!
+182|Get out of my way!
+183|Leave it to them!
+184|What's the difference between them and us, Mjosgard?!
+185|Look at how he's treating our sister!
+186|They can get away with it!
+187|As pirates, no nation is responsible for them!
+188|Mjosgard!
+189|I can't believe you struck me the other day!
+190|Kuma! Execute Mjosgard!
+191|Tontatta Combat...
+192|Eight-Impact Fist Secret Technique: Drill Dragon...
+193|Sir Leo! Sir Sai!
+194|Don't do it!
+195|He's a Celestial Dragon!
+196|...Tail Hammer!
+197|...Nail!
+198|Charlos!
+199|They're doomed!
+200|He's dead for sure!
+201|This is murder!
+202|The murder of a Celestial Dragon!
+203|The Marine admirals are going to show up!
+204|No, Kuma-bear!
+205|It's okay now! You don't have to listen to these bad men anymore!
+206|Let's go home together!
+207|What?!
+208|What is a giant doing here?!
+209|Morley!
+210|Karasu!
+211|I got the keys from Sabo!
+212|Who is that?!
+213|An intruder?!
+214|That's Morley!
+215|A commander of the Revolutionary Army!
+216|Okay! Going down!
+217|My darling boy!
+218|Esteemed Imu...!
+219|King Cobra is still here!
+220|Did he say "Imu"?!
+221|Lili...
+222|No one is supposed to sit there.
+223|No one man is allowed to bend the world to their own will!
+224|I will answer two of your questions, and you will answer one of my own, Cobra.
+225|Who in the world are you?!
+226|I know the name Imu.
+227|It must be a coincidence, but among the First Twenty...
+228|Do not pry.
+229|I will not answer.
+230|But to answer your other questions...
+231|"D" is...
+232|the name of the people who once opposed us.
+233|In recent years, it has reared its ugly head here and there...
+234|but these are mere echoes, ignorant to even the meaning of their own names.
+235|And just like everything else,
+236|it stems from Queen Lili's catastrophic blunder 800 years ago.
+237|Her blunder?
+238|Be it scholars researching the Void Century...
+239|or pirates hunting the poneglyphs in search of treasure...
+240|If it weren't for Lili's mistake that fateful day,
+241|the loathsome artifacts known as poneglyphs would not have been scattered all across the world.
+242|Given everything surrounding this past event...
+243|one cannot help but wonder.
+244|Was it truly a mistake that the poneglyphs were unleashed?
+245|Or was it premeditated?
+246|The answer to that...
+247|must be recorded in the letter Lili sent to Alabasta.
+248|This whole time, you've only referred to her as Queen Nefertari Lili.
+249|Why is that?
+250|Speak the entire name as it was signed on that letter.
+251|This is it.
+252|I don't think I'll be leaving this room alive.
+253|If I lied, I don't suppose there's any chance you'd let me go?
+254|I'm afraid your fate was sealed the moment you saw our Exalted Imu.
+255|He's right...
+256|It's the world's greatest taboo!
+257|What the hell is going on here?
+258|Something's clearly off.
+259|This is how it was signed.
+260|The queen of Alabasta, 800 years ago:
+261|Nefertari...
+262|D. Lili.
+263|"D"...
+264|Fire Fist!
+265|Rook Check!
+266|Where did you come from?!
+267|I was hoping I'd be able to take you all down,
+268|but I never thought I'd find hell at the top of the world.
+269|Talk about depressing!
+270|You're...
+271|Luffy's...
+272|brother, right?
+273|You would help me?
+274|Despite being a Revolutionary?
+275|Our real fight is against the people seated above the royals...
+276|These guys.
+277|But how do you know Luffy?
+278|He saved my life.
+279|That's so Luffy.
+280|Just keep it together!
+281|I'm getting you out of–
+282|Without me, you can make it.
+283|It's too late for me.
+284|Leave me behind!
+285|I'm saving you!
+286|I understand it now...
+287|I cannot permit you to die here!
+288|I need you to tell Luffy and Vivi...!
+289|Luffy and Princess Vivi?!
+290|Tell them that we share the moniker "D"!
+291|What?
+292|Is it a coincidence?
+293|Is what a coincidence?
+294|Well, both of you guys–
+295|They're done, they're done!
+296|They look so yummy!
+297|Hey! You can't take two at once!
+298|C'mon, I'm starving!
+299|But you can't–
+300|Yummy!
+301|Seriously, dude?
+302|Hey, it's really good!
+303|Sabo!
+304|You were just about to say something.
+305|Yeah.
+306|I wonder if it's a coincidence that you both have a "D" in your name.
+307|"D"?
+308|Monkey D. Luffy and Portgas D. Ace.
+309|There's a "D" in both.
+310|Oh, guess you're right.
+311|Well, who gives a crap about names?
+312|Do you want a "D" too, Sabo?
+313|What?!
+314|Sa D. Bo!
+315|Why'd you put it there?!
+316|Does it really matter?!
+317|Sa D. Bo! Sa D. Bo!
+318|I finally see the path that Alabasta must take...
+319|Stay with me, King Cobra!
+320|Keep it together!
+321|King Cobra!
+322|King Cobra...!
+323|"The poneglyphs–
+324|"Bear the flag of the dawn..."
+325|"Nefertari D. Lili."
+326|I'm counting on you, Sabo!
+327|King Cobra!
+328|You must live on!
+329|Inside Pangaea Castle The Holy Land, Mary Geoise
+330|Inside Pangaea Castle The Holy Land, Mary Geoise
+331|Pangaea Castle
+332|Pangaea Castle

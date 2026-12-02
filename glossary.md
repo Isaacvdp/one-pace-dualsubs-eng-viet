@@ -207,6 +207,19 @@ Keep lines short like subtitles. Keep Japanese honorifics the English subs keep
 - Buggy: ta/các ngươi, blustering; his crew calls him "Đội trưởng Buggy".
 - Opening and ending lyrics aren't translated (they're cut out of the videos). The next-episode narration and other repeated lines are translated once and reused by later episodes.
 
+### One Pace's Egghead (01-22) adds
+| English | Vietnamese |
+|---|---|
+| Sacred Yata Mirror / Cat-Cat Fruit: Leopard | Gương Thánh Yata / Trái Mèo Mèo: Dạng Báo |
+| Lineage Factor | Yếu tố Huyết thống |
+| Future Island / Freedom Fighters / Science Corps | Đảo Tương Lai / Chiến binh Tự do / Quân đoàn Khoa học |
+| Straw Hat Grand Fleet / Buggy's Delivery / President (Buggy) | Đại Hạm đội Mũ Rơm / Buggy's Delivery / Chủ tịch |
+| Seastone cuffs / Pacifista Mk. III / Vegaforce-01 | còng Hải Lâu Thạch / Pacifista Mk. III / Vegaforce-01 |
+| Isle-Isle / Swim-Swim / Horse-Horse Fruit: Pegasus | Trái Đảo / Trái Swim-Swim / Trái Ngựa: Thiên Mã |
+| Heavy Drinker / Corrupt King / Colossal Battleship / Hellhound | Bợm Nhậu / Vua Tham Nhũng / Thiết Giáp Hạm Khổng Lồ / Chó Địa Ngục |
+
+- Hancock's "-nyan" tic is dropped; Vegapunk's "-quasar" is kept. Lines with Vegapunk's garbled code text are left as in the English.
+
 ## Onigashima (HatSubs release, English read off the video)
 | English | Vietnamese |
 |---|---|

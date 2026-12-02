@@ -14,6 +14,8 @@ english/<arc>/check/NN.png, so only those need a look:
 Needs: pip install -r requirements.txt, and English installed as a Windows language.
 """
 import asyncio
+import collections
+import itertools
 import json
 import re
 from pathlib import Path
@@ -180,6 +182,76 @@ def is_known(word):
     return False
 
 
+_pairs = None
+
+
+def word_counts():
+    """How often each word, and each pair of neighbouring words, occurs in the English done so far."""
+    global _pairs
+    if _pairs is None:
+        here = Path(__file__).resolve().parent
+        uni, bi = collections.Counter(), collections.Counter()
+        for f in here.glob("work/*/*.en.txt"):
+            for line in f.read_text(encoding="utf-8", errors="ignore").splitlines():
+                ws = re.findall(r"[a-z']+", line.split("|", 1)[-1].replace(r"\N", " ").lower())
+                uni.update(ws)
+                bi.update(zip(["<s>"] + ws, ws + ["</s>"]))
+        _pairs = uni, bi
+    return _pairs
+
+
+# Letters Windows' text recognition mixes up in One Pace's handwriting-like font (Impress BT):
+# "t" comes out as f } * {, "s" and "y" as g, an apostrophe as l or 1.
+CONFUSED = {"f": "ft", "}": "}t", "*": "*t", "{": "{t", "g": "gsy", "G": "GSY", "l": "l'", "1": "1l'",
+            "j": "jy", "q": "qg"}
+
+
+def _core(w):
+    return re.sub(r"^[^A-Za-z']+|[^A-Za-z']+$", "", w).lower()
+
+
+def _real(w):
+    k = _core(w)
+    if not k:
+        return False
+    if "'" in k:
+        return bool(re.fullmatch(r"[a-z]+'(s|t|ll|re|ve|d|m)", k)) and (
+            k in word_counts()[0] or is_known(k.split("'")[0]))
+    return is_known(k)
+
+
+def repair(text):
+    """Undo the usual letter mix-ups: each word becomes the spelling that is a real word and fits
+    best between its neighbours ("If's all gour faulf" -> "It's all your fault")."""
+    uni, bi = word_counts()
+    segments = []
+    for seg in text.split(r"\N"):
+        ws = seg.split(" ")
+        for i, w in enumerate(ws):
+            spots = [j for j, c in enumerate(w) if c in CONFUSED]
+            if not spots or len(spots) > 8 or not re.search(r"[A-Za-z]", w):
+                continue
+            prev = _core(ws[i - 1]) if i else "<s>"
+            nxt = _core(ws[i + 1]) if i + 1 < len(ws) else "</s>"
+            best, top = w, None
+            for combo in itertools.product(*[CONFUSED[w[j]] for j in spots]):
+                c = list(w)
+                for j, ch in zip(spots, combo):
+                    c[j] = ch
+                cand = "".join(c)
+                if not _real(cand):
+                    continue
+                k = _core(cand)
+                score = 3 * (bi[(prev, k)] + bi[(k, nxt)]) + uni[k] ** 0.5 + (2 if cand == w else 0)
+                if top is None or score > top:
+                    best, top = cand, score
+            if i == 0 and w[:1] in "gG" and best[:1] in "sy":   # "go" at the start was "So"
+                best = best[0].upper() + best[1:]
+            ws[i] = best
+        segments.append(" ".join(ws))
+    return r"\N".join(segments)
+
+
 def problems(text):
     """How doubtful a reading is: 0 looks fine; unreadable lines are the worst."""
     if not text:
@@ -226,6 +298,9 @@ def transcribe(video, out, check_dir, ep):
             best = None
             for crop in crops:   # the reading that looks most like real English wins
                 text = tidy(await read(engine, crop, 215, cv2, np))
+                fixed = repair(text)
+                if problems(fixed) <= problems(text):
+                    text = fixed
                 score = problems(text)
                 if best is None or score < best[0]:
                     best = (score, text, crop)

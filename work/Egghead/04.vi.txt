@@ -1,0 +1,699 @@
+1|– Gì cơ?! – Gì cơ?!
+2|Vegapunk đó sao?!
+3|Mấy người ồn ào quá...
+4|Vegapunk!
+5|Tôi cực kỳ ngưỡng mộ ông!
+6|Tôi đã dành trọn hai năm...
+7|ở quê hương ông, Baldimore...
+8|để mày mò trong phòng thí nghiệm của ông!
+9|Tôi có bao nhiêu thứ muốn cho ông xem!
+10|Này!
+11|Là người máy khổng lồ...
+12|trong mơ của tôi!
+13|Không biết nó to gấp mấy lần General Franky nhỉ?
+14|Trời, Luffy với Chopper bỏ lỡ hay thật!
+15|Vegapunk đúng là gái đẹp!
+16|Làm ơn cho tôi xem quần lót của cô!
+17|Dễ thương!
+18|Quần lót!
+19|Người máy khổng lồ!
+20|Siêu!
+21|Khoan!
+22|Sao vậy, Robin?
+23|Vegapunk? Là phụ nữ sao...?
+24|Chuyện này tôi mới nghe lần đầu!
+25|Đúng là vậy mà!
+26|Tất nhiên tôi không phải Stella rồi!
+27|Stella?
+28|Tôi là Punk-02,
+29|Vegapunk Lilith!
+30|Lilith? Punk-02?
+31|Ngân sách nghiên cứu của bọn tôi lúc nào cũng eo hẹp!
+32|Nên nộp kho báu của mấy người ra đi!
+33|Xong rồi tôi sẽ đi!
+34|Gì cơ?!
+35|Cô nói gì vậy?! Biển này lạnh cóng!
+36|Đã cứu bọn tôi thì phải cứu cho trót chứ!
+37|Tôi đâu có định cứu mấy người!
+38|Lẽ ra không tàu nào vào được vùng biển này!
+39|Bọn tôi có hệ thống an ninh đánh chìm bất cứ ai thử vào!
+40|Đây này...
+41|vũ khí Hải Thú!
+42|Vũ khí Hải Thú ư?!
+43|Tuyệt quá!
+44|Thôi bỏ đi, tôi chán rồi!
+45|Ôi không!
+46|Robin!
+47|Nếu mấy người không muốn bơi...
+48|thì...
+49|nộp kho báu ra đi!
+50|Vâng, thưa cô!
+51|Này, Lilith!
+52|Cô đang làm gì vậy?
+53|Im đi, Shaka! Tôi chỉ làm việc tôi vẫn làm thôi!
+54|Lại đi cướp bóc nữa sao?!
+55|Hãy có chút tự trọng của một nhà khoa học!
+56|Tự trọng không nuôi nổi nghiên cứu của bọn tôi!
+57|Cô ta đang nói chuyện với ai vậy?
+58|Đừng có lên mặt dạy đời với tôi!
+59|Họ sẽ không đầu hàng đâu.
+60|Đó là băng hải tặc Mũ Rơm.
+61|Thuyền trưởng của họ vừa được phong Tứ Hoàng.
+62|Tôi biết mà!
+63|Một Tứ Hoàng chắc chắn giàu kho báu lắm!
+64|Vậy thì cô đã phạm sai lầm nghiêm trọng rồi.
+65|Sai lầm?
+66|Hải thú đã bao vây họ rồi!
+67|Họ không có đường thoát!
+68|Không, cô đã đánh giá thấp họ.
+69|Hãy nhìn kiếm sĩ trên tàu.
+70|Đó là Thợ Săn Hải Tặc Zoro, người có giá 1 tỷ 111 triệu beri.
+71|Anh ta bình tĩnh vì biết có thể giết cô ngay lập tức từ chỗ đó.
+72|Người phụ nữ phía sau anh ta, Đứa Trẻ Ác Quỷ Nico Robin, cũng vậy.
+73|Mà làm sao họ có thể đánh bại ngần này vũ khí Hải Thú chứ?!
+74|Kẻ mạnh biết suy ra mục tiêu nào cần ưu tiên!
+75|Cô mới là người gặp rắc rối.
+76|Vậy mấy đứa nhóc kia...
+77|chỉ là mồi nhử sao?!
+78|– Ngầu quá! – Ngầu quá!
+79|Tôi sơ ý rồi!
+80|Này, Vegapunk!
+81|Bọn tôi có vài yêu cầu mà ông phải đáp ứng...
+82|Hiểu chưa?
+83|C-Các người đang đe dọa tôi à?!
+84|Không sao.
+85|Đưa họ đến đây.
+86|Tôi hứng thú với băng này.
+87|Cậu từng đến đây chưa?
+88|Rồi, hồi còn nhỏ. Lúc đó chỉ là một phòng thí nghiệm bình thường.
+89|Vậy sao cậu quay lại?
+90|Cậu nói có việc với Vegapunk...
+91|Tùy vào câu trả lời của ông ta...
+92|có thể ông ta sẽ phải chết!
+93|Khoan đã!
+94|Có chuyện gì vậy?!
+95|Bố tôi...
+96|Vegapunk đã biến ông ấy thành người máy.
+97|Người máy ư?! Ngầu quá!
+98|Đồ chết tiệt!
+99|Đến giờ, ông ấy đã mất hết nhân tính...
+100|Ông ấy còn không biết mình là ai...
+101|Ông ấy chỉ còn là một vũ khí sống.
+102|Thật quá tàn nhẫn...
+103|Đúng vậy, và tôi sẽ bắt ông ta trả giá.
+104|Tôi thật sự xin lỗi, Bogey!
+105|Bo-nn-ey!
+106|Tôi xin lỗi, Bonney!
+107|Cứ leo lên!
+108|Tôi nghĩ từ đây ta lên được mặt đất.
+109|Được!
+110|Ồ! Sắp tới rồi!
+111|Tôi háo hức quá!
+112|Đợi tôi nhé, đồ ăn!
+113|Chúng ta lên được mặt đất rồi!
+114|Được rồi, đi tìm đồ ăn thôi–
+115|Luffy! Cậu thấy gì vậy?
+116|Tôi đi với cậu!
+117|À đúng rồi!
+118|Tôi đã gặp Sabo ở Mary Geoise.
+119|Thôi, tạm thời vậy cũng được.
+120|Mấy thứ này là gì vậy?!
+121|Người máy khổng lồ ư?!
+122|Cái quái gì vậy...?
+123|Quái vật vũ trụ ư?!
+124|Nhiều thứ bay quá!
+125|Tuyệt quá!
+126|Được rồi! Tôi sẽ cưỡi thứ đó!
+127|Luffy! Cẩn thận!
+128|Này! Bọn tôi là kẻ xâm nhập đấy!
+129|Gum-Gum...
+130|Nghe đã!
+131|Rocket!
+132|Thứ đó nuốt Luffy rồi!
+133|Cậu có sao không?! Luffy!
+134|Hả? Tôi tưởng mình bị nuốt rồi...
+135|Một ly parfait khổng lồ!
+136|Đồ ăn!
+137|Bánh quy! Trái cây!
+138|Này! Cậu đi đâu vậy?!
+139|Chắc chắn là cái bẫy!
+140|Parfait!
+141|Đồ ăn!
+142|Nhiều kem quá trời!
+143|– Ăn thôi! – Ăn thôi!
+144|– Cái quái gì vậy?! – Cái quái gì vậy?!
+145|Hả?! Tay tôi xuyên qua nó!
+146|Cái này là gì vậy?!
+147|Nó ở đó, mà tôi không chạm được!
+148|Làm tôi càng đói hơn!
+149|Không ăn được!
+150|Đừng nói là, chúng ta...
+151|Gì cơ?! Luffy!
+152|Chẳng lẽ chúng ta chết mà không biết sao?!
+153|Chúng ta chết rồi ư?!
+154|Khoan đã, Luffy.
+155|Im đi! Tôi chết rồi!
+156|Cậu không chết đâu!
+157|Vậy sao lại thế này?
+158|Không phải vì chúng ta là ma.
+159|Hình như...
+160|Đúng như tôi nghĩ...
+161|Ly parfait này là hình ba chiều.
+162|Holo-holo...?
+163|Vậy là không có đồ ăn sao?!
+164|Chẳng đời nào họ để đồ ăn bày ra giữa chỗ trống như vậy.
+165|Dù vậy, đây là lần đầu tôi thấy hình ba chiều.
+166|Cái quái gì vậy?! Bọn họ sẽ phải trả giá!
+167|Một hình ảnh ba chiều tạo ra từ ánh sáng.
+168|Giống thứ trong truyện tranh hay thế giới thần tiên.
+169|Hình ảnh ư?!
+170|Thảo nào tôi xuyên qua con quái vật vũ trụ đó!
+171|Người máy khổng lồ kia chắc cũng là hình ba chiều.
+172|Dù sao thì cũng chẳng ai làm được thứ như vậy.
+173|Này!
+174|Xem thứ này đi!
+175|Không biết là gì?
+176|Có mấy nút bấm có hình đồ ăn.
+177|Cậu không để ý gì sao?
+178|Thôi bỏ đi. Mọi thứ trên đảo này đều giả hết.
+179|Tôi vừa để ý ra...
+180|Dù biển xung quanh lạnh cóng, nơi này lại khá ấm.
+181|Đúng vậy.
+182|Trông như vùng nhiệt đới,
+183|nhưng chắc chắn đây là đảo mùa đông.
+184|Khí hậu ấm áp này là nhờ hệ thống điều hòa đảo của tôi.
+185|Tôi điều khiển nhiệt độ của cả hòn đảo thông qua mặt đất.
+186|Hình như tao chưa từng thấy lũ chúng mày...
+187|Cô ta còn to hơn cả Kaido!
+188|Mà thôi, không sao!
+189|Ở đây ấm áp dễ chịu, cứ thoải mái ở lại nhé!
+190|Tôi đang trên đường đi làm,
+191|nên tôi đi đây!
+192|Này, bà chị to xác!
+193|Tôi đói!
+194|Bà làm ly parfait giả đó, đúng không?!
+195|Ồ, nếu cậu đói...
+196|Chắc cậu cũng là holo-holo!
+197|Gì cơ? Tôi đánh trúng cô ta! Cô ta là thật sao?!
+198|Đừng có nói nhảm kiểu "đánh trúng, là thật" nữa!
+199|Cậu làm gì vậy, đồ ngu?!
+200|Xin lỗi...
+201|Ôi không!
+202|Chắc chắn cô ta là thật!
+203|Gì thế?
+204|Gì thế?
+205|Gì thế?
+206|Cảm giác này... Mùi này...
+207|Một suất hamburger kèm khoai tây chiên và nước uống!
+208|– Thật sao?! – Thật sao?!
+209|Không phải holo-holo à?!
+210|Tôi chạm vào được không?
+211|Tôi ăn được không?
+212|– Ngon quá! – Ngon quá!
+213|Thật một trăm phần trăm!
+214|Khoan... Mà ai làm ra vậy?!
+215|Chẳng phải là cái này sao?!
+216|Đó không phải người...
+217|...nhưng khi cậu ấy bấm nút thì đồ ăn ra.
+218|Miễn có đồ ăn thì cần gì quan tâm?! Bấm cái tiếp theo đi!
+219|Để tôi!
+220|Bít tết! Cơm omelet! Thịt chiên xù!
+221|– Ngon quá! – Ngon quá!
+222|Tiếp, tiếp nữa!
+223|Bánh kẹo bông!
+224|Không, pizza!
+225|Mấy món này trước!
+226|Ramen, gà rán và xúc xích!
+227|Khoan! Nếu bấm hết thì có khi tất cả ra cùng lúc!
+228|Cậu là thiên tài!
+229|Nghĩ hay lắm, Chopper!
+230|Có nịnh tôi cũng chẳng được gì đâu!
+231|Chọn món đi, Jinbe!
+232|Tôi không cần, cảm ơn.
+233|Ngon!
+234|Ngon!
+235|Ngon!
+236|Ngon!
+237|Ngon!
+238|Ngon!
+239|Ngon!
+240|Ngon!
+241|Ngon!
+242|Ngon!
+243|Ngon!
+244|Ngon!
+245|Ngon!
+246|Ngon!
+247|Ngon!
+248|Ngon!
+249|Ngon!
+250|Ngon!
+251|Ngon!
+252|Ngon!
+253|Ngon!
+254|Ngon!
+255|Ngon!
+256|Ngon!
+257|Chà, mấy người ăn nhiều thật.
+258|Tất nhiên rồi! Tôi đói muốn chết mà!
+259|Tôi cũng vậy!
+260|Tôi cũng vậy!
+261|Thử cái này đi!
+262|Tôi mừng là họ thích.
+263|Chuyện gì vậy?
+264|Cái thiết bị đó là gì?
+265|Tò mò hả?
+266|Đây là máy nấu ăn tự động của tôi!
+267|Chỉ cần có nguyên liệu,
+268|nó làm được 500 món trong chưa đầy một phút!
+269|Chế độ "làm món từ đồ thừa" đặc biệt tiện lợi!
+270|Nếu nó được chế tạo đúng theo bản thiết kế!
+271|Nhưng bọn tôi thiếu kỹ thuật viên để sản xuất hàng loạt!
+272|Hệ thống điều hòa đảo cũng vậy.
+273|Nếu điều khiển được nhiệt độ cả một hòn đảo,
+274|thì ta có thể theo dõi chỉ số sinh học của mọi sinh vật!
+275|Tôi đã tạo ra những phát minh tuyệt vời như vậy,
+276|nhưng hoàn cảnh không cho phép tôi phát huy hết tiềm năng của chúng!
+277|Nếu có tiền, tôi còn điều khiển được cả thời tiết!
+278|Thế giới thiếu công nghệ! Tôi cần thêm vốn!
+279|Tôi làm việc chăm chỉ để phát minh như vậy, sao lại ra nông nỗi này?!
+280|Đừng có đùa giỡn với tôi nữa!
+281|Không đủ nguồn lực!
+282|Cô ta đấm vào hình ba chiều!
+283|Tôm chiên!
+284|Bánh waffle!
+285|À, đỡ hơn nhiều rồi!
+286|Sao có thể như vậy?
+287|Sao cô đấm được hình ba chiều?
+288|Tò mò hả? Để tôi giải thích.
+289|Với găng tay áp lực ánh sáng này, ánh sáng không còn là thứ chỉ để nhìn nữa.
+290|Chào!
+291|Khi chạm vào thứ gì, các cậu cảm nhận nó là vật rắn, đúng không?
+292|Gì cơ? Vậy cô ta không phải thật sao?
+293|Không phải thật sao?
+294|Luffy, nhìn kìa!
+295|Phù, vậy cô ấy không phải thật...
+296|Tôi cứ tưởng chắc chắn là thật...!
+297|Đừng hỏi cái gì thật cái gì giả nữa!
+298|Tự mình quyết định đi!
+299|Theo tôi, khái niệm đó chỉ là tàn dư của quá khứ!
+300|Ngon quá trời!
+301|Cậu còn không thèm nghe nữa!
+302|Rốt cuộc cô là ai?
+303|Tôi á?
+304|Tôi chỉ là...
+305|một nhà khoa học thiên tài bình thường nhận làm thuê,
+306|Tiến sĩ Vegapunk!
+307|Ngon!
+308|Cô là Tiến sĩ Vegapunk sao?!
+309|Koby đã kể tôi nghe hết về cô!
+310|Cô to quá! Mà còn trẻ nữa!
+311|Nói bậy!
+312|Cô ta đang nói gì vậy?
+313|Vậy, kế hoạch là gì?
+314|Nghe này. Thế giới chỉ có một Vegapunk,
+315|nhưng vì là thiên tài nên ông ta bận tối mắt tối mũi.
+316|Ông ta thiếu thời gian đến mức nhận mọi sự giúp đỡ có thể.
+317|Rồi ông ta chợt nghĩ ra...
+318|"Nếu mình tách thành sáu cơ thể thì sao?"
+319|Ông ta gọi những bản sao đó là các Vệ tinh.
+320|Nói cách khác, sáu Vệ tinh này đều là Vegapunk!
+321|Cô thật sự mong tôi tin chuyện vô lý này sao?
+322|Thiên tài đúng là phiền phức.
+323|Vậy nhiệm vụ của ta là đưa nhóc này về Egghead và tiêu diệt toàn bộ các Vegapunk.
+324|Phòng thí nghiệm có đầy tài sản quý giá.
+325|Cố đừng làm hỏng chúng khi làm việc.
+326|Ta được giao nhiệm vụ tiêu diệt người hữu ích nhất thế giới.
+327|Chuyện này có liên quan đến chuyện xảy ra với Lulusia hôm nọ không?
+328|Đừng tọc mạch.
+329|Ngươi quá sắc sảo, có hại cho chính mình.
+330|Tôi đồng ý!
+331|Đừng lôi bọn tôi vào chuyện gì cả, Lucci!
+332|Chà, thỏa mãn thật!
+333|Mọi người sẽ ngạc nhiên khi thấy cái máy làm đồ ăn.
+334|Tiếc là họ chưa tới. Cái này là nhất!
+335|Này, cậu nghĩ Sanji có nổi giận không?
+336|Mấy cậu ăn no căng bụng rồi đấy!
+337|Bụng các cậu đầy muốn nổ tung!
+338|Không, tôi lúc nào cũng thế này.
+339|Thôi, tôi phải bay đây!
+340|Khoan, cô đi rồi sao?
+341|Công việc của tôi là bạo lực!
+342|Công việc kiểu gì vậy?
+343|Họ là ai vậy?
+344|Chà, đây là phòng thí nghiệm...
+345|Chắc họ là các nhà nghiên cứu.
+346|Lúc trước thị trấn vắng tanh, giờ họ lại ra...
+347|Có lẽ họ đã đề phòng chúng ta.
+348|Mấy bộ đồ đó không nặng quá cho một đảo nhiệt đới sao?
+349|Ồ?
+350|Luffy đâu rồi?
+351|Đây là câu trả lời.
+352|Gì cơ?!
+353|Coi chừng cái mũ!
+354|Luffy!
+355|Cậu ở trong đó à?
+356|Này, mọi người!
+357|Thấy sao? Tôi trông thế nào?
+358|Lạ quá!
+359|Không nặng sao?
+360|Thật ra nhẹ lắm!
+361|Mà còn mát nữa!
+362|Thời trang quá.
+363|Tôi cũng muốn một bộ!
+364|Cậu lấy ở đâu vậy?
+365|Cái này!
+366|Họ cho cả đồ ăn lẫn quần áo sao?!
+367|Hòn đảo này tuyệt nhất!
+368|Nói thật, nãy giờ tôi thấy dính nhớp vì nước biển!
+369|Xin hãy chọn trang phục ưa thích.
+370|Ưa thích ư?
+371|Đồ chiến đấu!
+372|Tôi tự cởi ra được!
+373|Cậu nói đúng!
+374|Siêu nhẹ luôn!
+375|Đôi giày này làm tôi cảm giác như đang bay!
+376|Tuyệt quá!
+377|Tương lai!
+378|Còn có cả phong cách nhiệt đới nữa.
+379|Trông ngầu lắm, Jinbe!
+380|Vậy sao? Vừa vặn để cải trang.
+381|Dù có lẽ chúng ta đã qua giai đoạn đó rồi...
+382|Thôi, tôi đi tìm vũ khí và dạy cho Vegapunk một bài học.
+383|Hẹn gặp lại.
+384|Giữ gìn sức khỏe nhé, Bonney!
+385|Cảm ơn nhiều!
+386|Này!
+387|Là Kuma.
+388|Kuma ư?!
+389|Chỉ mình tôi thấy, hay ông ta đang tìm chúng ta?
+390|Mọi người, tránh ra!
+391|Gì cơ?!
+392|Ông ta sắp lao tới!
+393|Ông ta đang đuổi theo chúng ta!
+394|Này!
+395|Chuyện gì vậy? Nói cho tôi biết!
+396|Cứ chạy đi!
+397|Ôi trời!
+398|Ăn quỵt. Ăn cắp.
+399|Tia laser tới kìa!
+400|Tôi đâu biết phải trả tiền! Nó ra khi tôi đá vào!
+401|Đó là phá hoại, Luffy.
+402|Họ định giết bọn mình chỉ vì ăn quỵt sao?!
+403|Hơi quá đáng thật.
+404|Phải chống trả không thì nguy mất!
+405|Bọn mình là hải tặc, nhưng đây là tự vệ.
+406|Được rồi! Tôi không muốn thế này, nhưng...
+407|Gum-Gum...
+408|Khoan!
+409|Này! Cô bị sao vậy, Bonney?!
+410|Nếu ông ta định bắn laser thì ít nhất cũng để tôi đấm–
+411|Đó là bố tôi...
+412|Người thân...
+413|duy nhất còn lại của tôi!
+414|Gì cơ?!
+415|Bố cô bị biến thành người máy...
+416|...chính là Kuma ư?!
+417|Nên làm ơn đi!
+418|Đừng làm hại bố tôi!
+419|Chạy đi, đồ ngốc!
+420|Là Pacifista!
+421|Bonney!
+422|Bonney!
+423|Đóng van hai!
+424|Mau đóng kín lại!
+425|Ở đây nữa!
+426|Có thứ gì đó phía trước!
+427|Né đi!
+428|Không được, Thuyền trưởng! Không cắt đuôi được chúng!
+429|Ta đâu để các ngươi thoát!
+430|Thêm một đòn như vậy nữa, áp suất nước sẽ nghiền nát tàu!
+431|Giờ không trốn được nữa rồi!
+432|Nổi lên thôi.
+433|Vào bờ gần đây! Hướng đông bắc!
+434|– Rõ, Thuyền trưởng! – Rõ, Thuyền trưởng!
+435|Hướng vào đất liền!
+436|Bẻ lái mạnh sang mạn phải!
+437|Chuẩn bị chiến đấu! Nhanh lên!
+438|Tôi bị sao vậy?
+439|Dù sao thì chúng ta gặp rắc rối rồi!
+440|– Thuyền trưởng dễ thương quá! – Thuyền trưởng dễ thương quá!
+441|Nói lại lần nữa là tao giết!
+442|– Nhưng ngài dễ thương mà! – Nhưng ngài dễ thương mà!
+443|Ôi trời!
+444|Ngay cả tôi...
+445|Giới tính của tôi bị đổi rồi!
+446|Đừng chạm vào người bị nhiễm!
+447|X-Xin lỗi...
+448|Đó là năng lực lây nhiễm!
+449|Nó đổi giới tính của người ta!
+450|Nhưng tôi đã học được một điều khi chiến đấu với các Tứ Hoàng.
+451|Có thể phá vỡ nó!
+452|Nếu dùng đủ haki...
+453|thì có thể vô hiệu hóa sức mạnh Trái Ác Quỷ!
+454|Chúng ta nổi lên rồi, Thuyền trưởng!
+455|Tôi khỏi rồi!
+456|Tốt.
+457|Đúng là thuyền trưởng của chúng ta!
+458|Không có thời gian nghỉ ngơi đâu.
+459|Cập tàu! Chúng ta lên bờ!
+460|– Rõ, thưa ngài! – Rõ, thưa ngài!
+461|Hắn chữa được bệnh rồi sao?
+462|Chắc xứng đáng với khoản tiền truy nã ba tỷ beri đó.
+463|Đúng vậy.
+464|Kháng thể của người được chữa lây lan y như chính căn bệnh.
+465|Ta tin là các ngươi đã thích bệnh nữ hóa của ta.
+466|Burgess! Đến đảo thôi.
+467|Rõ ngay!
+468|Gì cơ?! Ngọn núi đang di chuyển!
+469|Này! Có ai đó ở sâu trong đảo!
+470|Sức mạnh Trái Strong-Strong này là nhất!
+471|Burgess ư?!
+472|Sao hắn nhấc nổi cả một ngọn núi?!
+473|Chúng đến đây từ lúc nào vậy?!
+474|Chắc là một Trái Ác Quỷ khác.
+475|Sức mạnh siêu phàm, lây nhiễm, dịch chuyển tức thời:
+476|Săn Trái Ác Quỷ đã cho chúng những sức mạnh phi lý!
+477|Thảo nào tiền truy nã của chúng cứ tăng!
+478|Room!
+479|Amputate!
+480|Lâu rồi không gặp, Trafalgar Law!
+481|Râu Đen!
+482|Sao ngươi lại ở đây?!
+483|Đừng lạnh lùng vậy chứ!
+484|Chúng ta đều là thành viên Thế hệ Tồi tệ nhất mà!
+485|Commodore!
+486|Stronger nói ngài nặng quá...
+487|và tôi đồng ý...
+488|Giữa ngươi, Mũ Rơm và Kid...
+489|Ta biết sẽ có một trong ba ngươi đến đây từ Wano!
+490|Không ngờ Kaido và Big Mom lại thua!
+491|Thế giới đảo lộn hết rồi!
+492|Và ta thích điều đó!
+493|Dĩ nhiên Kaido cũng có một cái, đúng không?
+494|Các ngươi tìm được mấy cái rồi?
+495|Ta sẽ lấy hết Road Poneglyph của các ngươi!
+496|Ta cũng vậy!
+497|Kẻ thắng...
+498|lấy tất cả!
+499|Lilith Ác Nữ
+500|Lilith Ác Nữ
+501|Lilith Ác Nữ
+502|Lilith Ác Nữ
+503|Lilith Ác Nữ
+504|Lilith Ác Nữ
+505|Lilith Ác Nữ
+506|Lilith Ác Nữ
+507|Lilith Ác Nữ
+508|Lilith Ác Nữ
+509|Lilith Ác Nữ
+510|Lilith Ác Nữ
+511|Lilith Ác Nữ
+512|Lilith Ác Nữ
+513|Lilith Ác Nữ
+514|Lilith Ác Nữ
+515|Lilith Ác Nữ
+516|Lilith Ác Nữ
+517|Lilith Ác Nữ
+518|Lilith Ác Nữ
+519|Lilith Ác Nữ
+520|Lilith Ác Nữ
+521|Lilith Ác Nữ
+522|Lilith Ác Nữ
+523|Lilith Ác Nữ
+524|Lilith Ác Nữ
+525|Lilith Ác Nữ
+526|Lilith Ác Nữ
+527|Lilith Ác Nữ
+528|Lilith Ác Nữ
+529|Lilith Ác Nữ
+530|Lilith Ác Nữ
+531|Lilith Ác Nữ
+532|Lilith Ác Nữ
+533|Lilith Ác Nữ
+534|Lilith Ác Nữ
+535|Lilith Ác Nữ
+536|Lilith Ác Nữ
+537|Lilith Ác Nữ
+538|Lilith Ác Nữ
+539|Lilith Ác Nữ
+540|Lilith Ác Nữ
+541|Lilith Ác Nữ
+542|Lilith Ác Nữ
+543|Lilith Ác Nữ
+544|Lilith Ác Nữ
+545|Lilith Ác Nữ
+546|Lilith Ác Nữ
+547|Lilith Ác Nữ
+548|Lilith Ác Nữ
+549|Lilith Ác Nữ
+550|Lilith Ác Nữ
+551|Lilith Ác Nữ
+552|Lilith Ác Nữ
+553|Lilith Ác Nữ
+554|Lilith Ác Nữ
+555|Lilith Ác Nữ
+556|Lilith Ác Nữ
+557|Lilith Ác Nữ
+558|Lilith Ác Nữ
+559|Lilith Ác Nữ
+560|Lilith Ác Nữ
+561|Lilith Ác Nữ
+562|Lilith Ác Nữ
+563|Lilith Ác Nữ
+564|Lilith Ác Nữ
+565|Lilith Ác Nữ
+566|Lilith Ác Nữ
+567|Lilith Ác Nữ
+568|Shaka Công Chính
+569|Shaka Công Chính
+570|Shaka Công Chính
+571|Shaka Công Chính
+572|Shaka Công Chính
+573|Shaka Công Chính
+574|Shaka Công Chính
+575|Shaka Công Chính
+576|Shaka Công Chính
+577|Shaka Công Chính
+578|Shaka Công Chính
+579|Shaka Công Chính
+580|Shaka Công Chính
+581|Shaka Công Chính
+582|Shaka Công Chính
+583|Shaka Công Chính
+584|Shaka Công Chính
+585|Shaka Công Chính
+586|Shaka Công Chính
+587|Shaka Công Chính
+588|Shaka Công Chính
+589|Shaka Công Chính
+590|Shaka Công Chính
+591|Shaka Công Chính
+592|Shaka Công Chính
+593|Shaka Công Chính
+594|Shaka Công Chính
+595|Shaka Công Chính
+596|Shaka Công Chính
+597|Shaka Công Chính
+598|Shaka Công Chính
+599|Shaka Công Chính
+600|Shaka Công Chính
+601|Shaka Công Chính
+602|Shaka Công Chính
+603|Shaka Công Chính
+604|Shaka Công Chính
+605|Shaka Công Chính
+606|Shaka Công Chính
+607|Shaka Công Chính
+608|Shaka Công Chính
+609|Shaka Công Chính
+610|Shaka Công Chính
+611|Shaka Công Chính
+612|Shaka Công Chính
+613|Shaka Công Chính
+614|Shaka Công Chính
+615|Shaka Công Chính
+616|Shaka Công Chính
+617|Shaka Công Chính
+618|Shaka Công Chính
+619|Shaka Công Chính
+620|Shaka Công Chính
+621|Shaka Công Chính
+622|Shaka Công Chính
+623|Shaka Công Chính
+624|Shaka Công Chính
+625|Shaka Công Chính
+626|Shaka Công Chính
+627|Shaka Công Chính
+628|Shaka Công Chính
+629|Shaka Công Chính
+630|Shaka Công Chính
+631|Shaka Công Chính
+632|Shaka Công Chính
+633|Shaka Công Chính
+634|Shaka Công Chính
+635|Shaka Công Chính
+636|Shaka Công Chính
+637|Shaka Công Chính
+638|Shaka Công Chính
+639|Shaka Công Chính
+640|Shaka Công Chính
+641|Shaka Công Chính
+642|Tân Thế Giới
+643|Tân Thế Giới
+644|Tân Thế Giới
+645|Tiến sĩ Vegapunk
+646|Tiến sĩ Vegapunk
+647|Kaku, Lucci và Stussy
+648|Kaku, Lucci và Stussy
+649|Cipher Pol Aigis 0 (Sát thủ Đeo Mặt nạ)
+650|Cipher Pol Aigis 0 (Sát thủ Đeo Mặt nạ)
+651|Recycollie
+652|Recycollie
+653|Một vùng biển, Tân Thế Giới
+654|Một vùng biển, Tân Thế Giới
+655|Một vùng biển, Tân Thế Giới
+656|Doc Q
+657|Doc Q
+658|(Trái Bệnh Tật)
+659|(Trái Bệnh Tật)
+660|Van Augur
+661|Van Augur
+662|(Trái Dịch Chuyển)
+663|(Trái Dịch Chuyển)
+664|Jesus Burgess
+665|Jesus Burgess
+666|(Trái Strong-Strong)
+667|(Trái Strong-Strong)
+668|Stronger
+669|Stronger
+670|(Trái Ngựa: Thiên Mã, hệ Thần thoại)
+671|(Trái Ngựa: Thiên Mã, hệ Thần thoại)
+672|Atlas Phẫn Nộ
+673|Atlas Phẫn Nộ
+674|Atlas Phẫn Nộ
+675|Atlas Phẫn Nộ
+676|Atlas Phẫn Nộ
+677|Atlas Phẫn Nộ
+678|Atlas Phẫn Nộ
+679|Atlas Phẫn Nộ
+680|Atlas Phẫn Nộ
+681|Atlas Phẫn Nộ
+682|Atlas Phẫn Nộ
+683|Atlas Phẫn Nộ
+684|Atlas Phẫn Nộ
+685|Atlas Phẫn Nộ
+686|Atlas Phẫn Nộ
+687|Atlas Phẫn Nộ
+688|Atlas Phẫn Nộ
+689|Atlas Phẫn Nộ
+690|Atlas Phẫn Nộ
+691|Atlas Phẫn Nộ
+692|Atlas Phẫn Nộ
+693|Atlas Phẫn Nộ
+694|Atlas Phẫn Nộ
+695|Atlas Phẫn Nộ
+696|Atlas Phẫn Nộ
+697|Atlas Phẫn Nộ
+698|Atlas Phẫn Nộ
+699|Atlas Phẫn Nộ

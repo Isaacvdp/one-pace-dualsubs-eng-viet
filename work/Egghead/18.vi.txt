@@ -1,0 +1,417 @@
+1|Bài học một.
+2|Một ông già và một đứa bé bị kẹt trên hòn đảo đầy thú ăn thịt người.
+3|Cậu một mình lao đến cứu, nhưng thuyền chỉ chở được hai người.
+4|Cậu làm gì?
+5|Ừm...
+6|Em nghĩ ra rồi!
+7|Được! Em sẽ cho hai người đó đi thuyền, còn em ở lại!
+8|Như vậy cả hai sẽ–
+9|Đồ ngốc!
+10|Ái!
+11|Sai rồi!
+12|Lão già đó đã qua thời đỉnh cao rồi.
+13|Cứ bỏ lão lại!
+14|– Cái gì?! – Cái gì?!
+15|Khoan đã, Phó Đô đốc Garp!
+16|Các cậu vào Hải Quân để cứu ai?
+17|Các cậu...
+18|vào Hải Quân...
+19|để cứu ai?
+20|Cái gì có thể làm ra thế này với một tàu chiến?
+21|Có phải một trận chiến khủng khiếp nào không?
+22|Không...
+23|Đó là bao cát tàu chiến.
+24|Hạm đội trưởng Brannew!
+25|Bao cát tàu chiến?!
+26|Vết hư hại đó là bằng chứng có người dùng những chiến hạm bọc thép đó làm bao cát.
+27|– Cái gì?! – Cái gì?!
+28|Nhưng ai làm được chuyện đó?!
+29|Phó Đô đốc Garp thời trẻ.
+30|Đó là bài tập thường lệ của ông ấy. Mấy chục năm rồi.
+31|Ông ấy vẫn còn làm sao?!
+32|Nhưng sao lại có hai cái?!
+33|Cái còn lại là của học trò cũ của ông ấy. Cựu Đô đốc...
+34|Aokiji.
+35|Khi tập với bao cát tàu chiến, cấm dùng haki và sức mạnh Trái Ác Quỷ.
+36|Các cậu thấy đấy, sức mạnh của những anh hùng đó...
+37|là do rèn luyện, không phải thừa hưởng.
+38|Ông ấy đánh Sanjuan Wolf bay đi rồi!
+39|Garp đáng sợ thật đấy!
+40|Mau kéo ông ta lên! Trước khi chết đuối!
+41|Hả?! Làm sao kéo được?!
+42|Ông ấy hạ con quái vật đó chỉ bằng một đòn?!
+43|Người này thật không thể tin nổi...
+44|Đúng là Phó Đô đốc Garp!
+45|Xứng danh Anh Hùng Huyền Thoại!
+46|Ta chỉ mới bắt đầu thôi, các cậu!
+47|Đừng có ba hoa Anh Hùng Huyền Thoại nữa...
+48|Mày tưởng phá nát sào huyệt của bọn tao rồi muốn đi là đi à?
+49|Mày định đền bù cho bọn tao thế nào?
+50|Lửa Rượu Phun!
+51|Hỏa Cầu Hải Tặc!
+52|Meo, nóng quá!
+53|Dừng lại!
+54|Các người định phá hủy Đảo Hải Tặc à?!
+55|Nếu Hạm đội trưởng Teach thấy thị trấn thế này, hắn sẽ giết bọn tao!
+56|Sao hắn chẳng nao núng trước quân số của bọn mình?!
+57|Lão già này điên rồi!
+58|Tôi có báo cáo, Phó Đô đốc Garp!
+59|Tất cả người bị bắt, binh lính và người bị thương...
+60|đều đã được đưa ra.
+61|Rõ. Làm tốt lắm.
+62|Hibari, tỉnh lại đi!
+63|Cứ để những người bị đóng băng rã đông từ từ!
+64|Mong Đại tá Koby không sao...
+65|Chúng tôi sẵn sàng khởi hành bất cứ lúc nào!
+66|Được rồi! Xong việc ở đây!
+67|Rút lui! Koby! Grus! Helmeppo!
+68|Rõ!
+69|Rõ!
+70|Mau rời khỏi đây thôi!
+71|Đúng là tổ ong thật!
+72|Hải tặc cứ ùa ra mãi!
+73|Không có hồi kết!
+74|Tao đã nói rồi.
+75|Tao không thể để bọn mày đi.
+76|Garp.
+77|Biết thế tôi đi sớm hơn rồi!
+78|Tôi sắp chết! Tôi không chịu nổi!
+79|Garp, tôi cũng là tương lai của Hải Quân mà, đúng không?!
+80|Cậu vẫn muốn đi à, Kuzan?
+81|Để mắt tới các cán bộ cấp cao của Râu Đen!
+82|Nghe đây, các cậu!
+83|Chỉ còn việc chạy ra bờ biển!
+84|Nên đừng có dám chết.
+85|Rõ!
+86|Rõ!
+87|Rõ!
+88|Ai đó cứu tôi với!
+89|Ôi không!
+90|Vẫn còn một con tin nữa!
+91|Tôi đến ngay!
+92|May mà chúng ta vẫn còn ở đây!
+93|Đồ ngốc! Quay lại đây, Koby!
+94|Là bẫy đó!
+95|Gì?
+96|Gì?
+97|Đồ khốn nạn!
+98|N-Người vô hình?!
+99|Shiryu...
+100|Tên côn đồ của Impel Down!
+101|Chà! Shiryu thật sự làm được rồi!
+102|Hắn đâm trúng Garp Thiết Quyền! Giờ ông ta dễ bị tổn thương rồi!
+103|Garp!
+104|Không sao!
+105|Cứ chạy ra tàu!
+106|Tất cả là lỗi của tôi!
+107|Nếu Phó Đô đốc Garp không bảo vệ tôi–
+108|Đừng tự cao, Koby!
+109|Ta luôn là mục tiêu của chúng!
+110|Lão già cứng đầu thật.
+111|Garp yếu đi rồi!
+112|Đúng là Shiryu của chúng ta! Quá đỉnh!
+113|Giờ có khi chúng ta cũng kết liễu được ông ta!
+114|Xông lên!
+115|Giết ông ta!
+116|Xung phong! Tấm vé đến cuộc sống sung sướng ở ngay trước mặt!
+117|Hạ ông ta!
+118|Garp có tiền truy nã ba vương miện, ngang một đô đốc!
+119|Tức là khoảng ba tỷ Beri!
+120|Kuzan!
+121|Tránh ra, lũ nghiệp dư!
+122|Dù có trói tay chân ông ta lại, lũ ranh con như bọn mày...
+123|cũng không bao giờ giết nổi Garp!
+124|Găng Băng!
+125|Garp.
+126|Hãy nhận tôi làm học trò.
+127|Học trò?
+128|Không, cảm ơn. Ta làm việc một mình.
+129|Đi học các giảng viên Hải Quân đi.
+130|Tôi học hết những gì họ dạy rồi. Tôi sẵn sàng lên cấp tiếp theo.
+131|Hãy nhận tôi làm học trò!
+132|Mơ đi! Giờ cút!
+133|Ái!
+134|Đau quá...
+135|Đừng dùng haki!
+136|Dùng thì cậu sẽ không mạnh lên đâu.
+137|Tôi chưa biết cách dùng nó.
+138|Tôi sẽ làm được!
+139|Hải Quân coi công lý chính xác là gì?
+140|Từ sau Ohara, tôi không còn phân biệt được nữa.
+141|Con trai tôi đã thành người cách mạng!
+142|Gì cơ?
+143|Chết tiệt thật!
+144|Kuzan!
+145|Có chuyện gì vậy?
+146|Thằng cháu tôi cứ nói muốn làm hải tặc!
+147|Chà...
+148|Đời nào tôi để chuyện đó xảy ra!
+149|Mà chuyện đó liên quan gì đến tôi?
+150|Này Kuzan, đi ăn gì đi.
+151|Tôi hơi bận.
+152|Tôi là đô đốc, nhớ không?
+153|Vậy uống trà nhé?
+154|Nghiêm túc đấy à?!
+155|Ông đã huấn luyện ra một kẻ địch phiền phức.
+156|Coi như cậu bị đuổi học, đồ học trò ngu ngốc.
+157|Phó Đô đốc Garp!
+158|Garp!
+159|Không tệ, nhóc...
+160|Phải bảo vệ Garp!
+161|Nếu là các ngươi, ta không trông chờ thoát được đâu!
+162|Đây là Beehive!
+163|Càng chọc, càng nhiều hải tặc ùa ra!
+164|Các ngươi thật sự nghĩ con tàu ngoài khơi kia an toàn sao?
+165|Gì cơ?
+166|Đừng có coi thường sức mạnh Trái Đảo của tao nhé!
+167|Hibari!
+168|May quá! Cô tỉnh rồi!
+169|Koby đâu rồi nhỉ?!
+170|Em xin lỗi... đã gây cho mọi người bao rắc rối!
+171|Cậu ấy sẽ đến ngay thôi.
+172|Chị mừng là em không sao.
+173|H-Hả? Cái gì thế kia?
+174|Báo chí toàn "Râu Đen thế này", "Râu Đen thế kia"...
+175|Thì bọn tao cũng muốn nổi tiếng một chút!
+176|Để tao cho mày xem trước tít báo sáng mai!
+177|"Một đội tinh nhuệ Hải Quân trẻ, do Phó Đô đốc Garp lừng danh dẫn đầu...
+178|đã cố giải cứu Đại tá Koby, Anh Hùng Hải Quân!
+179|Nhưng thuyền trưởng tàu thứ tư của băng Râu Đen, Avalo Pizarro...
+180|đã dùng sức mạnh khủng khiếp của hắn...
+181|và tiêu diệt họ một cách bi thảm...
+182|tại Đảo Hải Tặc!"
+183|Không! Làm ơn dừng lại!
+184|Mọi người đang ở trên tàu đó!
+185|Cả dân thường!
+186|Koby...
+187|Đừng mất bình tĩnh.
+188|Công lý luôn chiến thắng!
+189|Dừng lại!
+190|Chúng ta sắp có... một trận vui thật đã!
+191|Đi nhanh lên!
+192|Dừng lại!
+193|Thả chúng tôi ra!
+194|Không biết chúng sẽ làm gì ta khi đến Đảo Hải Tặc!
+195|Tôi không ngờ Rayleigh lại chen ngang,
+196|nhưng rốt cuộc cũng có vài món quà lưu niệm đẹp!
+197|Phó Đô đốc, chúng ta không làm gì được cho đồng đội bị bắt đi sao?
+198|Chúng ta bỏ mặc họ à?
+199|Chúng ta không có thẩm quyền.
+200|Chúng ta đang đối đầu với một Tứ Hoàng.
+201|Nhưng...!
+202|Đại tá Koby!
+203|Phó Đô đốc! Cậu ấy là thành viên SWORD!
+204|SWORD...
+205|Ồ, chẳng phải Koby Anh Hùng sao!
+206|Có chuyện gì?
+207|Muốn đòi lại bạn bè à?
+208|Cứ thử xem. Bọn tao không ngại một cuộc chiến toàn diện.
+209|Giờ cậu đang định chiếm một chiến hạm cùng 800 lính Hải Quân.
+210|Xin cho phép tôi đi thay họ?
+211|Cái tôi của nhóc to thật đấy!
+212|Nhưng ta thấy nhóc xứng đáng từng chút một!
+213|Chuyện gì thế?!
+214|Không thể nào...
+215|Cái quái gì kia?!
+216|Bắn đi! Bắn đi!
+217|Đại bác không có tác dụng?!
+218|Phải thoát khỏi đây!
+219|Hết tốc lực!
+220|Đừng hòng tao để bọn mày thoát!
+221|Sức mạnh thật kinh hoàng...
+222|Nếu bàn tay khổng lồ đó đập xuống, hàng trăm lính và dân thường sẽ chết!
+223|Không thể nào!
+224|Chúng ta không ngăn nổi thứ đó!
+225|Chuẩn bị bỏ tàu!
+226|Những người bên trong, lên boong bảo vệ dân thường!
+227|Tất cả là lỗi của tôi!
+228|Mọi người sẽ chết vì tôi!
+229|Mình đã quyết định sai sao?!
+230|Mình không cứu nổi dù chỉ một người!
+231|Mình không cứu được ai cả!
+232|Phải làm sao đây?!
+233|Các cậu...
+234|có thể cứu họ!
+235|Phó Đô đốc Garp!
+236|Được rồi, các cậu...
+237|Nghe đây.
+238|Ta sẽ tạo cơ hội cho các cậu!
+239|Đầu tiên, Đại tá Koby!
+240|Cậu sẽ đập nát bàn tay của con quái vật đảo đó!
+241|Cái gì?!
+242|Làm sao tôi làm được chuyện đó?
+243|Chuẩn Đô đốc Grus, cậu sẽ bảo vệ con tàu khỏi mảnh vỡ của bàn tay!
+244|Hả?!
+245|Trung tá Helmeppo, đừng để ai cản đường hai người đó!
+246|Ai cũng được sao?!
+247|Phó Đô đốc Garp!
+248|Nhưng mà...
+249|Không có chỗ cho do dự!
+250|Mau hành động!
+251|Koby và mọi người đang di chuyển!
+252|Vô ích thôi!
+253|Không có Garp thì các người làm gì được?!
+254|Bọn tao sẽ tiễn tất cả xuống đáy biển!
+255|Chúng đến rồi!
+256|Helmeppo! Lo cho bọn chúng đi!
+257|Cái gì?! Tôi á?!
+258|Anh nghe Phó Đô đốc Garp rồi đấy!
+259|Chết tiệt! Sao lúc nào cũng là tôi?!
+260|Cứ tới đi!
+261|Nhiều quá!
+262|Nhiều quá đi mất! Này, từng đứa một thôi!
+263|Này, Koby!
+264|Ông ấy bảo cậu phá nó.
+265|Cậu có bom gì không?
+266|Tiếc là không!
+267|Nhưng tôi phải nghĩ ra cách!
+268|Nghĩ ra cách?!
+269|Nó đủ lớn để nắm bẹp cả một chiến hạm!
+270|Tôi biết!
+271|Tao sẽ không để mày thoát, Koby!
+272|Chết rồi!
+273|Koby!
+274|Đừng để ai cản đường hai người đó!
+275|Ôi, thôi đi mà!
+276|Phần còn lại...
+277|tôi giao cho cậu!
+278|Cút đi!
+279|Helmeppo!
+280|Tập trung vào mục tiêu, Koby!
+281|Nhưng...
+282|Cứ tiến lên!
+283|Garp, ông định đi đâu?
+284|Ông không đủ sức chiến đấu đâu.
+285|Chỉ là vết xước.
+286|Tôi chỉ lo cho ông thôi.
+287|Ngươi mềm yếu quá!
+288|Garp!
+289|Sao ông ta lại đi hướng này?!
+290|Khoan! Ông không quan tâm con tàu ra sao à?!
+291|Galaxy...
+292|Divide!
+293|Cánh tay đang rút lại!
+294|Đây là cơ hội ông ấy nói sao?!
+295|Cánh tay rút lại rồi!
+296|Cậu định làm gì, Koby?!
+297|Tôi sẽ làm ông ấy tự hào!
+298|Koby!
+299|Đồ già đáng nguyền rủa!
+300|Thứ như thế chưa đủ ngăn ta, Garp!
+301|Giờ mày làm tao nổi điên thật rồi!
+302|Cứ tận hưởng chỗ ngồi hàng đầu...
+303|ngắm cái chết của đồng đội mày!
+304|Họ sắp thành lịch sử rồi!
+305|Nó quay lại rồi!
+306|Mày không cứu hết họ kịp đâu!
+307|Này, Helmeppo.
+308|Koby tiến bộ thật, nhưng hình như lúc nào cậu ấy cũng đầy thương tích.
+309|Lúc nào cũng đầy thương tích?
+310|À...
+311|Cậu ấy bảo tôi đừng nói với anh, nhưng...
+312|Tôi không phải chiến binh bẩm sinh như những người khác, nên gấp mười lần nỗ lực cũng chưa đủ!
+313|Nếu muốn thành kiểu Hải Quân bảo vệ được mọi người,
+314|tôi phải tập gấp 100 lần– không, gấp 200 lần!
+315|Đồ ngốc chết tiệt!
+316|Đủ rồi!
+317|Xin cậu, dừng lại đi!
+318|Đùa chắc...
+319|Cậu ấy tập thêm ngoài phần tôi giao sao?
+320|Vâng, đêm nào cậu ấy cũng không bỏ.
+321|Cậu ấy đấm vào bao cát tàu chiến...
+322|cho đến khi nắm tay...
+323|bầm tím và rướm máu.
+324|Phải làm được!
+325|Phải làm được!
+326|Phải làm được!
+327|Đó là...
+328|Koby!
+329|Đại tá Koby!
+330|Nhìn kìa! Là Koby!
+331|Cậu ấy định cản bàn tay đó sao?!
+332|Không thể nào!
+333|So với bàn tay đó, cậu ấy chỉ như con kiến!
+334|Chắc nó bị những lời anh hùng làm quá tự mãn rồi!
+335|Koby! Trên đó nguy hiểm lắm!
+336|Tránh ra, Koby!
+337|Xem tàu bọn mày bị đập nát và người của mày la hét mà chết!
+338|Dù họ lặn xuống biển, Aokiji cũng sẽ đóng băng họ!
+339|Đáng đời!
+340|Mạng sống của những người này nằm trong tay tôi!
+341|Tôi phải phá nó!
+342|Nếu không, tất cả sẽ chết!
+343|Tôi không phải chiến binh bẩm sinh như những người khác,
+344|nên gấp mười lần nỗ lực cũng chưa đủ!
+345|Tôi phải tập gấp 100 lần–
+346|không, gấp 200 lần!
+347|Các cậu vào Hải Quân để cứu ai?
+348|Koby!
+349|Hết thời gian rồi! Bỏ tàu!
+350|Các cậu có thể cứu họ!
+351|Honesty...
+352|Impact!
+353|Cậu ấy học được chuyện đó từ khi nào vậy?!
+354|Phi thường!
+355|Nhưng mảnh vỡ thì sao?
+356|Tôi không để một mảnh đá nào chạm vào con tàu đó!
+357|Glorp Web!
+358|Koby!
+359|Koby!
+360|Không tin nổi cậu làm được!
+361|Helmeppo...
+362|Tôi thật sự làm được rồi...
+363|Cậu điên thật đấy, biết không?!
+364|Điên hết chỗ nói!
+365|Cậu đã nghiền nát một cánh tay to bằng quả núi!
+366|Về nhà thôi, đồ ngốc!
+367|Đại tá Koby!
+368|Helmeppo!
+369|Tôi mừng quá vì anh còn sống!
+370|Koby!
+371|Hibari...
+372|Nhẹ cả người.
+373|Tôi mừng là em không sao.
+374|Giờ chỉ cần chờ Phó Đô đốc Garp là có thể rời đi.
+375|Garp đây.
+376|Chiến dịch "Giải cứu Đại tá Koby" đã hoàn tất.
+377|Phó Đô đốc Garp!
+378|May quá!
+379|Mau quay lại tàu đi!
+380|Tránh xa Beehive. Hết tốc lực.
+381|Gì cơ?
+382|Ông nói gì vậy, Garp?!
+383|Ta sẽ ổn thôi, đừng lo.
+384|An toàn của tất cả các cậu là ưu tiên hàng đầu.
+385|Đúng không?
+386|Không, nhưng mà...
+387|Hoàng tử, quay tàu lạ–
+388|Sự việc này chắc chắn sẽ...
+389|là lời cảnh báo cho hải tặc khắp nơi!
+390|Các cậu vào Hải Quân để cứu ai?
+391|Là tương lai của con người, đúng không?
+392|Vậy thì các cậu còn nhiều cuộc đời để sống hơn một lão già chết tiệt!
+393|Nên hãy mang đứa bé đó...
+394|và sống tiếp!
+395|Cứ tiến về phía trước!
+396|Các cậu là tương lai...
+397|của Hải Quân!
+398|Phó Đô đốc Garp!
+399|Đừng bao giờ giảng giải như thế nữa!
+400|Mọi sinh mạng đều bình đẳng!
+401|Nhưng người trẻ có tiềm năng vô hạn!
+402|Ngày hôm sau, báo chí đưa tin về việc giải cứu Đại tá trẻ Koby, Anh Hùng Hải Quân,
+403|việc Phó Đô đốc Garp, Anh Hùng Huyền Thoại, mất tích trên Đảo Hải Tặc,
+404|và Tứ Hoàng Mũ Rơm Luffy cố thủ trên Đảo Tương Lai Egghead.
+405|Tổng bộ Hải Quân Cũ
+406|Tổng bộ Hải Quân Cũ
+407|Nghĩa địa Tàu gần Căn cứ Hải Quân G-1
+408|Nghĩa địa Tàu gần Căn cứ Hải Quân G-1
+409|Beehive, Đảo Hải Tặc Tân Thế Giới
+410|Beehive, Đảo Hải Tặc Tân Thế Giới
+411|Vài Tuần Trước Amazon Lily, Đảo Nữ Nhân
+412|Vài Tuần Trước Amazon Lily, Đảo Nữ Nhân
+413|Hiện Tại Beehive, Đảo Hải Tặc
+414|Hiện Tại Beehive, Đảo Hải Tặc
+415|Trên Đảo Hải Tặc
+416|Trên Đảo Hải Tặc
+417|"Mũ Rơm..."

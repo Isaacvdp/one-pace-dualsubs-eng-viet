@@ -1,0 +1,490 @@
+1|Garp?!
+2|He disappeared at the Pirate Island?!
+3|Is that true?!
+4|He went there to go rescue this Koby guy, didn't he?
+5|He must've sacrificed himself for his friend...
+6|It doesn't say he's dead!
+7|He's a man with many legends to his name!
+8|Don't worry yourselves.
+9|Very true, Mayor.
+10|Obviously.
+11|Who's laughing?! What's so funny?!
+12|Oh, goodness.
+13|That scared you, huh?
+14|There, there...
+15|Oh, it's just you...
+16|I'm sorry, Makino.
+17|I know you're worried about Garp.
+18|Recently, this little one has started to recognize Luffy's face.
+19|You love your big bro Luffy, don't you?
+20|Freakin' Garp and Luffy...
+21|It's a big one!
+22|It's an earthquake!
+23|Daddy!
+24|There's a tsunami on the way!
+25|Get to high ground!
+26|Over here! Please hurry!
+27|This one's huge!
+28|The earthquake on that day was unprecedented in recorded history.
+29|It left severe damage in its wake across the world.
+30|Run! Get to higher ground!
+31|We're too late...
+32|Its epicenter could not be detected, making it a seismological anomaly.
+33|Though the connection is unclear...
+34|it happened six days after the Kingdom of Lulusia was wiped off the map...
+35|without anyone knowing about it.
+36|I'm here at the the former site of Lulusia!
+37|There's no trace of land anymore!
+38|Only a giant hole with water pouring into it!
+39|No further approach is possible!
+40|The hole shows no signs of filling!
+41|The earthquake caused sea levels around the world to rise by approximately one meter.
+42|Vayyt! Vhaat is happening?!
+43|The beach has never flooded like this!
+44|The tide vill ebb eventually, right?!
+45|I can't take it!
+46|I wanted to run on the beach!
+47|Come on!
+48|Give us back our beach!
+49|A number of beaches around the world have disappeared,
+50|along with several islands.
+51|We lost our home to the flood!
+52|A shark swam right into my house!
+53|It's not supposed to be high tide yet!
+54|Maybe today's catch will be huge.
+55|No, idiot! Don't sail out in this!
+56|Update regarding the global flooding...
+57|Sea levels are rising around the world?!
+58|Yes, sir.
+59|I don't understand what's happening...
+60|Meanwhile, in the New World... Future Island, Egghead...
+61|was surrounded by a fleet of one hundred ships
+62|—including twenty massive battleships—
+63|that far outclassed the nation-sized fleet a buster call could summon.
+64|Aboard those ships were 30,000 Marines.
+65|Leading this unprecedented military force...
+66|were nine vice admirals from Marine Headquarters...
+67|and...
+68|Admiral Kizaru.
+69|Here they come!
+70|Didn't I tell you not to attack the weaponized sea beasts?!
+71|Well, it attacked us first.
+72|Kizaru, sir, your meal.
+73|Oh, looks good!
+74|All yours!
+75|Chopsticks are over there!
+76|Gotta say, I'm not sure I'm comfortable with this, Sentomaru.
+77|Why not surrender and come back to us?
+78|You try that again, and we return fire, Unc!
+79|That's real scary.
+80|Old Man Punk developed the pacifista's lasers by studying your abilities, y'know.
+81|Whoa, awesome!
+82|I never thought you'd come to get rid of Old Man Punk...
+83|Studying the Void Century is a crime even I can't defend, Sentomaru.
+84|I'm just...
+85|a cog in the machine.
+86|It's not like we stand to gain anything from this battle, either.
+87|The more we destroy, the more we lose.
+88|Seems Rob Lucci's agents couldn't get the job done.
+89|Yeah, thanks to the Straw Hats.
+90|Do not let them know that I am here.
+91|Yes, sir.
+92|"The Straw Hat Pirates took Vegapunk hostage and barricaded themselves on the island," huh?
+93|Not a bad piece.
+94|That would be Morgans'.
+95|And what of the truth?
+96|Sir! We have received no word that CP0 has completed their mission.
+97|Given that Sentomaru is still defending the island...
+98|we know that the people in the Labophase are:
+99|the main Dr. Vegapunk and his six satellites,
+100|the four seraphim protecting him,
+101|and the ten members of Emperor Straw Hat's crew, believed to be allied with them.
+102|The commanders of CP0's lead unit, Rob Lucci, Kaku, and Stussy...
+103|seem to have been captured alongside other Cipher Pol agents by Sentomaru...
+104|and his pacifista Mk. III units in the Fabriophase.
+105|The Frontier Dome's barrier status is at 100 percent,
+106|so entering or exiting the Labophase is impossible.
+107|It's been a full day, yet we still have no intel on what's happening inside.
+108|Where have the research staff and technicians who work on Egghead gone?
+109|As of yesterday, they've all evacuated.
+110|We've already located their ships.
+111|What if they know too much?
+112|Sink them immediately.
+113|Yes, sir!
+114|St. Saturn, one more thing!
+115|Jewelry Bonney the Glutton has also been sighted on the island!
+116|Kuma's daughter, eh?
+117|We have no further use for her.
+118|Forget her. She is a mere girl.
+119|Understood.
+120|Kizaru, sir!
+121|I'm in the middle of eating...
+122|We're picking up a signal from Egghead!
+123|Seems they're calling somewhere!
+124|Just find out who they're calling, quickly.
+125|It's Mary Geoise!
+126|Who is this?
+127|Admiral, that thing on your wrist is a black wiretapper snail.
+128|You can tap the call.
+129|Hello?! It's me!
+130|Oh, it's you.
+131|What's your problem?!
+132|Why are you trying to kill me, too?!
+133|I gave you the intel about Stella's betrayal!
+134|You are also a Vegapunk, York.
+135|If I was interested in the Void Century, there's no way I would've tattled on him!
+136|How disappointing!
+137|How disappointing!
+138|That is true.
+139|I am surprised you are alive.
+140|Did CP0 not come?
+141|What is the status of the Straw Hats?
+142|The fact that I'm the only one talking to you after last night...
+143|The fact that I'm the only one talking to you after last night...
+144|should tell you everything!
+145|Egghead is all mine now!
+146|even if you try to harm me,
+147|I've got...
+148|the seraphim!
+149|So...
+150|what's with the fleet surrounding the island?
+151|You wanna go to war with me?
+152|York, we have had a change of heart.
+153|You are able to create this so-called Mother Flame as well, are you not?
+154|Oh, so now you wanna play along?
+155|I knew you'd want it!
+156|Glad I sent it to you.
+157|Yes, it is desired.
+158|Desired?
+159|By who?
+160|The power plant used to make it is here on the island.
+161|Listen up.
+162|Promise me you won't hurt me or the lab.
+163|We promise.
+164|And make me a Celestial Dragon!
+165|Consider it done.
+166|Then you've got a deal!
+167|So how about you guys...
+168|hurry up and save me already?!
+169|Straw Hat Luffy is gonna kill me!
+170|– What?! – What?!
+171|What is this?!
+172|What's happening?
+173|Hey, Luffy!
+174|What do we do with her?
+175|She's no use to us anymore.
+176|Come crush these lunatics!
+177|That's what was happening, huh?
+178|Sorry for all the trouble we caused.
+179|So that's how it is. I'm starting to see the full picture.
+180|Luffy, what should we do with her?
+181|I dunno...
+182|Use her as a shield to escape or something?
+183|This is kinda like a hostage situation.
+184|How are Robin's injuries?
+185|They'll take some time to heal, but she'll be fine as long as she rests.
+186|Hello?!
+187|My name is...
+188|My name is...
+189|Monkey D. Luffy!
+190|The man who's gonna be King of the Pirates!
+191|Wait, wait, Luffy! What are you saying?!
+192|We've got Dr. Vegapunk!
+193|If you value York's life,
+194|get all the Marine ships away from the shore!
+195|Help me!
+196|Straw Hat's gonna kill me!
+197|He's pure evil!
+198|He's as vicious as they say...
+199|The hell is he doing?!
+200|What?! Luffy?!
+201|What's going on over there?!
+202|You would be Straw Hat Luffy?
+203|Who is still alive on Egghead?
+204|Well, let's see... We've got some injured people, and...
+205|Luffy, no!
+206|A woman's voice...
+207|Nico Robin's, perhaps?
+208|What was that for?!
+209|Information is a weapon.
+210|You must not hand it over so easily.
+211|Gotcha. Sorry.
+212|But now the ships are gonna be gone!
+213|Oh, like hell!
+214|You think the Marines are that dumb?!
+215|St. Saturn...
+216|There are three things we must protect.
+217|York's safety.
+218|Their brain, Punk Records.
+219|The power plant that creates the Mother Flame.
+220|All else is expendable.
+221|But Rob Lucci and the other Cipher Pol agents are still inside of...
+222|I speak only of a worst-case scenario.
+223|Don't lose sight of our highest priorities.
+224|You'd do well to consider human lives as nothing more than insects.
+225|Even with dwindling numbers, they recover quickly.
+226|Yes, sir!
+227|All of you, listen here!
+228|Touch me and the Five Elders will obliterate the island!
+229|They promised! Got that, morons?!
+230|It'll be another Ohara!
+231|Owie!
+232|You asked for it!
+233|I'm telling the Five Elders!
+234|Be my guest!
+235|You've got some nerve saying something like that in front of Robin!
+236|You're the one asking for it here!
+237|Chill out. She's unarmed.
+238|Robin, are you feeling okay?
+239|Yes, thanks to you, Chopper.
+240|You're not making me happy, you dummy!
+241|This is the pits!
+242|But I was against two seraphim at the same time.
+243|Just sleep.
+244|Shaka!
+245|Pythagoras!
+246|Edison!
+247|Edison's still alive, Lilith!
+248|Oh, thank goodness!
+249|Keep it down, Lilith.
+250|I'm trying to contact the basement.
+251|Hey, you guys behaving down there?
+252|Straw Hats!
+253|Thanks so much for the food!
+254|You guys saved our lives!
+255|So good!
+256|I feel alive again!
+257|I'm feeling great thanks to you guys!
+258|Hey, they're our enemies!
+259|Keep your voice down.
+260|Now just let us out of here!
+261|I'm glad you guys are feeling better, but that's a little too much to ask.
+262|Then, could you at least relocate us?
+263|Hard to relax with those things around...
+264|There a problem down there?
+265|I thought the seraphim were on your side.
+266|Yeah, but in case they go berserk...
+267|It'll be fine, right, Vegapunk?
+268|Certainly.
+269|Those bubble balls
+270|are made of the same material as the pacifista Mk. III's bubble shields,
+271|which are rated for cannon fire.
+272|They're infused with sea energy,
+273|making them perfect weapons for trapping those with powers.
+274|Ah, I see... I thought they were just ordinary bubbles...
+275|You dare to trap me in this thing?
+276|There's no need to fear us.
+277|None of us were ordered to kill you.
+278|We have no interest in you!
+279|Y-You don't say...
+280|Then there's no reason to worry...
+281|But I really gotta thank you, S-Snake!
+282|You undid our petrifications!
+283|Did she, now?
+284|Peculiar...
+285|I never programmed S-Snake to do that...
+286|Hey, Hancock!
+287|Those guys are my friends!
+288|You gotta turn 'em back!
+289|What?
+290|You're the only one who can save them!
+291|Please!
+292|F-Fine!
+293|I will, so please stop looking at me...
+294|Oh, is that what happened?
+295|Well, even the original Hancock, awful as she is, has a soft spot for Luffy.
+296|How funny!
+297|Her seraphim is the same way!
+298|Oh, Hancock!
+299|Hancock!
+300|Hey!
+301|I'm over here, Hancock!
+302|Hey, over here!
+303|The information transmitted through the hereditary elements when producing clones...
+304|is quite interesting!
+305|I seriously owe you, Hancock!
+306|Owe you... Owe you... Owe you...
+307|What?
+308|Did you just say "I love you"?!
+309|Stella!
+310|The communications system has been restored,
+311|but the Frontier Dome still won't open!
+312|It's no use!
+313|I protected it with a passcode.
+314|But my brain's not synced with the rest of yours,
+315|and I'm not telling!
+316|Oh yeah?!
+317|Let's just see about that!
+318|Cool it, Lilith!
+319|I'm being protected by both the code and the world itself.
+320|Boy, I'm hungry...
+321|Why, you little...!
+322|If we can't deactivate the barrier, then there's no escape.
+323|Seriously? Even after all my expert negotiating?
+324|I told you that didn't help.
+325|Four seriously injured...
+326|Two of Vegapunk's satellites dead...
+327|And the Straw Hats are...
+328|Penny for your thoughts, Lucci?
+329|Just mumbling to myself.
+330|We're surrounded on all sides, Stella.
+331|Mistress Stussy!
+332|There are about 100 ships of various sizes and 30,000 soldiers out there.
+333|Quite the pickle.
+334|Welcome back, Mistress Stussy!
+335|How about a coffee?
+336|Why, thank you.
+337|Don't give me that look.
+338|So you would be Nami, the navigator?
+339|Yep, that's me!
+340|Tell me a bit about our route.
+341|The log pose hasn't recorded the signal yet,
+342|but we have one steady needle from Wano.
+343|It's pointing northeast...
+344|Ah, to Elbaph, then.
+345|– Elbaph?! – Elbaph?!
+346|Are we going there?!
+347|Finally?!
+348|Seems like it.
+349|– Our long awaited... – Our long awaited...
+350|– Isle of Giants! – Isle of Giants!
+351|♪ Elbaph-baph! Elbaph! ♪ ♪ Elbaph-baph! Elbaph! ♪
+352|♪ Everyone's huge, 'cause they're giants! ♪ ♪ Everyone's huge, 'cause they're giants! ♪
+353|What's got them so excited?
+354|Fortunately for us,
+355|your ship is currently in the Labophase.
+356|The Marine ships are off the shore in all directions.
+357|Sailing out of the port is impossible!
+358|We'd be heading northeast,
+359|which is at the island's backside.
+360|Luckily, your ship is next to the Vegaforce-01.
+361|We could use the Vegaforce-01 to fly over the Marines' blockade,
+362|but that robot can only fly within the airspace over Egghead.
+363|It'll plummet as soon as it leaves that area.
+364|That's not far enough to escape!
+365|Wrong!
+366|When we hit that point, we'll use the Sunny's Coup de Burst to fly farther!
+367|If we can make it at least a kilometer away, no one's gonna catch us, right?
+368|What?!
+369|Your ship can fly that far?!
+370|She flies on cola, baby!
+371|On cola?!
+372|Mm-hm!
+373|Perfect! We'll run with that!
+374|Damn straight!
+375|Lilith!
+376|Use the Vegaforce-01 to...
+377|Way ahead of you!
+378|Move Straw Hat's ship to the island's rear, right?
+379|Okay!
+380|But first, we have to deactivate the Frontier Dome.
+381|You're not getting the code out of me!
+382|Let's get cracking!
+383|– Never underestimate Vegapunk! – Never underestimate Vegapunk!
+384|Looks like we've got a plan in motion.
+385|I'm not so sure it'll work out how we want it to, though...
+386|We won't know until we try.
+387|True.
+388|If you're headed over to the Sunny, I'll go with you.
+389|Me, too!
+390|Let's hurry up and leave for Elbaph!
+391|I'll help out, too!
+392|Oh, thanks!
+393|Alright!
+394|The operation is a-go!
+395|Let's hurry and get the ship around back!
+396|The barrier could come down at any minute!
+397|Right... Let's hope there won't be any more problems.
+398|Don't you want it to come down?
+399|Sure I do, but if we're able to slip through it,
+400|it also means we're open to the enemy's attacks.
+401|Ah, makes sense!
+402|This is actually my first time leaving the island!
+403|C'mon, this ain't a field trip!
+404|Either way...
+405|We need more food!
+406|Seconded!
+407|We'll eat all of this in one day!
+408|Let's get some more pizza!
+409|All we need is cheese.
+410|If we have the ingredients, Sanji will make us pizza.
+411|He's pretty handy, huh?
+412|A good cook and a good fighter!
+413|Huh?
+414|What's with the super good mood all of a sudden? It's kinda creepy.
+415|You were so mean to Apple Gramps before.
+416|Yeah, I decided I'm not gonna kill Vegapunk anymore.
+417|Nice. Is that why you were crying all night?
+418|I was not!
+419|Transmission from Agent Rob Lucci!
+420|We have info about the situation in Egghead.
+421|Share this with all ships!
+422|Yes, sir!
+423|Did you hear that, Borsalino?
+424|I did.
+425|He was sure talking a big game, as if he was in control,
+426|but it seems they're the ones trapped inside.
+427|The Frontier Dome is a laser defense system, correct?
+428|You are light itself.
+429|Can you get inside?
+430|In all honesty, I can...
+431|But a dear friend of mine is defending Vegapunk below it.
+432|Simply leap over him.
+433|It wouldn't be cool of me to humiliate a man so determined to stand in my way.
+434|Please, let me at least stay true to my principles.
+435|Besides, if we attack them,
+436|Sentomaru will order the countless weaponized sea beasts and the fifty pacifista...
+437|to sink our ships.
+438|The damage would be catastrophic.
+439|Time is of the essence, then...
+440|Where is the power plant?
+441|Rob Lucci is a capable man.
+442|He sent us all the necessary information.
+443|– Prepare for battle! – Prepare for battle!
+444|All Six Powers users, make for land as soon as the battle commences!
+445|Free the captured Cipher Pol agents!
+446|Artillery fire won't work on the pacifista!
+447|Aim for the weaponized sea beasts!
+448|This is super fun!
+449|It's ground from a sky island!
+450|I get it, man, but we gotta get serious!
+451|Look!
+452|There's the Sunny!
+453|Well then...
+454|Sacred Yata Mirror.
+455|You're finally here, Unc!
+456|Pacifista!
+457|Here I come, Sentomaru!
+458|Bring it, Unc!
+459|My defense...
+460|is the greatest in the world!
+461|Huh...?
+462|What's that?!
+463|Light from below?!
+464|There's someone here!
+465|Someone strong!
+466|Windmill Village, East Blue
+467|Windmill Village, East Blue
+468|"Straw Hats' Hostage Situation"
+469|East Blue
+470|East Blue
+471|South Blue
+472|South Blue
+473|West Blue
+474|West Blue
+475|North Blue
+476|North Blue
+477|The earthquake on that day was unprecedented in recorded history. It left severe damage in its wake across the world.
+478|Grand Line
+479|Grand Line
+480|On a Battleship...
+481|On a Battleship...
+482|Mary Geoise The Holy Land
+483|Mary Geoise The Holy Land
+484|Room of Authority
+485|Room of Authority
+486|World Economic News
+487|World Economic News
+488|Basement, Labophase
+489|Basement, Labophase
+490|Flight-Capable Airspace

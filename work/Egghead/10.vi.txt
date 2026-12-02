@@ -1,0 +1,623 @@
+1|Tôi không tài nào hiểu nổi.
+2|Vậy khi không hiểu một thứ gì đó...
+3|phản xạ đầu tiên của ngươi là giết nó sao?
+4|Paper Art: Afterimage!
+5|Ôi, cậu...
+6|Cậu hoang dã quá.
+7|Hải Lâu Thạch?!
+8|Đ-Đồ khốn...!
+9|Tôi biết các cậu mạnh cỡ nào...
+10|Tôi không ngu đến mức đánh công bằng với các cậu.
+11|Thứ lỗi cho tôi nhé?
+12|Gì cơ?!
+13|Khoan đã! Chuyện gì vậy?!
+14|Sao đặc vụ CP0 lại đánh nhau?!
+15|Này, chuyện gì vậy?
+16|Các người cãi nhau à?
+17|Là Stussy.
+18|Tôi đã cho cả hai ngủ rồi.
+19|Tôi đã cho cả hai ngủ rồi.
+20|Cô ta hạ được Rob Lucci sao?!
+21|Chuyện gì đang xảy ra vậy?!
+22|Ngay cả Lucci cũng không thể lường trước.
+23|Ôi, tuyệt vời!
+24|Stussy đã làm được rồi!
+25|Cứu...
+26|York!
+27|Cô không sao chứ?! Cố lên! York!
+28|Tôi thấy buồn nôn...
+29|Tôi không ăn nổi nữa.
+30|Làm ơn mau tỉnh lại đi!
+31|Đây là tình huống khẩn cấp!
+32|Vậy, Stussy là ai?
+33|Cô ấy làm đặc vụ ngầm cho chúng tôi hơn hai mươi năm rồi.
+34|Gì?! Các người cài gián điệp vào cơ quan tình báo sao?!
+35|Đó không phải kế hoạch ban đầu...
+36|nhưng rốt cuộc lại thành ra vậy.
+37|Nhưng, thưa Tiến sĩ...
+38|cấp bậc của tôi ngang với Lucci.
+39|Tôi không thể ghi đè lệnh của anh ấy với Seraphim.
+40|Tôi không thể làm gì để ngăn chúng.
+41|Cô đã làm đủ rồi, Stussy!
+42|Chúng tôi tới đây!
+43|Bằng mọi giá bọn tôi sẽ chặn chúng!
+44|Phải chặn mấy đứa nhóc đó, không thì mọi người sẽ bị chôn dưới đống đổ nát!
+45|Đúng vậy!
+46|Nhưng có phải chỉ mình tôi thấy...
+47|mấy đứa nhóc đó trông quen quen không?
+48|Ừ, đúng thế.
+49|Nhất là...
+50|đứa đó.
+51|Chết tiệt!
+52|Chúng đang phá nát phòng thí nghiệm của ta!
+53|Nhưng nhờ vậy mà ra ngoài dễ hơn...
+54|Tôi đi trước!
+55|Đừng!
+56|Ý đó tệ lắm!
+57|Được rồi! Ra tới nơi rồi!
+58|Này!
+59|Seraphim!
+60|Lệnh đây!
+61|Nhìn kỹ lại...
+62|ngươi giống người hơn hắn một chút.
+63|Mày là cái quái gì vậy, nhóc?!
+64|Làm tôi hết hồn!
+65|Cô không sao chứ, Lilith?!
+66|Được rồi! Để tôi lo!
+67|Seraphim!
+68|Dừng...
+69|lại!
+70|Edison!
+71|Đến vừa kịp!
+72|Anh là...
+73|Edison!
+74|Này...
+75|Đừng nói với tôi...
+76|Lilith thân mến.
+77|Cô đang lo cho...
+78|gã này sao?
+79|Edison!
+80|Suýt nữa thì toi!
+81|Tôi tưởng mình tiêu rồi!
+82|Có vẻ các bản sao đã dừng lại.
+83|Này! Mấy thứ đó là cái quái gì vậy?!
+84|Chuyện gì đang xảy ra vậy?!
+85|Đừng lo!
+86|Chỉ là các chiến binh nhỏ bé đáng yêu của tôi thôi!
+87|Chúng sẽ không làm phiền chúng ta nữa!
+88|Vì cấp bậc quyền hạn của chúng tôi cao hơn CP0,
+89|chúng tôi đã ghi đè lệnh của chúng với Seraphim.
+90|Cái đầu rêu của cậu không thể hiểu nổi đâu.
+91|Mày làm tao điên lên rồi, thằng đầu bếp ngu!
+92|Zoro-phim, dừng lại!
+93|Đừng đối xử với tao như Seraphim!
+94|Đầu Rêu-phim, ngừng hoạt động!
+95|Câm miệng, Xoắn-phim!
+96|Vậy giờ chúng ta làm gì?
+97|Tao giết mày, đồ lạc đường-phim!
+98|Chúng ta được giao một nhiệm vụ quan trọng.
+99|Phải hợp tác để đưa Vegapunk ra khỏi đảo!
+100|Các cậu tràn đầy năng lượng nhỉ!
+101|Shaka.
+102|Tôi đã còng Lucci và Kaku bằng còng Hải Lâu Thạch.
+103|Cảm ơn cô, Stussy.
+104|Chúng tôi sẽ rời đảo bằng tàu của băng Mũ Rơm.
+105|Đi cùng chúng tôi.
+106|Rõ.
+107|Này! Đừng có mời người lên tàu của bọn tôi nữa!
+108|Này!
+109|Bonney!
+110|Ông già Punk!
+111|Hai người ở đâu?!
+112|Luffy!
+113|Chopper!
+114|Tìm thấy họ chưa?
+115|Tôi không thấy họ ở đâu cả.
+116|Lạ thật! Họ đâu rồi?
+117|Tôi sẽ xuống dưới kia kiểm tra!
+118|Cảm ơn!
+119|Ừ!
+120|Trời ơi...
+121|Này!
+122|Ông già! Ông mà đi mất thì bọn tôi không ra khơi được!
+123|Cứu Bonney đã dẫn băng Mũ Rơm tới Đảo Tương Lai, Egghead.
+124|Nhưng đã xảy ra một sự cố.
+125|Ông già!
+126|Tiến sĩ Vegapunk Stella đã biến mất!
+127|Đây là Sphinx, ở Tân Thế Giới.
+128|Quê hương của hải tặc Râu Trắng.
+129|Này, Marco! Anh bỏ lỡ chuyện đáng sợ lắm đó!
+130|Nhưng em đâu có sợ!
+131|Hải Quân đột nhiên xuất hiện!
+132|Tôi thực sự xin lỗi...
+133|Tôi chỉ có thể tưởng tượng các em đã sợ thế nào.
+134|Em đâu có sợ!
+135|Rồi chuyện gì xảy ra?
+136|Nghe này, nghe này!
+137|Bọn Hải Quân tệ lắm!
+138|Chúng nói sẽ cướp kho báu của Râu Trắng!
+139|Chúng hành xử y như hải tặc!
+140|Tập hợp tất cả dân làng lại.
+141|Cứ làm theo lời chúng tôi thì sẽ không ai bị thương.
+142|Hòn đảo này không thuộc Chính phủ Thế giới!
+143|Các người không được luật pháp bảo vệ!
+144|Tôi tin kho báu khổng lồ của Râu Trắng ở đâu đó trên đảo.
+145|Nói đi, nó ở đâu!
+146|D-Dù các người đe dọa, chúng tôi chưa từng nghe có kho báu nào cả!
+147|Ồ...
+148|Vậy sao...?
+149|T-Thật mà, chúng tôi–
+150|Nếu các người không nói...
+151|chúng tôi sẽ coi đó là hành vi nổi loạn!
+152|Hoặc có lẽ...
+153|nếu tôi bắn từng người một,
+154|các người sẽ chịu nói chăng?
+155|K-Không có thứ đó đâu!
+156|Đừng chĩa súng vào em trai tôi!
+157|Vậy nếu không nộp được cho chính phủ thì các người không coi bọn tôi là con người sao?!
+158|Lũ cầm thú!
+159|Các người không sợ à?
+160|Giờ Marco không ở đây bảo vệ các người đâu.
+161|Bắt giữ bà ta.
+162|Bà ơi!
+163|Dừng lại!
+164|Tôi bảo dừng lại!
+165|Đừng làm vậy!
+166|Bà là bậc trưởng lão của chúng tôi!
+167|Bà ơi!
+168|Không!
+169|Buông tôi ra!
+170|Đừng có động vào...
+171|quê hương của bố tôi!
+172|Là Edward Weevil!
+173|P-Phải chạy thôi!
+174|Ừ!
+175|N-Này!
+176|Tôi tưởng họ đã cử tàu đi bắt hắn khi Thất Vũ Hải bị giải thể!
+177|Nhưng chúng ta mất liên lạc với họ!
+178|Chắc họ bị đánh bại hết rồi!
+179|Sức mạnh của hắn đúng là quái vật!
+180|Rút về tàu! Chờ quân tiếp viện!
+181|Đây là Sphinx!
+182|Cựu Thất Vũ Hải Weevil đã xuất hiện!
+183|Cần chi viện!
+184|Rồi bọn Hải Quân xâm lược làng bỏ chạy hết!
+185|Nếu gã to con đó không xuất hiện thì chúng ta tiêu rồi!
+186|Vậy thì chắc ông ấy là anh hùng.
+187|Tôi mừng vì mọi người đều bình an.
+188|Khoan đã, Marco!
+189|Anh nghĩ sau đó họ cử ai tới?!
+190|Đô đốc Hải Quân Ryokugyu xuất hiện...
+191|và bắt Weevil của tôi đi, mặc cho nó gào khóc giãy giụa!
+192|Weevil!
+193|Mẹ ơi!
+194|Trả con trai tôi lại đây!
+195|Và...
+196|trả lại di sản của Edward "Râu Trắng" Newgate cho chúng tôi!
+197|Bị tống giam vì bảo vệ ngôi làng của cha! Thật là cậu bé dũng cảm!
+198|Đó là con trai chúng ta...!
+199|Tôi thực sự biết ơn nó đã bảo vệ ngôi làng...
+200|Marco!
+201|Anh cũng không tin Weevil là con của Râu Trắng, đúng không?!
+202|Chà, tôi biết một người có thể chứng minh điều đó!
+203|Tiến sĩ Vegapunk!
+204|Ngài Kizaru!
+205|Chúng tôi mang trà và đồ ăn nhẹ tới.
+206|Và các cậu đã kiểm tra xem có độc không chưa?
+207|Dĩ nhiên rồi!
+208|Để tôi nhận. Các cậu đi được rồi.
+209|Rõ!
+210|Tôi vào được chứ?
+211|Tôi mang chút quà cho ngài...
+212|Xin cứ tự nhiên.
+213|Ngài từng gặp Tiến sĩ Vegapunk chưa?
+214|Chỉ một lần, rất lâu rồi.
+215|Tôi không thể tin...
+216|ông ấy lại phản bội các vị.
+217|Thật sự, chuyện xảy ra thật đáng tiếc.
+218|Đó là...
+219|Pacifista?!
+220|Khoan! Các người là Hải Quân mà, đúng không?
+221|Các người phải đứng về phía chúng tôi chứ. Đừng cản đường!
+222|Này! Các người làm gì vậy?!
+223|Sao dám tấn công người của mình?!
+224|Đó là...?
+225|Dừng lại! Đừng bắn!
+226|Đó là loại năng lực gì vậy?!
+227|Đó là khiên bong bóng!
+228|Vậy đây là chiếc khiên tối thượng do Vegapunk phát minh.
+229|Phiên bản này vượt xa các mẫu thử dùng trong Chiến tranh Thượng đỉnh...
+230|Pacifista Mk. III!
+231|Không được kháng cự. Tiến tới Nhà máy B.
+232|Xác nhận hành vi thù địch.
+233|Không đầu hàng thì tất cả sẽ chết!
+234|Nhanh lên!
+235|Bắt đầu bắt giữ.
+236|Tại sao?!
+237|Pacifista không được tự hành động!
+238|Ai đang ra lệnh cho nó?!
+239|Đừng cử động!
+240|Có hại cho vết thương của anh.
+241|Ngày nghỉ của tôi coi như bỏ...
+242|Pacifista hoạt động tốt chứ?
+243|Trên đó đang có chuyện gì đó.
+244|Đây là Sentomaru. Trả lời!
+245|Này! Ông già Punk!
+246|Không có phản hồi.
+247|Và Frontier Dome đã đóng.
+248|Tôi không liên lạc được với ông già Punk...
+249|Được rồi!
+250|Cứ giao cho tôi!
+251|Điều đáng lo là Hải Quân liên tục liên lạc với nhau...
+252|còn chúng ta bị loại khỏi vòng thông tin.
+253|Ông già Punk...
+254|Giờ tôi cũng là kẻ phản bội rồi.
+255|Vậy chắc tôi cứ làm theo ý mình.
+256|Pacifista Mk. III!
+257|Kích hoạt!
+258|Cả năm mươi con, xuất phát!
+259|Mũ Rơm Luffy đang đưa Tiến sĩ Vegapunk lên tàu của hắn!
+260|Nhiệm vụ của các ngươi là đảm bảo tàu rời đi an toàn!
+261|– Rõ. – Rõ.
+262|Hải Quân đang hành xử lạ lùng!
+263|Canh chừng bờ biển!
+264|Sắp có chuyện xảy ra ở đây...
+265|Hãy đảm bảo người tạo ra các ngươi...
+266|rời được khỏi hòn đảo này!
+267|Dừng lại! Đừng chạm vào nó!
+268|Im đi!
+269|Cút ra!
+270|Bonney!
+271|Có chuyện gì vậy?
+272|Này...
+273|Chuyện gì xảy ra vậy?
+274|Con không chịu nổi nữa...
+275|Con thực sự không chịu nổi...
+276|Bố?
+277|Nó kia rồi!
+278|Đừng hòng chạy!
+279|Đừng có giỡn nữa!
+280|Đi nào!
+281|Không!
+282|Con không muốn!
+283|Câm miệng!
+284|Đi với bọn tao ngay!
+285|Không! Buông con ra!
+286|Làm ơn! Buông con ra!
+287|Cứu với!
+288|Con không chịu nổi nữa!
+289|Thằng nhóc con này!
+290|Giờ mày phải quay về!
+291|Mày mà chạy thì tất cả bọn tao sẽ bị giết!
+292|Nhưng... nhưng con không muốn quay về...
+293|Con không muốn quay về!
+294|Cứu với!
+295|Con không chịu nổi nữa!
+296|Đi nhanh lên!
+297|Cứu con với!
+298|Dừng lại!
+299|Không!
+300|Con không bao giờ muốn quay lại đó!
+301|Dừng lại!
+302|Nó không muốn!
+303|Gì?
+304|Mình không thể lại gần hơn được...
+305|Khóc cũng chẳng ích gì!
+306|Thằng nhóc chết tiệt!
+307|Không... con không chịu nổi nữa...
+308|Đừng có kháng cự!
+309|Quay về!
+310|Không!
+311|Thằng nhãi chết tiệt!
+312|Con không quay về!
+313|Này!
+314|Giết con luôn ở đây đi!
+315|Dù con có quay về...
+316|con cũng chỉ chết thôi!
+317|Gì?
+318|Câm miệng!
+319|Dừng lại!
+320|Dừng lại!
+321|Tao bảo dừng lại!
+322|Dừng lại!
+323|Đau quá...
+324|Con xin lỗi!
+325|Con xin lỗi! Con xin lỗi!
+326|Dừng lại! Dừng lại!
+327|Đau quá... con xin lỗi...
+328|Giết con đi...
+329|Dừng lại...
+330|Làm ơn... dừng lại đi...
+331|Cứu với!
+332|Cứu với!
+333|Dừng lại...
+334|Làm ơn dừng lại...
+335|Dừng lại ngay!
+336|Bắn hạ hắn!
+337|Bartholomew Kuma đang leo lên Red Line, có vẻ đang hướng tới Mary Geoise!
+338|Không được để hắn vào Mary Geoise!
+339|Danh dự của Hải Quân đang bị đe dọa!
+340|Quá khứ của bố...
+341|Con không nghĩ mình đối mặt được...
+342|trừ khi con thực sự sẵn sàng.
+343|Nhưng...
+344|con không thể chấp nhận tất cả chuyện này cho đến khi biết sự thật!
+345|Bố...
+346|Bố ơi.
+347|Cho con xem lần nữa nhé.
+348|Gì cơ?!
+349|Vegapunk mất tích nghĩa là sao? Ông ấy đi đâu?!
+350|Các cậu tìm khắp nơi chưa? Chắc ông ấy ở đâu đó trong phòng thí nghiệm chứ?
+351|Thì, ý tôi là...
+352|Tôi đã chạy khắp nơi...
+353|Nhưng không tìm thấy ông ấy.
+354|Thật không?
+355|Có đấy ạ!
+356|Giày bay của ông ấy hỏng nên ông ấy chạy suốt!
+357|Đừng nói với họ!
+358|Tôi không trả nổi tiền đâu!
+359|Giờ không phải lúc nói chuyện đó!
+360|Vegapunk đi đâu rồi?!
+361|Usopp, bình tĩnh.
+362|Làm sao tôi bình tĩnh nổi?!
+363|Phải đi sớm, không thì lại đụng một con quái vật nữa!
+364|Chắc chưa ra khơi được rồi.
+365|Ông Apple đi đâu rồi nhỉ?
+366|Hay Bonney...
+367|Không biết cô ấy có ổn không.
+368|Thật ra Bonney ở ngay đây.
+369|– Gì? – Gì?
+370|Màn hình này chiếu mọi thứ trong phòng thí nghiệm.
+371|Sao không nói sớm?
+372|Cô ấy chưa từng rời đi.
+373|– Vậy nói đi chứ! – Vậy nói đi chứ!
+374|Này.
+375|Trời đất...
+376|Zoro!
+377|Sao lâu thế?
+378|Chúng ta sắp ra khơi chưa?
+379|Còn mấy vấn đề!
+380|Dù vậy, nơi này đúng là khác thường!
+381|Tương lai tuyệt vời thật!
+382|Tương lai tuyệt vời thật!
+383|Còn có cả cái mũ vừa với cậu nữa, Brook!
+384|Cái đó mà gọi là tương lai sao?
+385|Nơi này hư hại nặng hơn tôi tưởng.
+386|Shaka, Atlas thế nào rồi?
+387|Edison.
+388|Lilith.
+389|Đừng có ra lệnh cho bọn tôi, Shaka!
+390|Xin phép!
+391|Sửa xong hết rồi!
+392|Lại xem đi!
+393|Đừng làm như một mình cậu làm hết!
+394|Tôi sửa cùng cậu mà!
+395|Chào! Xin lỗi để mọi người chờ!
+396|Tôi về rồi và sẵn sàng đây!
+397|Thôi đi được không?!
+398|Tôi khỏe re!
+399|Được rồi, được rồi!
+400|Sửa xong là hoạt bát hẳn nhỉ...
+401|Đúng là rắc rối!
+402|Chào buổi sáng, Atlas.
+403|Yo!
+404|Lại ngủ nữa à?
+405|Cậu ngủ bao lâu rồi?
+406|Muốn tôi đánh thức thật không?
+407|Không cần đâu!
+408|Anh sửa cả mặt cho cô ấy à?
+409|Chúng tôi có linh kiện thay thế.
+410|Là cậu!
+411|Cậu đã cứu mạng tôi, đúng không?!
+412|Cảm ơn!
+413|Ừ!
+414|Sao dám làm tổn thương cô gái dễ thương thế này!
+415|Mấy tên này vẫn y như hồi ở Water Seven!
+416|Nếu lại đến vì Robin thì tôi tự đá đít các người!
+417|Nami...
+418|Hiện giờ họ không phải mối đe dọa.
+419|Giờ thì, tôi đến gặp Stella. Chuyện gì đã xảy ra?
+420|Chúng tôi có hai điều bí ẩn.
+421|Xin đừng hoảng sợ.
+422|Thứ nhất:
+423|Stella mất tích.
+424|Và thứ hai:
+425|Chúng tôi mất quyền điều khiển Frontier Dome.
+426|Gì cơ?
+427|Nghĩa là sao?
+428|Nghĩa là chúng ta không thể rời khỏi Labophase nữa.
+429|Nếu cố ra khỏi vành đai, các vị sẽ bị laser bắn chết.
+430|Khoan đã!
+431|Nhưng chúng ta phải đi cùng Vegapunk mà, đúng không?!
+432|Đúng, nhưng chính ông ấy lại không có ở đây.
+433|Giờ phải làm sao?!
+434|Các vị có thể giúp bằng cách tìm Stella.
+435|Tôi sẽ cố sửa mái vòm bằng cách nào đó.
+436|Nhưng nếu màn hình chiếu mọi thứ trừ ông ấy,
+437|sao chúng ta phải mất công tìm?
+438|Bình thường nó chiếu mọi thứ trong phòng thí nghiệm,
+439|nhưng do cú sốc từ cuộc tấn công của Seraphim,
+440|các camsnail hoặc đã bỏ vị trí hoặc đã ngất đi.
+441|Tôi đã nhờ các vệ tinh và nhân viên phòng thí nghiệm tự kiểm tra các khu vực đó.
+442|Ông ấy có thể đã ngã gục ở điểm mù.
+443|Shaka. Pythagoras đây.
+444|Tôi không thấy ai ở tầng ba tòa C.
+445|Đã hiểu.
+446|Kiểm tra cả tòa nhà bên cạnh nữa.
+447|Chúng ta cũng nên đi tìm ông ấy.
+448|Tìm ông ấy rồi rời khỏi đây thôi.
+449|Tôi cũng muốn tìm kho báu của tương lai!
+450|Ồ, nghe vui đấy.
+451|Tôi đi cùng cậu!
+452|Khoan một chút!
+453|Các người không định làm điều xấu đấy chứ?!
+454|Dĩ nhiên là không. Đúng không, Nami?
+455|Ai biết được?
+456|Thấy chưa?! Các người đang mưu tính gì đó!
+457|Tôi cũng sẽ đi tìm.
+458|Việc ông ấy biến mất làm tôi bất an.
+459|Tôi đi cùng cô.
+460|Ồ, cảm ơn.
+461|Quý cô Stussy!
+462|Cho tôi đi cùng với!
+463|Hết cách rồi.
+464|Chắc tôi cũng đi tìm.
+465|Khoan, Đầu Rêu!
+466|Mày muốn gì?
+467|Tao chỉ cần tìm một ông già bị cắt đầu thôi, đúng không?
+468|Cậu?!
+469|Đi tìm...
+470|người khác sao?!
+471|Im đi! Buông ra, thằng đầu bếp chết tiệt!
+472|Nếu mày làm vậy...
+473|ai sẽ đi tìm mày?
+474|Cái đó...!
+475|Cậu ta nói đúng, Zoro!
+476|Cậu nên ở lại đây!
+477|Cả cậu nữa?!
+478|Xin hãy kiên nhẫn chờ ở đây.
+479|Sao cũng được...
+480|Chờ tôi nhé, Vegapunk!
+481|Giờ thì nên kiểm tra chỗ nào trước?!
+482|Tôi không biết!
+483|Mấy hành lang này như mê cung vậy!
+484|Chắc chắn bọn mình sẽ lạc.
+485|Hải tặc đúng là rắc rối.
+486|Cứ theo tôi!
+487|Được! Vậy thì tuyệt!
+488|Lại ngủ nữa à?
+489|Cậu ngủ nhiều quá. Đi thôi.
+490|Vâng...
+491|Trời, tôi thật sự không hiểu họ nói gì...
+492|Thôi, chắc ngay cả họ cũng tìm được một người.
+493|Không ngờ cậu chạy hết tốc lực.
+494|Tôi lúc nào cũng làm việc... hết tốc lực...!
+495|Mà thôi...
+496|Không ngờ lại gặp lại mấy người này.
+497|Làm tôi nhớ Water Seven.
+498|Mong là ông Iceboss vẫn ổn.
+499|Xem này! Tôi có tin sốt dẻo!
+500|Chính phủ Thế giới đang thực hiện vụ ám sát Tiến sĩ Vegapunk lừng danh!
+501|Ám sát bộ óc thông minh nhất thế giới?!
+502|Đây lại là sự kiện Ohara nữa rồi!
+503|Nhưng thế cờ của chính phủ không tốt!
+504|Vegapunk là hiện tượng toàn cầu.
+505|Ông ấy thắp sáng thế giới bằng công nghệ năng lượng kỳ diệu!
+506|Và ai lại tình cờ ở đó...
+507|ngoài gã này chứ?!
+508|Nghe đây! Đây là tiêu đề tiếp theo của World Economic News!
+509|"Tứ Hoàng Mũ Rơm Luffy bắt Vegapunk làm con tin trên Egghead!
+510|Khơi mào cuộc chiến toàn diện với Hải Quân!"
+511|Nếu ta dựng một hải tặc làm thủ phạm,
+512|cái chết của Vegapunk sẽ không gây tai tiếng cho chính phủ!
+513|Chắc chắn họ sẽ rất biết ơn!
+514|Đi nhận thưởng từ họ thôi!
+515|Rõ!
+516|Bài báo thật vô lý.
+517|Tôi đã ngồi im lặng, nhưng không thể nghe các người bịa những lời dối trá sến súa này!
+518|Luffy không bao giờ làm chuyện như vậy!
+519|Vì thế tôi ghét tờ báo lá cải này!
+520|Này!
+521|Hạ giọng xuống!
+522|Nếu quanh đây có ốc sên truyền tin bị cài nghe lén mà chính phủ biết chúng ta ở đây,
+523|họ sẽ xóa sổ chúng ta ngay lập tức!
+524|Hơn nữa, Morgy đang che chở cho chúng ta.
+525|Cẩn thận lời nói!
+526|Làm sao tôi bỏ qua được lời nói dối như vậy?!
+527|Đừng bóp méo sự thật và bịa chuyện!
+528|Các người không có chút liêm sỉ nào sao?!
+529|Cô ấy đang mặc quần áo của tôi!
+530|Tôi sẽ không bao giờ giặt chúng nữa!
+531|Gì?! Anh may mắn quá!
+532|– Công chúa Vivi! – Công chúa Vivi!
+533|Cho tới hôm qua các người còn là chuyện thương tâm thôi!
+534|Đừng có làm bộ cao sang dạy tôi cách làm việc!
+535|Người duy nhất có thể làm rung chuyển thế giới...
+536|là tôi!
+537|Thật hay giả không quan trọng!
+538|Tin tức chỉ là giải trí thôi!
+539|Vài ngày trước
+540|Vài ngày trước
+541|Cô Buckin, kẻ ăn bám ở MADS, tự xưng là nhà khoa học, cựu thành viên băng Rocks
+542|Cô Buckin, kẻ ăn bám ở MADS, tự xưng là nhà khoa học, cựu thành viên băng Rocks
+543|Cô Buckin, kẻ ăn bám ở MADS, tự xưng là nhà khoa học, cựu thành viên băng Rocks
+544|......................
+545|......................
+546|......................
+547|......................................
+548|......................................
+549|......................................
+550|..............................................
+551|..............................................
+552|..............................................
+553|...............................................
+554|...............................................
+555|...............................................
+556|Tên thật: Buckingham Stussy
+557|Tên thật: Buckingham Stussy
+558|Tên thật: Buckingham Stussy
+559|............................
+560|............................
+561|............................
+562|............................
+563|.................................................
+564|.................................................
+565|.................................................
+566|.................................................
+567|.................................................
+568|Ngài Jaygarcia Saturn, Ngũ Lão Tinh, Hội đồng Tối cao của Chính phủ Thế giới
+569|Ngài Jaygarcia Saturn, Ngũ Lão Tinh, Hội đồng Tối cao của Chính phủ Thế giới
+570|Fabriophase Egghead
+571|Fabriophase Egghead
+572|Fabrio
+573|Fabrio
+574|Phòng P.A.W. trong phòng thí nghiệm
+575|Phòng P.A.W. trong phòng thí nghiệm
+576|Labophase Egghead
+577|Labophase Egghead
+578|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+579|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+580|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+581|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+582|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+583|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+584|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+585|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+586|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+587|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+588|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+589|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+590|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+591|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+592|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+593|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+594|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+595|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+596|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+597|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+598|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+599|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+600|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+601|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+602|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+603|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+604|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+605|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+606|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+607|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+608|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+609|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+610|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+611|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+612|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+613|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+614|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+615|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+616|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+617|Vũ khí chiến đấu của Nhóm Khoa học Hải Quân
+618|y432lumoctvBNOG S29wu,8jF0RQDUb
+619|0UKVbdqBJCgONNL sLcWKaSjD;F8r!l
+620|Công chúa Nefertari Vivi Vương quốc Alabasta
+621|Công chúa Nefertari Vivi Vương quốc Alabasta
+622|Vua Wapol Độc Ác Vương quốc Black Drum
+623|Vua Wapol Độc Ác Vương quốc Black Drum

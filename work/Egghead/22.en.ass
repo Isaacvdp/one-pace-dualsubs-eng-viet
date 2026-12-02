@@ -1,0 +1,518 @@
+[Script Info]
+; English read off the video by dualsub.py transcribe
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main-Burned,Arial,84,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,60,60,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:35.59,0:01:39.10,Main-Burned,,0,0,0,,St. Saturn of the Five Elders\Nhas made landfall!
+Dialogue: 0,0:01:39.10,0:01:42.27,Main-Burned,,0,0,0,,ill\NWhat?! When did he come ashore?!
+Dialogue: 0,0:01:42.27,0:01:43.52,Main-Burned,,0,0,0,,And how?!
+Dialogue: 0,0:01:43.52,0:01:45.60,Main-Burned,,0,0,0,,1,\NAll troops except vice and rear admirals,
+Dialogue: 0,0:01:46.02,0:01:49.52,Main-Burned,,0,0,0,,vacate the town center immediately!
+Dialogue: 0,0:01:52.19,0:01:55.20,Main-Burned,,0,0,0,,Avert your eyes from his holy visage!
+Dialogue: 0,0:01:58.20,0:02:00.12,Main-Burned,,0,0,0,,What's really going on?!
+Dialogue: 0,0:02:00.45,0:02:03.70,Main-Burned,,0,0,0,,Even the admirals will act\Nfor a single Celestial Dragon...
+Dialogue: 0,0:02:03.70,0:02:06.04,Main-Burned,,0,0,0,,Ili\N11\Nl!\N...and Elders stand above those gods!
+Dialogue: 0,0:02:06.04,0:02:08.04,Main-Burned,,0,0,0,,Such a being...
+Dialogue: 0,0:02:08.04,0:02:10.88,Main-Burned,,0,0,0,,came all the way here from Mary Geoise?!
+Dialogue: 0,0:02:10.88,0:02:13.96,Main-Burned,,0,0,0,,I've only seen the Elders in portraits!
+Dialogue: 0,0:02:13.96,0:02:17.05,Main-Burned,,0,0,0,,What are those lightning bolts?!
+Dialogue: 0,0:02:21.81,0:02:23.22,Main-Burned,,0,0,0,,Bonney!
+Dialogue: 0,0:02:23.22,0:02:25.56,Main-Burned,,0,0,0,,What do you think you're doing?!
+Dialogue: 0,0:02:28.48,0:02:29.65,Main-Burned,,0,0,0,,St. Saturn!
+Dialogue: 0,0:02:29.65,0:02:31.56,Main-Burned,,0,0,0,,She's stabbed an Elder!
+Dialogue: 0,0:02:31.56,0:02:34.65,Main-Burned,,0,0,0,,He's one of the highest\Nauthorities in world!
+Dialogue: 0,0:02:35.99,0:02:38.74,Main-Burned,,0,0,0,,Everyone! Ready your weapons!
+Dialogue: 0,0:02:44.24,0:02:46.00,Main-Burned,,0,0,0,,Things are looking...
+Dialogue: 0,0:02:46.00,0:02:47.08,Main-Burned,,0,0,0,,really bad.
+Dialogue: 0,0:02:47.08,0:02:48.75,Main-Burned,,0,0,0,,Bonney!
+Dialogue: 0,0:02:48.75,0:02:50.08,Main-Burned,,0,0,0,,Get away from him!
+Dialogue: 0,0:02:52.67,0:02:54.17,Main-Burned,,0,0,0,,It's all your fault...!
+Dialogue: 0,0:02:54.17,0:02:56.09,Main-Burned,,0,0,0,,Silence, insects.
+Dialogue: 0,0:02:57.09,0:02:58.51,Main-Burned,,0,0,0,,If I didn't want her to stab me...
+Dialogue: 0,0:02:59.34,0:03:01.34,Main-Burned,,0,0,0,,I would have avoided it!
+Dialogue: 0,0:03:06.35,0:03:07.77,Main-Burned,,0,0,0,,Bonney!
+Dialogue: 0,0:03:07.77,0:03:09.69,Main-Burned,,0,0,0,,You son of a bitch!
+Dialogue: 0,0:03:12.61,0:03:13.69,Main-Burned,,0,0,0,,Such impudence...
+Dialogue: 0,0:03:20.36,0:03:21.36,Main-Burned,,0,0,0,,Sanji!
+Dialogue: 0,0:03:24.70,0:03:26.45,Main-Burned,,0,0,0,,How futile.
+Dialogue: 0,0:03:31.04,0:03:33.13,Main-Burned,,0,0,0,,What?! The blood's disappeared!
+Dialogue: 0,0:03:37.55,0:03:40.38,Main-Burned,,0,0,0,,Seize Vegapunk and his allies at once!
+Dialogue: 0,0:03:43.80,0:03:46.39,Main-Burned,,0,0,0,,Halt, you imbeciles!
+Dialogue: 0,0:03:49.22,0:03:52.23,Main-Burned,,0,0,0,,No need to be hasty.\NThere's no escape for them!
+Dialogue: 0,0:03:52.23,0:03:53.65,Main-Burned,,0,0,0,,Just ready your weapons!
+Dialogue: 0,0:03:53.65,0:03:54.31,Main-Burned,,0,0,0,,— Yes, sir!\N— Yes, sir!
+Dialogue: 0,0:03:54.73,0:03:55.98,Main-Burned,,0,0,0,,Now then...
+Dialogue: 0,0:03:55.98,0:03:58.90,Main-Burned,,0,0,0,,This is uncharacteristically\Nslow work from you...
+Dialogue: 0,0:03:58.90,0:04:00.65,Main-Burned,,0,0,0,,Kizaru.
+Dialogue: 0,0:04:00.65,0:04:02.74,Main-Burned,,0,0,0,,My apologies...
+Dialogue: 0,0:04:02.74,0:04:04.41,Main-Burned,,0,0,0,,I have no excuse...
+Dialogue: 0,0:04:04.91,0:04:06.99,Main-Burned,,0,0,0,,Plus, I don't think...
+Dialogue: 0,0:04:06.99,0:04:09.24,Main-Burned,,0,0,0,,I'll be able to move any time soon.
+Dialogue: 0,0:04:17.34,0:04:18.34,Main-Burned,,0,0,0,,Let's see.
+Dialogue: 0,0:04:20.25,0:04:22.76,Main-Burned,,0,0,0,,Strong Right!
+Dialogue: 0,0:04:30.51,0:04:31.68,Main-Burned,,0,0,0,,I see...
+Dialogue: 0,0:04:31.68,0:04:34.02,Main-Burned,,0,0,0,,The type of pirates that cooperate.
+Dialogue: 0,0:04:34.52,0:04:36.77,Main-Burned,,0,0,0,,So even the guys who rule the world...
+Dialogue: 0,0:04:37.52,0:04:39.86,Main-Burned,,0,0,0,,want our captain's head?!
+Dialogue: 0,0:04:43.19,0:04:45.11,Main-Burned,,0,0,0,,Straw Hat Luffy.
+Dialogue: 0,0:04:45.70,0:04:47.28,Main-Burned,,0,0,0,,Jewelry Bonney.
+Dialogue: 0,0:04:47.78,0:04:49.87,Main-Burned,,0,0,0,,Your presence in this battle...
+Dialogue: 0,0:04:50.37,0:04:52.12,Main-Burned,,0,0,0,,was an unexpected variable.
+Dialogue: 0,0:04:52.87,0:04:56.29,Main-Burned,,0,0,0,,Should fate allow you\Npassage from this island,
+Dialogue: 0,0:04:56.29,0:04:58.88,Main-Burned,,0,0,0,,utterly surrounded as you are by Marines,
+Dialogue: 0,0:04:58.88,0:05:01.13,Main-Burned,,0,0,0,,that would be most amusing to witness.
+Dialogue: 0,0:05:01.71,0:05:03.80,Main-Burned,,0,0,0,,As for you, Vegapunk...
+Dialogue: 0,0:05:04.55,0:05:07.05,Main-Burned,,0,0,0,,If is a pity that you betrayed us.
+Dialogue: 0,0:05:08.13,0:05:12.31,Main-Burned,,0,0,0,,But your many contributions\Nto the Marines are recognized.
+Dialogue: 0,0:05:14.47,0:05:18.14,Main-Burned,,0,0,0,,Who dies first? Order them by the grief\Nthey will cause, from least to most.
+Dialogue: 0,0:05:21.56,0:05:27.24,Main-Burned,,0,0,0,,I want you to die with nothing but regret for\Nyour rebellion against the World Government.
+Dialogue: 0,0:05:40.67,0:05:45.92,Main-Burned,,0,0,0,,Why is it that humans are always\Ndriven to do that which is forbidden?
+Dialogue: 0,0:05:50.93,0:05:52.51,Main-Burned,,0,0,0,,Wait! Stop!
+Dialogue: 0,0:05:59.77,0:06:01.10,Main-Burned,,0,0,0,,What's going on?!
+Dialogue: 0,0:06:01.10,0:06:03.19,Main-Burned,,0,0,0,,Hey, can any of you move?!
+Dialogue: 0,0:06:03.19,0:06:05.77,Main-Burned,,0,0,0,,'No! trying but I
+Dialogue: 0,0:06:06.27,0:06:08.36,Main-Burned,,0,0,0,,It's like I'm being held down!
+Dialogue: 0,0:06:09.95,0:06:11.95,Main-Burned,,0,0,0,,What the hell is this?!
+Dialogue: 0,0:06:11.95,0:06:14.62,Main-Burned,,0,0,0,,Even with my strength, I can't move!
+Dialogue: 0,0:06:14.95,0:06:16.37,Main-Burned,,0,0,0,,If this isn't work of science,
+Dialogue: 0,0:06:16.37,0:06:16.87,Main-Burned,,0,0,0,,If this isn't the work of science,\Nthen it must be a devil fruit ability!
+Dialogue: 0,0:06:16.87,0:06:18.37,Main-Burned,,0,0,0,,If this isn't work of science,\Nthen it must be a devil
+Dialogue: 0,0:06:18.37,0:06:18.79,Main-Burned,,0,0,0,,If this isn't work of science,\Nthen
+Dialogue: 0,0:06:23.79,0:06:26.13,Main-Burned,,0,0,0,,killed my father!
+Dialogue: 0,0:06:26.13,0:06:27.46,Main-Burned,,0,0,0,,Saturn!
+Dialogue: 0,0:06:28.46,0:06:29.96,Main-Burned,,0,0,0,,Kuma...
+Dialogue: 0,0:06:30.80,0:06:33.72,Main-Burned,,0,0,0,,He was born into a slave caste.
+Dialogue: 0,0:06:36.05,0:06:40.73,Main-Burned,,0,0,0,,A descendant of a clan that once\Ncommitted a grave sin against the world.
+Dialogue: 0,0:06:41.14,0:06:45.31,Main-Burned,,0,0,0,,The sole survivor of\Nthe extinct buccaneer race.
+Dialogue: 0,0:06:53.74,0:06:54.57,Main-Burned,,0,0,0,,Bonney.
+Dialogue: 0,0:06:56.16,0:06:58.83,Main-Burned,,0,0,0,,Ever since I was a child,
+Dialogue: 0,0:06:59.41,0:07:06.00,Main-Burned,,0,0,0,,l)\Nij\NI wanted to be a hero who could save\Nthe downtrodden and suffering.
+Dialogue: 0,0:07:06.00,0:07:09.34,Main-Burned,,0,0,0,,Nika. the Warrior of Liberation.
+Dialogue: 0,0:07:09.84,0:07:12.42,Main-Burned,,0,0,0,,Marines, aim for her head!
+Dialogue: 0,0:07:33.03,0:07:34.19,Main-Burned,,0,0,0,,Bonney!
+Dialogue: 0,0:07:34.61,0:07:35.61,Main-Burned,,0,0,0,,Don't do it!
+Dialogue: 0,0:07:36.03,0:07:38.45,Main-Burned,,0,0,0,,Don't shoot! she's just a child!
+Dialogue: 0,0:07:42.70,0:07:43.70,Main-Burned,,0,0,0,,Do you mean...
+Dialogue: 0,0:07:44.04,0:07:47.21,Main-Burned,,0,0,0,,(hell/\Ncome and free me,. too?!
+Dialogue: 0,0:07:47.71,0:07:49.04,Main-Burned,,0,0,0,,Of course!
+Dialogue: 0,0:07:57.80,0:07:59.72,Main-Burned,,0,0,0,,It's a big boy!
+Dialogue: 0,0:07:59.72,0:08:01.39,Main-Burned,,0,0,0,,Congratulations!
+Dialogue: 0,0:08:01.72,0:08:03.56,Main-Burned,,0,0,0,,We're so happy to meet you.
+Dialogue: 0,0:08:03.56,0:08:05.81,Main-Burned,,0,0,0,,Thank you for being born, Kuma!
+Dialogue: 0,0:08:06.73,0:08:07.48,Main-Burned,,0,0,0,,Urn...
+Dialogue: 0,0:08:10.23,0:08:11.65,Main-Burned,,0,0,0,,Is this about his blood?
+Dialogue: 0,0:08:12.06,0:08:13.57,Main-Burned,,0,0,0,,Don't worry.
+Dialogue: 0,0:08:14.07,0:08:15.99,Main-Burned,,0,0,0,,Your secret's safe with me.
+Dialogue: 0,0:08:16.99,0:08:18.24,Main-Burned,,0,0,0,,11m back.
+Dialogue: 0,0:08:18.24,0:08:20.32,Main-Burned,,0,0,0,,Oh! Welcome home.
+Dialogue: 0,0:08:23.24,0:08:25.74,Main-Burned,,0,0,0,,Alright. There's a good boy.
+Dialogue: 0,0:08:25.74,0:08:26.66,Main-Burned,,0,0,0,,up you go!
+Dialogue: 0,0:08:29.00,0:08:30.58,Main-Burned,,0,0,0,,He's a cheerful boy!
+Dialogue: 0,0:08:42.84,0:08:45.18,Main-Burned,,0,0,0,,11m sorry, Clapp! You need to flee!
+Dialogue: 0,0:08:45.60,0:08:49.77,Main-Burned,,0,0,0,,The government's goons came to the hospital!
+Dialogue: 0,0:08:52.10,0:08:52.77,Main-Burned,,0,0,0,,11m sorry! 11m so sorry!
+Dialogue: 0,0:08:58.28,0:08:59.36,Main-Burned,,0,0,0,,Wait!
+Dialogue: 0,0:08:59.69,0:09:02.11,Main-Burned,,0,0,0,,11m only one who has buccaneer blood!
+Dialogue: 0,0:09:02.11,0:09:03.45,Main-Burned,,0,0,0,,My wife doesn't!
+Dialogue: 0,0:09:03.45,0:09:06.12,Main-Burned,,0,0,0,,Please spare her and my son!
+Dialogue: 0,0:09:06.95,0:09:08.04,Main-Burned,,0,0,0,,Please!
+Dialogue: 0,0:09:08.04,0:09:10.71,Main-Burned,,0,0,0,,11m the only one you need, right?!
+Dialogue: 0,0:09:10.71,0:09:12.04,Main-Burned,,0,0,0,,Please...
+Dialogue: 0,0:09:12.04,0:09:15.71,Main-Burned,,0,0,0,,Please let my family go!
+Dialogue: 0,0:09:24.14,0:09:25.22,Main-Burned,,0,0,0,,Kuma...
+Dialogue: 0,0:09:26.05,0:09:27.64,Main-Burned,,0,0,0,,Don't worry.
+Dialogue: 0,0:09:28.06,0:09:30.14,Main-Burned,,0,0,0,,going to be all right...
+Dialogue: 0,0:09:40.15,0:09:43.65,Main-Burned,,0,0,0,,Look! He's already so strong for his age!
+Dialogue: 0,0:09:43.99,0:09:46.49,Main-Burned,,0,0,0,,He's a buccaneer slave.
+Dialogue: 0,0:09:51.75,0:09:53.33,Main-Burned,,0,0,0,,Hey! Hurry up!
+Dialogue: 0,0:09:55.33,0:09:56.17,Main-Burned,,0,0,0,,Yes, sir!
+Dialogue: 0,0:09:59.09,0:10:00.34,Main-Burned,,0,0,0,,You're pissing me off!
+Dialogue: 0,0:10:00.34,0:10:02.34,Main-Burned,,0,0,0,,Why can't you move faster?!
+Dialogue: 0,0:10:02.34,0:10:06.18,Main-Burned,,0,0,0,,That hurts! I'm sorry!
+Dialogue: 0,0:10:09.93,0:10:12.85,Main-Burned,,0,0,0,,Stop crying! Or I'll kill you!
+Dialogue: 0,0:10:24.03,0:10:25.53,Main-Burned,,0,0,0,,H-Heg, Kuma...
+Dialogue: 0,0:10:25.78,0:10:28.03,Main-Burned,,0,0,0,,Huh? Dad?
+Dialogue: 0,0:10:32.20,0:10:32.87,Main-Burned,,0,0,0,,You're injured.
+Dialogue: 0,0:10:32.87,0:10:37.12,Main-Burned,,0,0,0,,Yeah, but it... it's nothing.
+Dialogue: 0,0:10:37.12,0:10:38.96,Main-Burned,,0,0,0,,You keep getting bigger.
+Dialogue: 0,0:10:38.96,0:10:40.79,Main-Burned,,0,0,0,,Are you doing okay?
+Dialogue: 0,0:10:41.38,0:10:45.05,Main-Burned,,0,0,0,,Yes! My master is so kind to me...
+Dialogue: 0,0:10:45.05,0:10:47.63,Main-Burned,,0,0,0,,so I'm very lucky.
+Dialogue: 0,0:10:52.56,0:10:54.81,Main-Burned,,0,0,0,,Listen, Kuma...
+Dialogue: 0,0:10:56.06,0:10:57.48,Main-Burned,,0,0,0,,Your mother...
+Dialogue: 0,0:10:58.06,0:11:00.15,Main-Burned,,0,0,0,,A Your mother died...
+Dialogue: 0,0:11:00.15,0:11:01.65,Main-Burned,,0,0,0,,What?
+Dialogue: 0,0:11:02.90,0:11:05.65,Main-Burned,,0,0,0,,She's up there in heaven now.
+Dialogue: 0,0:11:06.24,0:11:08.07,Main-Burned,,0,0,0,,I think...
+Dialogue: 0,0:11:08.07,0:11:10.24,Main-Burned,,0,0,0,,She's better off that way.
+Dialogue: 0,0:11:23.00,0:11:24.75,Main-Burned,,0,0,0,,Hey, Kuma.
+Dialogue: 0,0:11:24.75,0:11:26.42,Main-Burned,,0,0,0,,You're strong.
+Dialogue: 0,0:11:26.42,0:11:29.17,Main-Burned,,0,0,0,,Endure! Endure and survive!
+Dialogue: 0,0:11:29.17,0:11:33.18,Main-Burned,,0,0,0,,Why? I think I'd be better off dead too...
+Dialogue: 0,0:11:33.18,0:11:35.51,Main-Burned,,0,0,0,,The Warrior of Liberation will come!
+Dialogue: 0,0:11:35.51,0:11:37.52,Main-Burned,,0,0,0,,He'll come to save you!
+Dialogue: 0,0:11:38.35,0:11:39.27,Main-Burned,,0,0,0,,02
+Dialogue: 0,0:11:39.77,0:11:42.10,Main-Burned,,0,0,0,,Nika, the sun God!
+Dialogue: 0,0:11:43.35,0:11:47.61,Main-Burned,,0,0,0,,He's a legendary warrior\Nwhose story has been passed down...
+Dialogue: 0,0:11:47.61,0:11:49.86,Main-Burned,,0,0,0,,throughout every generation of buccaneer!
+Dialogue: 0,0:11:49.86,0:11:53.36,Main-Burned,,0,0,0,,——0ne day, he'll come and take you out of here,
+Dialogue: 0,0:11:53.36,0:11:56.53,Main-Burned,,0,0,0,,into the sun, to the freedom of the sea!
+Dialogue: 0,0:11:57.12,0:11:58.12,Main-Burned,,0,0,0,,Really?
+Dialogue: 0,0:11:58.12,0:12:00.87,Main-Burned,,0,0,0,,Yes, really.
+Dialogue: 0,0:12:00.87,0:12:03.12,Main-Burned,,0,0,0,,Nika is always laughing!
+Dialogue: 0,0:12:06.13,0:12:08.80,Main-Burned,,0,0,0,,And his rhythm brings\Njoy to the people, like this.
+Dialogue: 0,0:12:22.23,0:12:24.06,Main-Burned,,0,0,0,,Shut up!
+Dialogue: 0,0:12:33.32,0:12:35.82,Main-Burned,,0,0,0,,You've waited three long years for this!
+Dialogue: 0,0:12:36.91,0:12:38.24,Main-Burned,,0,0,0,,It's time to test your skills once more in...
+Dialogue: 0,0:12:38.24,0:12:38.83,Main-Burned,,0,0,0,,The Native-Hunting...
+Dialogue: 0,0:12:45.33,0:12:48.00,Main-Burned,,0,0,0,,Our hunting grounds this year...
+Dialogue: 0,0:12:48.00,0:12:51.34,Main-Burned,,0,0,0,,shall be an island unaffiliated\Nwith the
+Dialogue: 0,0:12:51.75,0:12:53.59,Main-Burned,,0,0,0,,God Valley!
+Dialogue: 0,0:12:56.26,0:13:02.02,Main-Burned,,0,0,0,,This place, which has the audacity to call itself\N"the Valley of God," is rich in natural resources.
+Dialogue: 0,0:13:03.27,0:13:07.02,Main-Burned,,0,0,0,,We'll hold our customary manhunt here,
+Dialogue: 0,0:13:07.02,0:13:08.35,Main-Burned,,0,0,0,,then lay claim to this land\Nin the name of the World Government!
+Dialogue: 0,0:13:08.69,0:13:11.52,Main-Burned,,0,0,0,,then lay claim to this land\Nin the name of the World Government!
+Dialogue: 0,0:13:13.44,0:13:15.36,Main-Burned,,0,0,0,,How dare you?!
+Dialogue: 0,0:13:15.36,0:13:18.11,Main-Burned,,0,0,0,,You're going to kill my people for sport?!
+Dialogue: 0,0:13:18.11,0:13:19.45,Main-Burned,,0,0,0,,You're insane!
+Dialogue: 0,0:13:19.87,0:13:22.20,Main-Burned,,0,0,0,,This is our land!
+Dialogue: 0,0:13:22.20,0:13:22.62,Main-Burned,,0,0,0,,Your Majesty!
+Dialogue: 0,0:13:22.70,0:13:23.20,Main-Burned,,0,0,0,,Your Majesty!
+Dialogue: 0,0:13:23.20,0:13:26.62,Main-Burned,,0,0,0,,What is this? He's so rude!
+Dialogue: 0,0:13:39.64,0:13:41.22,Main-Burned,,0,0,0,,Your Majesty!
+Dialogue: 0,0:13:41.22,0:13:43.06,Main-Burned,,0,0,0,,Ah, ah, ah!
+Dialogue: 0,0:13:43.06,0:13:44.64,Main-Burned,,0,0,0,,Hold on just a second there!
+Dialogue: 0,0:13:45.56,0:13:46.89,Main-Burned,,0,0,0,,St. Garling,
+Dialogue: 0,0:13:46.89,0:13:48.73,Main-Burned,,0,0,0,,that was a false start!
+Dialogue: 0,0:13:48.73,0:13:53.40,Main-Burned,,0,0,0,,He's already taken down\Nthe king of the natives!
+Dialogue: 0,0:13:56.40,0:14:01.66,Main-Burned,,0,0,0,,St. Garling, the current favorite to win,\Nwill start with a 10,000 point penalty!
+Dialogue: 0,0:14:02.41,0:14:05.16,Main-Burned,,0,0,0,,The handicap will make\Nthings more interesting.
+Dialogue: 0,0:14:09.25,0:14:10.17,Main-Burned,,0,0,0,,— So cool!\N— So cool!
+Dialogue: 0,0:14:10.17,0:14:12.25,Main-Burned,,0,0,0,,He lost a lot of points.
+Dialogue: 0,0:14:12.25,0:14:14.09,Main-Burned,,0,0,0,,But I feel better now!
+Dialogue: 0,0:14:18.34,0:14:20.01,Main-Burned,,0,0,0,,And once again,
+Dialogue: 0,0:14:20.01,0:14:23.93,Main-Burned,,0,0,0,,in addition to the local rabbits,\Nwe have a fine selection...
+Dialogue: 0,0:14:24.35,0:14:25.43,Main-Burned,,0,0,0,,of problem slaves and criminals\Nfor your hunting pleasure!
+Dialogue: 0,0:14:28.77,0:14:31.02,Main-Burned,,0,0,0,,I can't believe this!
+Dialogue: 0,0:14:31.02,0:14:32.60,Main-Burned,,0,0,0,,He's a monster!
+Dialogue: 0,0:14:32.60,0:14:34.61,Main-Burned,,0,0,0,,A slave has escaped!
+Dialogue: 0,0:14:34.61,0:14:35.86,Main-Burned,,0,0,0,,Wait...
+Dialogue: 0,0:14:35.86,0:14:37.19,Main-Burned,,0,0,0,,Hey! You guys!
+Dialogue: 0,0:14:37.61,0:14:39.44,Main-Burned,,0,0,0,,You just sat there and watched?!
+Dialogue: 0,0:14:39.44,0:14:41.53,Main-Burned,,0,0,0,,P-Please forgive us!
+Dialogue: 0,0:14:41.53,0:14:45.12,Main-Burned,,0,0,0,,This is on you, so bring him back!
+Dialogue: 0,0:14:59.71,0:15:01.13,Main-Burned,,0,0,0,,There he is!
+Dialogue: 0,0:15:01.13,0:15:02.80,Main-Burned,,0,0,0,,Sir!
+Dialogue: 0,0:15:03.22,0:15:05.64,Main-Burned,,0,0,0,,They caught the escaped child.
+Dialogue: 0,0:15:05.64,0:15:07.14,Main-Burned,,0,0,0,,It's the buccaneer boy.
+Dialogue: 0,0:15:08.14,0:15:09.06,Main-Burned,,0,0,0,,Geez...
+Dialogue: 0,0:15:09.06,0:15:11.73,Main-Burned,,0,0,0,,You can't just run away.
+Dialogue: 0,0:15:11.73,0:15:14.14,Main-Burned,,0,0,0,,The ten of us are all\Nresponsible for one another.
+Dialogue: 0,0:15:14.56,0:15:15.90,Main-Burned,,0,0,0,,If you escape,
+Dialogue: 0,0:15:16.23,0:15:18.98,Main-Burned,,0,0,0,,they'll kill each and every one of us!
+Dialogue: 0,0:15:18.98,0:15:21.23,Main-Burned,,0,0,0,,Heehaw!
+Dialogue: 0,0:15:21.23,0:15:24.15,Main-Burned,,0,0,0,,Hey! Hold it right there!
+Dialogue: 0,0:15:24.49,0:15:27.66,Main-Burned,,0,0,0,,You're the main attraction today, are you not?
+Dialogue: 0,0:15:28.16,0:15:29.99,Main-Burned,,0,0,0,,A buccaneer, huh?!
+Dialogue: 0,0:15:30.66,0:15:31.66,Main-Burned,,0,0,0,,— What?\N— What?
+Dialogue: 0,0:15:32.00,0:15:34.66,Main-Burned,,0,0,0,,My vord! A big one!
+Dialogue: 0,0:15:35.08,0:15:38.33,Main-Burned,,0,0,0,,I heard you have giant's blood in you!
+Dialogue: 0,0:15:45.51,0:15:46.51,Main-Burned,,0,0,0,,My big bro's pretty big too, right?
+Dialogue: 0,0:15:46.51,0:15:48.18,Main-Burned,,0,0,0,,My big bro's pretty big too, right?
+Dialogue: 0,0:15:48.34,0:15:49.43,Main-Burned,,0,0,0,,Only my face!
+Dialogue: 0,0:15:49.43,0:15:49.85,Main-Burned,,0,0,0,,Only my face!
+Dialogue: 0,0:15:49.93,0:15:52.93,Main-Burned,,0,0,0,,Hey! Knock it off! Dummy!
+Dialogue: 0,0:15:54.35,0:15:58.60,Main-Burned,,0,0,0,,Take a look at all those miserable faces!
+Dialogue: 0,0:15:59.86,0:16:01.77,Main-Burned,,0,0,0,,Come with us!
+Dialogue: 0,0:16:01.77,0:16:03.78,Main-Burned,,0,0,0,,You can join our master plan!
+Dialogue: 0,0:16:03.78,0:16:05.61,Main-Burned,,0,0,0,,I choose life!
+Dialogue: 0,0:16:06.11,0:16:08.53,Main-Burned,,0,0,0,,Vhaat say you guys?
+Dialogue: 0,0:16:17.21,0:16:20.13,Main-Burned,,0,0,0,,And there goes today's prey!
+Dialogue: 0,0:16:20.13,0:16:25.13,Main-Burned,,0,0,0,,The 13 super rare rabbits that we've already\Nintroduced are worth 10,000 points each!
+Dialogue: 0,0:16:25.13,0:16:28.30,Main-Burned,,0,0,0,,And there are also 150 rare rabbits!
+Dialogue: 0,0:16:28.72,0:16:31.47,Main-Burned,,0,0,0,,One-hit kills will earn you\Nan "Excellence Bonus"!
+Dialogue: 0,0:16:31.47,0:16:36.39,Main-Burned,,0,0,0,,And we have some fine\Nprizes for the champion!
+Dialogue: 0,0:16:37.39,0:16:39.31,Main-Burned,,0,0,0,,Watch closely, children...
+Dialogue: 0,0:16:39.64,0:16:41.40,Main-Burned,,0,0,0,,I won't let you win, Garling.
+Dialogue: 0,0:16:41.73,0:16:43.73,Main-Burned,,0,0,0,,That trophy belongs to the Manmayers!
+Dialogue: 0,0:16:47.90,0:16:50.99,Main-Burned,,0,0,0,,Not so fast! Follow the rules!
+Dialogue: 0,0:16:53.74,0:16:56.66,Main-Burned,,0,0,0,,You can't do this to us!
+Dialogue: 0,0:16:56.66,0:16:58.75,Main-Burned,,0,0,0,,Please tell me this is just a nightmare!
+Dialogue: 0,0:16:58.75,0:17:02.00,Main-Burned,,0,0,0,,Humans shouldn't treat\Nother humans as toys!
+Dialogue: 0,0:17:04.09,0:17:05.17,Main-Burned,,0,0,0,,My child!
+Dialogue: 0,0:17:07.17,0:17:10.17,Main-Burned,,0,0,0,,Vee are pulling this operation\Noff no matter the cost!
+Dialogue: 0,0:17:10.17,0:17:11.59,Main-Burned,,0,0,0,,So, get fired up!
+Dialogue: 0,0:17:12.34,0:17:13.01,Main-Burned,,0,0,0,,Yeah!
+Dialogue: 0,0:17:15.93,0:17:18.60,Main-Burned,,0,0,0,,There are 200 World Nobles hunting!
+Dialogue: 0,0:17:18.60,0:17:21.69,Main-Burned,,0,0,0,,. .31\NThe hunt will begin an hour from now!
+Dialogue: 0,0:17:22.69,0:17:24.44,Main-Burned,,0,0,0,,Now, run!
+Dialogue: 0,0:17:30.19,0:17:32.11,Main-Burned,,0,0,0,,God Valley?
+Dialogue: 0,0:17:32.11,0:17:34.87,Main-Burned,,0,0,0,,Why would I be needed\Nat such a remote island?
+Dialogue: 0,0:17:34.87,0:17:38.12,Main-Burned,,0,0,0,,I can't tell you that! Please, Garp!
+Dialogue: 0,0:17:38.12,0:17:39.95,Main-Burned,,0,0,0,,We're not yet certain,
+Dialogue: 0,0:17:39.95,0:17:42.12,Main-Burned,,0,0,0,,but we can't take any chances!
+Dialogue: 0,0:17:42.54,0:17:45.13,Main-Burned,,0,0,0,,Is this the Celestial Dragons' little field trip?
+Dialogue: 0,0:17:45.13,0:17:49.30,Main-Burned,,0,0,0,,I told you not to poke the Beehive!\NYou can't screw with them.
+Dialogue: 0,0:17:49.63,0:17:52.13,Main-Burned,,0,0,0,,That treasure was from the Pirate Island.
+Dialogue: 0,0:17:52.13,0:17:54.63,Main-Burned,,0,0,0,,Of course they'd come to take it back.
+Dialogue: 0,0:17:55.39,0:17:57.89,Main-Burned,,0,0,0,,I wonder where the information leaked from.
+Dialogue: 0,0:17:58.30,0:18:00.89,Main-Burned,,0,0,0,,You've got plenty of eyes on them, don't you?
+Dialogue: 0,0:18:00.89,0:18:02.14,Main-Burned,,0,0,0,,Why are you scared?
+Dialogue: 0,0:18:02.73,0:18:04.48,Main-Burned,,0,0,0,,Well, we didn't e
+Dialogue: 0,0:18:05.14,0:18:07.15,Main-Burned,,0,0,0,,Roger to get involved...
+Dialogue: 0,0:18:07.15,0:18:08.31,Main-Burned,,0,0,0,,Lead with that next time!
+Dialogue: 0,0:18:10.15,0:18:12.65,Main-Burned,,0,0,0,,The-Rocks Pirates left already!
+Dialogue: 0,0:18:15.74,0:18:18.57,Main-Burned,,0,0,0,,Damn! They've got a head start!
+Dialogue: 0,0:18:18.57,0:18:20.41,Main-Burned,,0,0,0,,We gotta catch up! Let's go!
+Dialogue: 0,0:18:20.99,0:18:23.91,Main-Burned,,0,0,0,,This iva huge deal in the pirating world!
+Dialogue: 0,0:18:24.41,0:18:27.50,Main-Burned,,0,0,0,,Prepare yourselves! The game starts now!
+Dialogue: 0,0:18:39.68,0:18:41.85,Main-Burned,,0,0,0,,Guys! Look at the sea!
+Dialogue: 0,0:18:44.93,0:18:48.44,Main-Burned,,0,0,0,,The island is surrounded! I have never\Nseen this many Marine ships!
+Dialogue: 0,0:18:49.35,0:18:53.53,Main-Burned,,0,0,0,,Clearly, no one is getting off this island...
+Dialogue: 0,0:18:53.53,0:18:56.61,Main-Burned,,0,0,0,,and any record that this atrocity took place...
+Dialogue: 0,0:18:56.61,0:18:58.53,Main-Burned,,0,0,0,,vill be erased from history!
+Dialogue: 0,0:18:59.28,0:19:03.87,Main-Burned,,0,0,0,,This sick murder game is all so they can drive\Navay the natives and take their resources!
+Dialogue: 0,0:19:04.70,0:19:07.62,Main-Burned,,0,0,0,,Every last one of the\N100,000 rabbits on this island...
+Dialogue: 0,0:19:07.62,0:19:11.96,Main-Burned,,0,0,0,,vill be dead and gone by the time\Nthis competition is over in just three veeks!
+Dialogue: 0,0:19:13.46,0:19:14.88,Main-Burned,,0,0,0,,Can you believe that?!
+Dialogue: 0,0:19:15.30,0:19:17.47,Main-Burned,,0,0,0,,Is this real life...
+Dialogue: 0,0:19:17.47,0:19:18.47,Main-Burned,,0,0,0,,or is this hell?!
+Dialogue: 0,0:19:22.80,0:19:24.06,Main-Burned,,0,0,0,,B-But...
+Dialogue: 0,0:19:24.06,0:19:28.14,Main-Burned,,0,0,0,,If we survive the three weeks, well be free...
+Dialogue: 0,0:19:29.56,0:19:31.65,Main-Burned,,0,0,0,,That is not vhaat vill happen!
+Dialogue: 0,0:19:31.65,0:19:35.15,Main-Burned,,0,0,0,,No one has ever survived\Nany of these tvissted games!
+Dialogue: 0,0:19:35.15,0:19:35.98,Main-Burned,,0,0,0,,What?!
+Dialogue: 0,0:19:35.98,0:19:39.07,Main-Burned,,0,0,0,,If that's true, th-then why\Nbother giving us hope?
+Dialogue: 0,0:19:39.07,0:19:42.74,Main-Burned,,0,0,0,,It is that very same hope\Nthat makes you run for your lives!
+Dialogue: 0,0:19:42.74,0:19:45.33,Main-Burned,,0,0,0,,Killing people who are wallowing in despair...
+Dialogue: 0,0:19:45.33,0:19:46.83,Main-Burned,,0,0,0,,is just not sport enough!
+Dialogue: 0,0:19:48.08,0:19:52.42,Main-Burned,,0,0,0,,Mop dreaming of reaching end\Nof this sickening same alive!
+Dialogue: 0,0:19:52.42,0:19:54.92,Main-Burned,,0,0,0,,Vee must escape from the game itself!
+Dialogue: 0,0:19:55.75,0:19:57.76,Main-Burned,,0,0,0,,That's impossible...
+Dialogue: 0,0:20:06.18,0:20:09.77,Main-Burned,,0,0,0,,St. Garling has already\Nearned 100,000 points!
+Dialogue: 0,0:20:09.77,0:20:12.10,Main-Burned,,0,0,0,,Is he targeting high-value rabbits?!
+Dialogue: 0,0:20:17.52,0:20:19.28,Main-Burned,,0,0,0,,Nice, it came off!
+Dialogue: 0,0:20:19.86,0:20:21.11,Main-Burned,,0,0,0,,Vhaat a jaw you have!
+Dialogue: 0,0:20:21.11,0:20:23.20,Main-Burned,,0,0,0,,Nice to have a shark fishman around!
+Dialogue: 0,0:20:23.20,0:20:27.03,Main-Burned,,0,0,0,,Th-Thanks! No one's ever said\Nsuch a nice thing to me before.
+Dialogue: 0,0:20:27.03,0:20:29.12,Main-Burned,,0,0,0,,This is strange...
+Dialogue: 0,0:20:29.54,0:20:32.04,Main-Burned,,0,0,0,,They had to have gotten the info...
+Dialogue: 0,0:20:32.04,0:20:34.87,Main-Burned,,0,0,0,,But the pirates and\Nthe Marines haven't budged.
+Dialogue: 0,0:20:34.87,0:20:36.63,Main-Burned,,0,0,0,,Why?!
+Dialogue: 0,0:20:36.63,0:20:38.88,Main-Burned,,0,0,0,,What are you doing?
+Dialogue: 0,0:20:40.13,0:20:41.71,Main-Burned,,0,0,0,,Isn't it obvious?
+Dialogue: 0,0:20:41.71,0:20:43.30,Main-Burned,,0,0,0,,Information manipulation!
+Dialogue: 0,0:20:43.80,0:20:47.22,Main-Burned,,0,0,0,,The prizes for the competition\Nare the key to our escape!
+Dialogue: 0,0:20:47.22,0:20:48.30,Main-Burned,,0,0,0,,Prizes?
+Dialogue: 0,0:20:48.81,0:20:52.48,Main-Burned,,0,0,0,,One of them is a top-tier devil fruit\Nwhich allows its user...
+Dialogue: 0,0:20:52.48,0:20:54.48,Main-Burned,,0,0,0,,to become a mythical azure dragon!
+Dialogue: 0,0:20:55.14,0:20:56.90,Main-Burned,,0,0,0,,And there's one more!
+Dialogue: 0,0:20:56.90,0:21:00.73,Main-Burned,,0,0,0,,It lets the user send themselves\Nor others flying to distant islands!
+Dialogue: 0,0:21:00.73,0:21:03.65,Main-Burned,,0,0,0,,It's called the Paw-Paw Fruit.\NThey're both on this island!
+Dialogue: 0,0:21:03.65,0:21:06.91,Main-Burned,,0,0,0,,If just one of us can eat either of those fruits,
+Dialogue: 0,0:21:06.91,0:21:11.41,Main-Burned,,0,0,0,,the dozens of us here can break through\Nthe Marine blockade and escape this hell!
+Dialogue: 0,0:21:11.41,0:21:12.91,Main-Burned,,0,0,0,,No, it's impossible.
+Dialogue: 0,0:21:12.91,0:21:15.16,Main-Burned,,0,0,0,,The prizes are at the center of the island.
+Dialogue: 0,0:21:15.16,0:21:17.42,Main-Burned,,0,0,0,,They'll kill us before we even get close!
+Dialogue: 0,0:21:17.42,0:21:21.17,Main-Burned,,0,0,0,,11m a pro at thieving,\Nwiretapping, and transmissions!
+Dialogue: 0,0:21:21.17,0:21:25.26,Main-Burned,,0,0,0,,Two weeks ago, I leaked information\Nabout this island to the outside!
+Dialogue: 0,0:21:25.26,0:21:29.68,Main-Burned,,0,0,0,,Soon, pirates will be flooding\Nthe island in search of treasure,
+Dialogue: 0,0:21:29.68,0:21:31.43,Main-Burned,,0,0,0,,and it'll be mayhem!
+Dialogue: 0,0:21:33.01,0:21:36.52,Main-Burned,,0,0,0,,But that's only the first step in our operation.
+Dialogue: 0,0:21:36.52,0:21:41.36,Main-Burned,,0,0,0,,One of us needs to attract the attention\Nof the Celestial Dragons as a decoy.
+Dialogue: 0,0:21:42.27,0:21:43.69,Main-Burned,,0,0,0,,A decoy...
+Dialogue: 0,0:21:46.44,0:21:47.53,Main-Burned,,0,0,0,,I'll do it.
+Dialogue: 0,0:21:48.45,0:21:49.45,Main-Burned,,0,0,0,,Kuma!
+Dialogue: 0,0:21:49.45,0:21:53.70,Main-Burned,,0,0,0,,11m big, so I think I can survive\Nlonger than the others.
+Dialogue: 0,0:21:53.70,0:21:54.29,Main-Burned,,0,0,0,,Besides...
+Dialogue: 0,0:21:54.29,0:21:57.62,Main-Burned,,0,0,0,,I'd rather not see anyone die...
+Dialogue: 0,0:21:58.62,0:22:00.54,Main-Burned,,0,0,0,,Heehaw!
+Dialogue: 0,0:22:00.54,0:22:02.29,Main-Burned,,0,0,0,,Vell said, Kuma!
+Dialogue: 0,0:22:02.29,0:22:04.38,Main-Burned,,0,0,0,,I vill not let anyone kill you!
+Dialogue: 0,0:22:04.38,0:22:06.88,Main-Burned,,0,0,0,,Let us escape God Valley together!
+Dialogue: 0,0:22:15.22,0:22:15.89,Main-Burned,,0,0,0,,What's that?!
+Dialogue: 0,0:22:19.39,0:22:21.23,Main-Burned,,0,0,0,,To the east of the island!
+Dialogue: 0,0:22:21.56,0:22:23.90,Main-Burned,,0,0,0,,Rocks Pirates!
+Dialogue: 0,0:22:23.90,0:22:25.73,Main-Burned,,0,0,0,,The Rocks Pirates?!
+Dialogue: 0,0:22:25.73,0:22:26.82,Main-Burned,,0,0,0,,Why?!
+Dialogue: 0,0:22:26.82,0:22:28.57,Main-Burned,,0,0,0,,Hold on, it's not just them!
+Dialogue: 0,0:22:28.90,0:22:31.49,Main-Burned,,0,0,0,,a whole procession of infamous pirates!
+Dialogue: 0,0:22:31.91,0:22:34.07,Main-Burned,,0,0,0,,We weren't told about this!\NWhat do they want?!
+Dialogue: 0,0:22:34.07,0:22:34.83,Main-Burned,,0,0,0,,Fire!
+Dialogue: 0,0:22:40.83,0:22:42.75,Main-Burned,,0,0,0,,It's no use, Marines!
+Dialogue: 0,0:22:44.50,0:22:47.84,Main-Burned,,0,0,0,,Rocks Pirates! On me!
+Dialogue: 0,0:22:49.42,0:22:51.42,Main-Burned,,0,0,0,,Now hold on there, Rocks!
+Dialogue: 0,0:22:51.42,0:22:53.18,Main-Burned,,0,0,0,,Since when do I answer to you?!
+Dialogue: 0,0:22:53.18,0:22:54.34,Main-Burned,,0,0,0,,Pompous shit!
+Dialogue: 0,0:22:54.84,0:22:57.85,Main-Burned,,0,0,0,,Oh, Newgate! Not you too!
+Dialogue: 0,0:22:59.18,0:23:01.35,Main-Burned,,0,0,0,,You're so pathetic, Muggy.
+Dialogue: 0,0:23:01.35,0:23:03.85,Main-Burned,,0,0,0,,You too, Gloriosa.
+Dialogue: 0,0:23:03.85,0:23:06.36,Main-Burned,,0,0,0,,finders keepers!
+Dialogue: 0,0:23:06.36,0:23:07.61,Main-Burned,,0,0,0,,Any complaints?
+Dialogue: 0,0:23:10.94,0:23:13.28,Main-Burned,,0,0,0,,What are you talking about?!
+Dialogue: 0,0:23:13.28,0:23:15.20,Main-Burned,,0,0,0,,They both belong to me.
+Dialogue: 0,0:23:15.95,0:23:18.12,Main-Burned,,0,0,0,,But they'd be useless to you, Linlin!
+Dialogue: 0,0:23:19.37,0:23:21.37,Main-Burned,,0,0,0,,That treasure will be mine!
+Dialogue: 0,0:23:23.71,0:23:27.04,Main-Burned,,0,0,0,,I just know that idiot Rocks\Nwill lose sight of goal!
+Dialogue: 0,0:23:27.04,0:23:28.96,Main-Burned,,0,0,0,,Let's check on the treasure first!
+Dialogue: 0,0:23:28.96,0:23:32.05,Main-Burned,,0,0,0,,Mop acting like you're in charge!
+Dialogue: 0,0:23:32.05,0:23:34.22,Main-Burned,,0,0,0,,11m gonna kick all their asses!
+Dialogue: 0,0:23:34.22,0:23:37.30,Main-Burned,,0,0,0,,Let's just grab what we came for and beat it.
+Dialogue: 0,0:23:37.30,0:23:39.47,Main-Burned,,0,0,0,,You guys need to stop daydreaming!
+Dialogue: 0,0:23:39.47,0:23:42.81,Main-Burned,,0,0,0,,I heard that Roger's on\Nmove, too! Like 11m gonna let him—
+Dialogue: 0,0:23:42.81,0:23:44.31,Main-Burned,,0,0,0,,Calm down, kid!
+Dialogue: 0,0:23:44.81,0:23:46.56,Main-Burned,,0,0,0,,Today's the final battle!
+Dialogue: 0,0:23:46.56,0:23:49.23,Main-Burned,,0,0,0,,We're all in agreement, then!
+Dialogue: 0,0:23:49.23,0:23:51.23,Main-Burned,,0,0,0,,We'll settle this here and now!
+Dialogue: 0,0:23:55.07,0:23:57.16,Main-Burned,,0,0,0,,The Rocks Pirates have made landfall!
+Dialogue: 0,0:23:57.16,0:23:57.99,Main-Burned,,0,0,0,,Pirates?!
+Dialogue: 0,0:23:58.41,0:23:59.83,Main-Burned,,0,0,0,,What are you doing, Marines?!
+Dialogue: 0,0:23:59.83,0:24:02.83,Main-Burned,,0,0,0,,If anything happens to us, you'll be sorry!
+Dialogue: 0,0:24:03.25,0:24:04.16,Main-Burned,,0,0,0,,Reporting in!
+Dialogue: 0,0:24:04.58,0:24:08.33,Main-Burned,,0,0,0,,Notorious pirates are converging on us from\Nall sides! We can't stop them!
+Dialogue: 0,0:24:08.33,0:24:11.67,Main-Burned,,0,0,0,,How hell did this leak?!\NThis was strictly classified!
+Dialogue: 0,0:24:12.00,0:24:13.84,Main-Burned,,0,0,0,,The pirate's motives are unclear!
+Dialogue: 0,0:24:14.26,0:24:16.09,Main-Burned,,0,0,0,,Keep watch on western shore!
+Dialogue: 0,0:24:16.09,0:24:18.34,Main-Burned,,0,0,0,,It's the Roger Pirates!
+Dialogue: 0,0:24:24.60,0:24:29.27,Main-Burned,,0,0,0,,I haven't been able to shake this\Nfeeling I've had all year long!
+Dialogue: 0,0:24:29.27,0:24:30.86,Main-Burned,,0,0,0,,This is going to be a wild one!
+Dialogue: 0,0:24:30.86,0:24:34.78,Main-Burned,,0,0,0,,Roger, the captain won't be\Ngetting first dibs here!
+Dialogue: 0,0:24:34.78,0:24:36.86,Main-Burned,,0,0,0,,Let's go, boss!
+Dialogue: 0,0:24:38.86,0:24:42.12,Main-Burned,,0,0,0,,Pull back our forces and have\Nthem guard the Celestial Dragons!
+Dialogue: 0,0:24:42.12,0:24:43.37,Main-Burned,,0,0,0,,What a joke.
+Dialogue: 0,0:24:43.37,0:24:45.20,Main-Burned,,0,0,0,,What was the point of the blockade?
+Dialogue: 0,0:24:45.20,0:24:46.95,Main-Burned,,0,0,0,,Knights of God, we're up!
+Dialogue: 0,0:24:46.95,0:24:47.71,Main-Burned,,0,0,0,,Yeah.
+Dialogue: 0,0:24:50.29,0:24:51.88,Main-Burned,,0,0,0,,Roger... Rocks...
+Dialogue: 0,0:24:51.88,0:24:54.63,Main-Burned,,0,0,0,,We might not be able to hold out any longer.
+Dialogue: 0,0:24:54.63,0:24:56.46,Main-Burned,,0,0,0,,Reinforcements have arrived!
+Dialogue: 0,0:25:01.80,0:25:03.22,Main-Burned,,0,0,0,,Where is he?!
+Dialogue: 0,0:25:03.55,0:25:07.14,Main-Burned,,0,0,0,,Tell me where Roger is!
+Dialogue: 0,0:25:07.72,0:25:09.14,Main-Burned,,0,0,0,,We're saved!
+Dialogue: 0,0:25:11.81,0:25:13.81,Main-Burned,,0,0,0,,lg this a devil fruit?
+Dialogue: 0,0:25:13.81,0:25:15.07,Main-Burned,,0,0,0,,Yeah!
+Dialogue: 0,0:25:15.07,0:25:17.90,Main-Burned,,0,0,0,,I do not know vhich is vhich,\Nbut let us just eat them!
+Dialogue: 0,0:25:24.24,0:25:25.58,Main-Burned,,0,0,0,,That was close!
+Dialogue: 0,0:25:25.58,0:25:27.08,Main-Burned,,0,0,0,,I-Iva...
+Dialogue: 0,0:25:29.41,0:25:31.67,Main-Burned,,0,0,0,,I'll be taking that one, too!
+Dialogue: 0,0:25:32.92,0:25:34.17,Main-Burned,,0,0,0,,Eat it, Kuma!
+Dialogue: 0,0:25:39.84,0:25:42.01,Main-Burned,,0,0,0,,You brat! Give it to me!
+Dialogue: 0,0:25:42.01,0:25:43.01,Main-Burned,,0,0,0,,Quickly!
+Dialogue: 0,0:25:48.93,0:25:51.52,Main-Burned,,0,0,0,,Eat it and save yourself, Kuma!
+Dialogue: 0,0:25:56.36,0:25:58.27,Main-Burned,,0,0,0,,If even one of us survives...
+Dialogue: 0,0:26:02.19,0:26:05.11,Main-Burned,,0,0,0,,that means... vee vin!
+Dialogue: 0,0:26:08.12,0:26:09.62,Main-Burned,,0,0,0,,You did it!
+Dialogue: 0,0:26:09.62,0:26:11.20,Main-Burned,,0,0,0,,So, Kuma!
+Dialogue: 0,0:26:15.37,0:26:16.71,Main-Burned,,0,0,0,,Kuma!
+Dialogue: 0,0:26:19.04,0:26:21.38,Main-Burned,,0,0,0,,The buccaneer boy...
+Dialogue: 0,0:26:23.38,0:26:28.22,Main-Burned,,0,0,0,,The only path available\Nto you is slavery and death.
+Dialogue: 0,0:26:28.64,0:26:31.31,Main-Burned,,0,0,0,,It is woven into the fabric of history itself.
+Dialogue: 0,0:26:34.23,0:26:36.06,Main-Burned,,0,0,0,,Are you important, Mister?
+Dialogue: 0,0:26:37.98,0:26:42.07,Main-Burned,,0,0,0,,If makes no sense that some people\Nare born important...
+Dialogue: 0,0:26:42.07,0:26:46.91,Main-Burned,,0,0,0,,What's the point in being born\Nif you're a slave from the very start?!
+Dialogue: 0,0:26:48.07,0:26:52.33,Main-Burned,,0,0,0,,If I've got come kind of power,
+Dialogue: 0,0:26:53.08,0:26:55.25,Main-Burned,,0,0,0,,then I want to be like Nika,
+Dialogue: 0,0:26:55.25,0:27:00.50,Main-Burned,,0,0,0,,and save as many of these\Npoor people as I possibly can!
+Dialogue: 0,0:27:01.00,0:27:04.34,Main-Burned,,0,0,0,,That is why your people will be erased.
+Dialogue: 0,0:27:07.76,0:27:09.34,Main-Burned,,0,0,0,,Wait, Rocks!
+Dialogue: 0,0:27:09.34,0:27:11.51,Main-Burned,,0,0,0,,You're in my way, Roger!
+Dialogue: 0,0:27:17.77,0:27:19.85,Main-Burned,,0,0,0,,"The Legend of Garp the Hero."
+Dialogue: 0,0:27:19.85,0:27:22.61,Main-Burned,,0,0,0,,That is all they are going to print on this?
+Dialogue: 0,0:27:23.02,0:27:25.61,Main-Burned,,0,0,0,,Just how the guys in power vant it, I guess.
+Dialogue: 0,0:27:25.61,0:27:28.11,Main-Burned,,0,0,0,,This reporter Morgans is a total hack!
+Dialogue: 0,0:27:28.78,0:27:33.28,Main-Burned,,0,0,0,,Vee still have no idea\Nvhaat happened to that island.
+Dialogue: 0,0:27:33.28,0:27:33.87,Main-Burned,,0,0,0,,Now then,
+Dialogue: 0,0:27:34.37,0:27:36.70,Main-Burned,,0,0,0,,vhyy are you still praying, Kuma?
+Dialogue: 0,0:27:38.37,0:27:42.46,Main-Burned,,0,0,0,,There were so many people\NI wasn't able to save...
+Dialogue: 0,0:27:42.46,0:27:44.29,Main-Burned,,0,0,0,,Vell, cut it out!
+Dialogue: 0,0:27:44.29,0:27:48.80,Main-Burned,,0,0,0,,Even in all that chaos, you still somehow\Nmanaged to save over 500 lives!
+Dialogue: 0,0:27:48.80,0:27:51.80,Main-Burned,,0,0,0,,Kuma bear! Unbelievable!
+Dialogue: 0,0:27:51.80,0:27:52.22,Main-Burned,,0,0,0,,Everyone was crying in gratitude!
+Dialogue: 0,0:27:52.22,0:27:53.97,Main-Burned,,0,0,0,,Everyone was crying in gratitude!
+Dialogue: 0,0:27:54.05,0:27:55.89,Main-Burned,,0,0,0,,It brought me to tears, too!
+Dialogue: 0,0:27:57.39,0:27:58.31,Main-Burned,,0,0,0,,But...
+Dialogue: 0,0:27:59.39,0:27:59.81,Main-Burned,,0,0,0,,Your hands liberated people.
+Dialogue: 0,0:27:59.81,0:28:01.98,Main-Burned,,0,0,0,,Your hands liberated people.
+Dialogue: 0,0:28:02.48,0:28:04.15,Main-Burned,,0,0,0,,The hands of liberation!
+Dialogue: 0,0:28:04.65,0:28:06.15,Main-Burned,,0,0,0,,The hands of...
+Dialogue: 0,0:28:06.48,0:28:07.40,Main-Burned,,0,0,0,,liberation...
+Dialogue: 0,0:28:07.98,0:28:09.65,Main-Burned,,0,0,0,,You're strong.
+Dialogue: 0,0:28:09.65,0:28:12.32,Main-Burned,,0,0,0,,Endure! Endure and survive!
+Dialogue: 0,0:28:12.32,0:28:14.32,Main-Burned,,0,0,0,,The Warrior of Liberation will come!
+Dialogue: 0,0:28:18.58,0:28:21.16,Main-Burned,,0,0,0,,So your family ran a church...
+Dialogue: 0,0:28:21.16,0:28:23.67,Main-Burned,,0,0,0,,That explains so much about you.
+Dialogue: 0,0:28:29.34,0:28:32.34,Main-Burned,,0,0,0,,Vell then, I am heading out to sea!
+Dialogue: 0,0:28:32.34,0:28:34.43,Main-Burned,,0,0,0,,Have to make the most of this freedom!
+Dialogue: 0,0:28:34.76,0:28:37.68,Main-Burned,,0,0,0,,I'll never forget your face!
+Dialogue: 0,0:28:39.18,0:28:41.18,Main-Burned,,0,0,0,,No one ever has!
+Dialogue: 0,0:28:41.18,0:28:46.19,Main-Burned,,0,0,0,,about what to do with my life, Big Bro!
+Dialogue: 0,0:28:47.44,0:28:50.61,Main-Burned,,0,0,0,,Goodbye, my friends!
+Dialogue: 0,0:28:56.45,0:28:56.87,Main-Burned,,0,0,0,,Alright!
+Dialogue: 0,0:28:57.70,0:29:01.62,Main-Burned,,0,0,0,,11m four years older than you,\NSo it's my job to feed you!
+Dialogue: 0,0:29:01.95,0:29:02.70,Main-Burned,,0,0,0,,Huh?
+Dialogue: 0,0:29:08.13,0:29:10.46,Main-Burned,,0,0,0,,Chop, Kuma bear!
+Dialogue: 0,0:29:13.38,0:29:14.30,Main-Burned,,0,0,0,,Time to sell!
+Dialogue: 0,0:29:15.63,0:29:18.89,Main-Burned,,0,0,0,,No-more scavenging or stealing!
+Dialogue: 0,0:29:18.89,0:29:21.22,Main-Burned,,0,0,0,,We buy our food with our own money!
+Dialogue: 0,0:29:22.47,0:29:23.98,Main-Burned,,0,0,0,,Let's do it!
+Dialogue: 0,0:29:23.98,0:29:24.81,Main-Burned,,0,0,0,,Yeah.
+Dialogue: 0,0:29:27.65,0:29:28.90,Main-Burned,,0,0,0,,We're sold out!
+Dialogue: 0,0:29:28.90,0:29:29.73,Main-Burned,,0,0,0,,Yeah.
+Dialogue: 0,0:29:29.73,0:29:31.98,Main-Burned,,0,0,0,,11m starving!
+Dialogue: 0,0:29:31.98,0:29:33.48,Main-Burned,,0,0,0,,What should we eat today?
+Dialogue: 0,0:29:33.82,0:29:35.99,Main-Burned,,0,0,0,,Whatever you want, Ginny.
+Dialogue: 0,0:29:35.99,0:29:36.49,Main-Burned,,0,0,0,,Yay!
+Dialogue: 0,0:29:36.90,0:29:38.41,Main-Burned,,0,0,0,,In that case...
+Dialogue: 0,0:29:40.24,0:29:42.08,Main-Burned,,0,0,0,,You two aren't from around here!
+Dialogue: 0,0:29:42.08,0:29:42.66,Main-Burned,,0,0,0,,You're not!
+Dialogue: 0,0:29:43.33,0:29:45.50,Main-Burned,,0,0,0,,You're huge! How old are you?
+Dialogue: 0,0:29:45.91,0:29:47.42,Main-Burned,,0,0,0,,11m nine.
+Dialogue: 0,0:29:47.42,0:29:49.67,Main-Burned,,0,0,0,,What?! Nine?!
+Dialogue: 0,0:29:51.42,0:29:52.67,Main-Burned,,0,0,0,,Mm-hm, mm-hm.
+Dialogue: 0,0:29:53.50,0:29:54.51,Main-Burned,,0,0,0,,— You liar!\N— You liar!
+Dialogue: 0,0:29:56.34,0:29:57.26,Main-Burned,,0,0,0,,— You monster!\N— You monster!
+Dialogue: 0,0:29:57.26,0:29:57.84,Main-Burned,,0,0,0,,Ouch!
+Dialogue: 0,0:29:57.84,0:29:58.68,Main-Burned,,0,0,0,,Mop it!
+Dialogue: 0,0:30:00.85,0:30:02.60,Main-Burned,,0,0,0,,Don't bully Kuma bear!
+Dialogue: 0,0:30:03.01,0:30:03.51,Main-Burned,,0,0,0,,Ginny!
+Dialogue: 0,0:30:03.51,0:30:06.02,Main-Burned,,0,0,0,,— Sniff, sniff, sniff...\N— Sniff, sniff, sniff...
+Dialogue: 0,0:30:07.69,0:30:09.35,Main-Burned,,0,0,0,,Sorry about that...
+Dialogue: 0,0:30:09.35,0:30:11.86,Main-Burned,,0,0,0,,Ginny is actually very nice.
+Dialogue: 0,0:30:16.86,0:30:17.44,Main-Burned,,0,0,0,,What?
+Dialogue: 0,0:30:18.20,0:30:19.28,Main-Burned,,0,0,0,,It's all better!
+Dialogue: 0,0:30:19.28,0:30:20.36,Main-Burned,,0,0,0,,The pain's gone!
+Dialogue: 0,0:30:21.11,0:30:21.87,Main-Burned,,0,0,0,,— Was it magic?!\N— Was it magic?!
+Dialogue: 0,0:30:22.37,0:30:23.78,Main-Burned,,0,0,0,,That was amazing, Kuma bear!
+Dialogue: 0,0:30:23.78,0:30:25.29,Main-Burned,,0,0,0,,Awesome!
+Dialogue: 0,0:30:26.20,0:30:28.96,Main-Burned,,0,0,0,,— Kuma bear, Kuma bear!\N— Kuma bear, Kuma bear!
+Dialogue: 0,0:30:28.96,0:30:31.29,Main-Burned,,0,0,0,,— Kuma bear! Kuma bear!\N— Kuma bear! Kuma bear!
+Dialogue: 0,0:30:33.88,0:30:36.38,Main-Burned,,0,0,0,,Let's eat.
+Dialogue: 0,0:30:42.39,0:30:43.47,Main-Burned,,0,0,0,,I'm still hungry.
+Dialogue: 0,0:30:43.47,0:30:43.97,Main-Burned,,0,0,0,,Here.
+Dialogue: 0,0:30:44.14,0:30:44.97,Main-Burned,,0,0,0,,Are you sure?!
+Dialogue: 0,0:30:49.31,0:30:51.39,Main-Burned,,0,0,0,,So yummy!
+Dialogue: 0,0:30:51.39,0:30:54.98,Main-Burned,,0,0,0,,Since you eat so much,\Nwe'll need to work a lot.
+Dialogue: 0,0:31:00.32,0:31:03.16,Main-Burned,,0,0,0,,Kuma bear, when did you become a slave?
+Dialogue: 0,0:31:05.41,0:31:06.49,Main-Burned,,0,0,0,,When I was four.
+Dialogue: 0,0:31:06.49,0:31:07.99,Main-Burned,,0,0,0,,Me too!
+Dialogue: 0,0:31:07.99,0:31:10.91,Main-Burned,,0,0,0,,It's not exactly something to celebrate...
+Dialogue: 0,0:31:11.33,0:31:13.50,Main-Burned,,0,0,0,,11m full!
+Dialogue: 0,0:31:13.50,0:31:15.50,Main-Burned,,0,0,0,,11m... full...
+Dialogue: 0,0:31:17.00,0:31:17.67,Main-Burned,,0,0,0,,Ginny .
+Dialogue: 0,0:31:21.09,0:31:21.59,Main-Burned,,0,0,0,,Kuma bear!
+Dialogue: 0,0:31:21.59,0:31:22.59,Main-Burned,,0,0,0,,Kuma bear!
+Dialogue: 0,0:31:47.78,0:31:50.04,Main-Burned,,0,0,0,,Kuma bear
+Dialogue: 0,0:31:55.87,0:31:56.29,Main-Burned,,0,0,0,,Huh?
+Dialogue: 0,0:31:56.54,0:31:57.13,Main-Burned,,0,0,0,,Don't cry, Ginny!
+Dialogue: 0,0:31:57.13,0:31:57.54,Main-Burned,,0,0,0,,Don't cry, Ginny!
+Dialogue: 0,0:31:58.13,0:31:58.79,Main-Burned,,0,0,0,,Don't cry, Ginny!
+Dialogue: 0,0:32:20.98,0:32:22.73,Main-Burned,,0,0,0,,I'm so happy.

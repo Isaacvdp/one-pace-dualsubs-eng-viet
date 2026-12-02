@@ -1,0 +1,505 @@
+1|Dù thế giới không chấp nhận cô bé...
+2|thì cô bé đã là một phần của nó rồi.
+3|Rõ ràng cô bé là con người.
+4|Đã thành công.
+5|Giờ thì tôi chắc chắn.
+6|Đây là một bước tiến lớn tới hòa bình thế giới.
+7|Tiến sĩ Vegapunk, giám đốc MADS, Phòng thí nghiệm Hòa bình.
+8|Giờ thì không còn đường chạy nữa.
+9|Chỉ còn việc hạ Vegapunk thôi.
+10|Giờ làm sao lôi hắn ra đây?
+11|Cái Frontier Dome đó phiền thật.
+12|Đúng là lợi hại.
+13|Lucci, ngài không nghe lời Hải Quân sao?
+14|Ta không công nhận Mũ Rơm là Tứ Hoàng.
+15|Trời đất...
+16|Các đặc vụ đang chạy đi chặn mọi tuyến hải trình.
+17|Mọi con tàu trên đảo đều có nguy cơ bị bắt...
+18|nhưng tiếc là Vegaforce-01 chỉ bay được trong tầng khí quyển của đảo...
+19|Đó là chiến lược hiệu quả.
+20|Phải trả thù cho Atlas chứ, đúng không?!
+21|Mục tiêu duy nhất của chúng ta lúc này là thoát ra.
+22|Nói vậy thì...
+23|có vẻ không tránh khỏi một trận đánh.
+24|Chuyện gì vậy?
+25|Có gì vui à?
+26|Tôi sốt ruột lắm rồi!
+27|Chà, tôi nghĩ chẳng ai lên được tới đây,
+28|nên thật ra không cần phải cất công đi đánh họ...
+29|Hả?!
+30|Lilith!
+31|Đừng lao vào trận một cách liều lĩnh.
+32|Hả?!
+33|Này, Shaka! Cậu bị sao vậy?!
+34|Sao không được đánh mấy thằng nhóc đó? Chính chúng định giết bọn tôi mà!
+35|Mục tiêu của chúng ta không phải trả thù. Phải giúp Stella thoát ra.
+36|Không hạ chúng thì làm sao thoát được!
+37|Được rồi, mọi người bình tĩnh nào...
+38|Chúng ta là vệ tinh của ông ấy.
+39|Chúng ta phải đảm bảo an toàn cho ông ấy, kể cả liều mạng.
+40|Đó là ưu tiên của chúng ta.
+41|Không thể để cô làm loạn được.
+42|Cậu vẫn là kẻ ngoan ngoãn đạo mạo như mọi khi.
+43|Tôi ghét cậu thấu xương.
+44|Tôi sẽ sống sót.
+45|Eureka! Tôi vừa nghĩ ra một công nghệ mới đột phá!
+46|Nhưng mà!
+47|Tôi không đủ thời gian lẫn người để nghiên cứu!
+48|Ồ, Joshu!
+49|Cảm ơn đã giúp tôi nhiều!
+50|Ồ, Sentomaru...
+51|Nhìn xem cậu đã gặp chuyện gì vì đứng về phía tôi...
+52|Tôi xin lỗi!
+53|Chúng ta nên làm gì đây?
+54|Trên đảo này chúng ta vẫn còn một đồng minh nữa...
+55|Khoan đã!
+56|Đứng về phía chúng tôi nghĩa là bị lộ và bị chính phủ truy đuổi đấy!
+57|Phải, cậu nói đúng...
+58|Dù sao thì, đại khái là như vậy...
+59|– Gì cơ? – Hả?
+60|Giờ tôi bị kẹt trong phòng thí nghiệm rồi.
+61|Giờ thì... khoan đã! Làm vậy không khôn đâu!
+62|Bỏ cái đó xuống!
+63|Tôi đang gặp rắc rối, nên các người giúp tôi một tay được không-quasar?
+64|– Kêu cứu mà không biết xấu hổ! – Kêu cứu mà không biết xấu hổ!
+65|Tôi đã chờ lệnh của ông.
+66|Chúng ta sắp có viện binh rồi, mọi người!
+67|Chỉ cần lệnh của tôi là đủ!
+68|Có vẻ đây là lựa chọn tốt nhất của chúng ta...
+69|Ừ!
+70|Khi CP0 bị khống chế, việc chuồn đi sẽ dễ như bỡn!
+71|Stella! Đi nhờ tàu của băng Mũ Rơm đi!
+72|Được rồi!
+73|Vậy tôi sẽ dùng Vegaforce-01 đưa tàu ra cảng!
+74|Hay lắm. Nhanh lên nào.
+75|Đừng có ra lệnh cho bọn tôi!
+76|Thật là tức chết đi được!
+77|Nào, bắt đầu cuộc chạy thoát thôi.
+78|Đừng có lờ tôi đi!
+79|Được rồi, mọi người.
+80|Mọi thứ xong xuôi rồi, nên cho tôi lên tàu của các người nhé-quasar.
+81|Ừ! Đi thôi!
+82|À, khoan. Có bảy người bọn tôi cần đi nhờ.
+83|Bảy?
+84|Ý ông là tất cả các Vegapunk đều đi cùng à?!
+85|Đi biển cùng bảy nhà khoa học vĩ đại nhất thế giới!
+86|Tuyệt vời!
+87|Hả...? Nghe phiền phức quá...
+88|Càng lúc càng thành gánh nặng!
+89|Bảy Vegapunk...
+90|Vậy có nghĩa là...
+91|Lilith cũng sẽ đi cùng sao?!
+92|Vậy thì hoan nghênh hết cỡ!
+93|Lilith yêu dấu của anh...!
+94|Vegapunk!
+95|Sao dám thả cả bầy côn trùng vào người tôi?!
+96|Ôi không!
+97|Giờ cô ấy chỉ đang giận vì mấy con côn trùng thôi!
+98|Này! Tôi đã hứa với ông già đó là sẽ đưa ông ấy ra khỏi đây!
+99|Đừng đá đít ông ấy, Bonney!
+100|Tôi sẽ không bao giờ tha thứ cho ông ta!
+101|Cái gì vậy?
+102|Hệ thống phòng thủ Labophase: Frontier Dome đang ngừng hoạt động.
+103|Hệ thống phòng thủ Labophase: Frontier Dome đang ngừng hoạt động.
+104|Tại sao?
+105|Ai làm vậy?
+106|Vì lý do gì?
+107|Pythagoras!
+108|Chuyện gì vậy?!
+109|Tôi không biết!
+110|Hệ thống đánh chặn của Frontier Dome đã sập!
+111|Giờ chẳng còn gì ngăn kẻ địch tiến vào Labophase nữa!
+112|Có ai trong phòng điều khiển không?!
+113|Để tôi kiểm tra!
+114|Không có!
+115|Không có ai trong phòng điều khiển!
+116|Vậy... ai đã làm?!
+117|Frontier Dome đã ngừng hoạt động.
+118|Chuyện gì đang xảy ra vậy...?
+119|Lucci!
+120|Màn chắn đã tắt rồi!
+121|Cơ hội của chúng ta đây!
+122|Khoan.
+123|Có thể là bẫy.
+124|Nếu vậy thì đây là cơ hội vàng!
+125|Không thể bỏ lỡ!
+126|Thuận lợi quá mức cho chúng ta.
+127|Ngài không thấy lạ sao?
+128|Lại gần là biết có phải bẫy hay không thôi!
+129|Cứ đứng đây thì không hoàn thành được nhiệm vụ!
+130|Tôi đi đây!
+131|Theo tôi!
+132|Chắc là đi thôi.
+133|Thấy chưa, nhìn kìa! Không có màn trình diễn ánh sáng!
+134|Tắt thật rồi, đúng như tôi nghĩ!
+135|Không phải bẫy!
+136|Đây rồi, đây rồi! Cơ hội của chúng ta!
+137|Tính mạng ngươi đang bị đe dọa,
+138|nhưng có vẻ ngươi xui xẻo rồi, Vegapunk.
+139|Đó là tàu của băng Mũ Rơm à?
+140|Giờ thì tôi hiểu rồi.
+141|Thảo nào lúc nãy không thấy tàu của chúng dưới kia.
+142|Còn có một con robot bảnh bao nữa!
+143|Phá nó đi.
+144|Trong nháy mắt!
+145|Rửa chén xong rồi.
+146|Nhân tiện chắc mình nên lau boong tàu...
+147|Không biết cái còi báo động lúc nãy là gì nhỉ.
+148|Tempest Kick...
+149|Sky Slicer!
+150|Chuyện gì vậy?!
+151|Cái gì thế?! Vụ nổ à?!
+152|Ai phá giấc ngủ trưa của tôi?
+153|Roronoa!
+154|Shaka!
+155|Frontier Dome đã hoạt động lại, nhưng CP0 đã lọt vào rồi.
+156|Khốn kiếp...
+157|Muộn rồi!
+158|Chúng đang nhắm tới tàu của băng Mũ Rơm.
+159|Đúng vậy.
+160|Ai đang canh tàu thì đang chống trả!
+161|Phải yểm trợ họ, không thì mất phương tiện thoát thân!
+162|Thấy chưa? Rốt cuộc vẫn phải đánh!
+163|Phục kích CP0 nào!
+164|Bình tĩnh.
+165|Tôi không muốn cô mất kiểm soát.
+166|Chết tiệt, Bonney!
+167|Cô ấy đi đâu rồi?
+168|Này! Mọi người!
+169|Luffy! Chopper!
+170|Jinbe!
+171|Này! Ở đây có cả đống đồ ngầu!
+172|Như con robot khổng lồ!
+173|Bắt mấy Vegapunk rồi rời khỏi hòn đảo này thôi!
+174|Gì?! Đi luôn rồi sao?
+175|Mới đến mà!
+176|Ở lại thêm chút nữa đi!
+177|Bọn tôi cũng muốn ở lại lắm...
+178|nhưng đây là đảo của chính phủ!
+179|Cậu đã thấy Rob Lucci rồi còn gì?!
+180|Bên ngoài có chuyện gì đó.
+181|Cipher Pol sắp tới nơi rồi, không được phí thời gian.
+182|Nhưng mà...
+183|Các cậu có thấy Bonney không?
+184|Là cô bé hải tặc tóc dài.
+185|Là người đi cùng các cậu dưới chỗ con robot à?
+186|Cô ấy đang định giết Vegapunk.
+187|– Gì?! – Gì?!
+188|Tại sao?
+189|Nhắc mới nhớ, Vegapunk đâu rồi?
+190|Ờ, đúng rồi, tôi chưa thấy ông ấy.
+191|Vegapunk!
+192|Đồ khốn kiếp...!
+193|Vegapunk!
+194|Đừng chạy nữa!
+195|Dừng lại, Bonney!
+196|Tôi đang vội!
+197|Nhưng tôi vẫn muốn nói chuyện với ông!
+198|Nghe tôi nói trước đã!
+199|Im đi!
+200|Dừng lại, Bonney!
+201|Khoan đã, đồ khốn!
+202|Tôi chỉ muốn nghe...
+203|ông có thể đổi bố tôi trở lại hay không!
+204|Tôi chỉ cần câu trả lời có hoặc không!
+205|Tôi không...
+206|làm được.
+207|Tôi xin lỗi.
+208|Vậy thì...
+209|tôi buộc phải giết ông!
+210|Khoan đã! Có lý do mà!
+211|Khốn kiếp!
+212|Cái gì vậy?!
+213|Cái gì vừa rơi xuống?!
+214|B-Bartholomew Kuma?!
+215|Gì cơ?
+216|Từ đâu ra vậy?
+217|Nghe nói gần đây ông ta trốn khỏi Vùng đất của các Vị Thần!
+218|Sao ông ta lại ở đây?!
+219|Là nô lệ bất khả chiến bại của Thiên Long Nhân, Kuma...
+220|Sao ông ta lại ở đây?!
+221|Khu vực đông bắc, gần chỗ bondola hạ cánh!
+222|Cựu Thất Vũ Hải Bartholomew Kuma đã xuất hiện!
+223|Toàn thể Hải Quân, đến khu vực đó ngay!
+224|Toàn thể dân chúng, sơ tán khỏi khu vực ngay lập tức!
+225|Cảnh báo!
+226|Cá thể này không còn là con người và là nô lệ của Thiên Long Nhân!
+227|Chưa rõ chương trình hiện tại của hắn!
+228|Tình huống nguy hiểm!
+229|Đau quá!
+230|Chắc mình gãy xương rồi...
+231|B-Bonney...
+232|Ôi không!
+233|Cô không sao chứ?!
+234|Tôi phải đi gọi đội y tế!
+235|Bonney bị thương rồi!
+236|Distorted Future!
+237|Vegapunk!
+238|Hả?!
+239|Mình bị lừa rồi!
+240|Đừng chạy nữa!
+241|Đừng, Bonney!
+242|Dù cô giết tôi...
+243|Age Skewer!
+244|Khốn kiếp...
+245|Mấy thứ lấp lánh này là những năm tháng tôi đã mất, đúng không?!
+246|Sao ông dám biến tôi thành đứa trẻ con?!
+247|Trả lại tuổi xuân vàng son cho tôi!
+248|Đừng lo.
+249|Năng lực của tôi không ảnh hưởng vĩnh viễn tới sinh vật sống.
+250|Ông bảo là có lý do mà!
+251|Vậy nói ra đi.
+252|Tại sao ông giết bố tôi?!
+253|Nhưng, Bonney, nếu tôi nói...
+254|nó chỉ làm cô... đau lòng thôi.
+255|Nên...
+256|tôi đã hứa với Kuma...
+257|Kuma bắt đầu leo lên Red Line!
+258|Không đời nào ông ta leo nổi! Điên rồi!
+259|Tôi đã hứa với ông ấy là không bao giờ nói lý do cho cô...
+260|Ông có lý do giết bố tôi mà lại không nói được sao?!
+261|Ông tưởng tôi ngu à?!
+262|Đi chết đi!
+263|Tôi không nghĩ cô ngu!
+264|Xin cô hãy quên chuyện đó đi!
+265|Quyết định từ bỏ nhân tính...
+266|là của chính ông ấy,
+267|không phải của ai khác!
+268|Ông nói dối!
+269|Bố tôi không đời nào chọn chết và bỏ tôi lại!
+270|Ông đã giết ông ấy!
+271|Tôi cũng đã rất khổ sở!
+272|Tôi còn không muốn nhớ lại!
+273|Kuma là người tốt!
+274|Tôi tự hào gọi ông ấy là bạn!
+275|Tôi rất quý ông ấy!
+276|Nên xin hãy hiểu cho tôi, Bonney!
+277|Tôi không thể nói gì cả!
+278|Không, nói cho tôi biết!
+279|Làm sao tôi bị thuyết phục bởi cái cớ ích kỷ như vậy?
+280|Ông đang bắt nạt tôi!
+281|Xin hãy dừng lại!
+282|Gì cơ?!
+283|Chưa là gì đâu!
+284|Khoan đã, Bonney!
+285|Chuyện này không liên quan gì tới Kuma!
+286|Có vẻ có đấy.
+287|Oiled Shock.
+288|Đừng, Bonney!
+289|Bonney...
+290|Ký ức sao?
+291|Đúng vậy.
+292|Có một học giả ở West Blue từng nói...
+293|con người nhẹ đi 21 gram vào lúc chết...
+294|Nghĩa là đó là trọng lượng của linh hồn.
+295|Thú vị vô cùng!
+296|Linh hồn tồn tại.
+297|Chắc chắn là vậy!
+298|Tôi không hiểu ông đang nói gì.
+299|Cô không thấy nó giống...
+300|năng lực của cô sao?
+301|Nó cho nỗi đau vô hình của một người một hình hài vật chất...
+302|rồi truyền nó cho người khác.
+303|Nó truyền tín hiệu điện của các dây thần kinh ngoại biên mà không cần dây dẫn.
+304|Còn hình ảnh trong tâm trí thì sao?
+305|Hình ảnh trong tâm trí?
+306|Đúng vậy! Hình ảnh và ký ức cũng là tín hiệu của tế bào thần kinh!
+307|Khối lượng của chúng là bao nhiêu?
+308|Thể tích của chúng là bao nhiêu?
+309|Đó là điều tôi muốn biết!
+310|Ông bảo tôi rút ký ức ra cho ông xem sao?!
+311|Ông muốn tôi bẽ mặt à?
+312|Tôi xin cô!
+313|Vì khoa học mà!
+314|Tôi sẽ không cho ai khác xem đâu!
+315|Tôi hứa.
+316|Bỏ đi.
+317|Tôi không thể tin lời nhờ vả của ông!
+318|Nào,
+319|làm ơn...!
+320|Nghe này! Đừng chạm vào nó, Bonney!
+321|Cái đó chính là nỗi đau!
+322|Cô biết năng lực của Kuma hoạt động thế nào mà!
+323|Nỗi đau đó đủ mạnh để giết người!
+324|Không...
+325|Không phải đâu.
+326|Bố ơi...
+327|Bắn hạ Kuma đi!
+328|Không được để hắn tới Mary Geoise!
+329|Cứ bắn tiếp!
+330|Hắn đang ngã!
+331|Nhanh lên!
+332|Bao vây hắn!
+333|Sơ tán khỏi khu vực này!
+334|– Chạy đi! – Chạy đi!
+335|Các người sẽ bị thương đấy!
+336|Đây không phải nỗi đau.
+337|Tôi rất quen với năng lực của bố tôi.
+338|Kết liễu hắn đi!
+339|L-Lui quân!
+340|Đây là...
+341|ký ức của ông ấy, đúng không?
+342|Gì?! Rob Lucci lên được tới đây sao?!
+343|Xin lỗi.
+344|Hệ thống bị trục trặc.
+345|May là Zoro và Brook ở lại!
+346|Họ không đời nào thua!
+347|Hai chọi ba.
+348|Nên còn tùy họ đánh thế nào.
+349|Không, nhìn kỹ lại đi.
+350|Thế cục tệ hơn nhiều.
+351|Gì cơ?!
+352|Cả Seraphim cũng ở đây!
+353|Hai chọi bảy.
+354|Mà tất cả đều mạnh.
+355|Chúng ta còn chưa ra lệnh gì cho chúng...
+356|Không thể bắt chúng quay về!
+357|Mái vòm đã đóng rồi.
+358|Khốn kiếp!
+359|Chúng gọi Seraphim đến lúc hệ thống phòng thủ đang tắt!
+360|Không, tôi không nghĩ CP0 muốn chúng ở đây.
+361|Tùy hoàn cảnh...
+362|Seraphim có khả năng tự quyết định hạn chế.
+363|Nên chúng thấy có cơ hội khi màn chắn đang tắt.
+364|CP0 có lẽ không ngờ tới chuyện này.
+365|Biết đâu ta có thể đánh úp chúng.
+366|Ý cậu là sao?
+367|Cấp bậc quyền hạn của chúng ta cao hơn của chúng.
+368|Seraphim sẽ nghe lời chúng ta ở Labophase này.
+369|Cho tới khi gửi được viện binh, chúng ta đang trong tình thế khó khăn!
+370|Tôi sẽ đi giải quyết!
+371|Cho tôi đi với!
+372|Tôi đi không phải để chơi.
+373|Biết rồi!
+374|Mong những người bên ngoài sẽ ổn!
+375|Edison, Lilith, nhờ cả vào hai người!
+376|Im đi! Tôi không muốn nghe từ cậu!
+377|Zoro!
+378|Giờ tôi sẽ chiến hết sức!
+379|Tệ rồi!
+380|Hai người đó cũng không đỡ nổi hết cùng lúc!
+381|Tôi sẽ đi giúp họ!
+382|V-Vâng!
+383|Tôi sẽ ở lại đây...
+384|và... giữ nhà!
+385|Không ngờ Đầu Rêu sắp chết khi chúng ta đã gần tới One Piece như vậy...
+386|Cậu cũng đi đi! Đồng đội của chúng ta đang gặp nguy!
+387|Vì cô chủ Nami... tôi sẽ đi!
+388|Sanji-phim vô điều kiện nghe lệnh cô chủ Nami!
+389|Nhưng mà...
+390|Tôi phải đi cứu thằng khốn đó sao?!
+391|Tập trung vào, Xoắn-phim!
+392|Nghiêm túc đấy!
+393|Tao vẫn luôn muốn...
+394|thanh toán với mày một lần cho xong...
+395|Roronoa!
+396|Hả?! Sao nó trông như vậy?
+397|Đáng lẽ là hươu cao cổ, nhưng trông khác lần trước.
+398|Thôi, dù sao sau khi tao chém thì nó cũng thành xác chết.
+399|Tao muốn xem mày làm được không...
+400|Roronoa!
+401|Trông tàu cho tôi, Brook!
+402|Vâng!
+403|Chuẩn bị đón nhận cái này!
+404|Nose Pistol!
+405|Đây mới chỉ là món khai vị!
+406|Kiliman-Gyro!
+407|Chưa xong đâu!
+408|Tao có thừa kinh nghiệm...
+409|đánh rắn hồi ở Wano rồi!
+410|Chán ngấy rồi!
+411|Giờ thì, trước khi Vegapunk ra...
+412|phá phòng thí nghiệm đi!
+413|Không ổn! Chúng sắp phá phòng thí nghiệm!
+414|Tệ rồi!
+415|Nếu không làm gì, chúng ta cũng bị phá hủy theo!
+416|Gì cơ?!
+417|Mọi người!
+418|Trong tình huống này...
+419|các người không có cơ hội thắng đâu!
+420|Ôi, này!
+421|Các người đang khoe mẽ đấy à!
+422|Khốn kiếp!
+423|Cứ thế mà hoàn thành nhiệm vụ!
+424|Gì cơ?!
+425|Cô...
+426|Kaku!
+427|Stussy!
+428|Mình đang làm gì thế này?
+429|Tôi chỉ cho anh ấy ngủ thôi.
+430|Xin ngài, Lucci...
+431|Ngài cũng ngủ đi nhé?
+432|Con cá đó to khủng khiếp!
+433|Đây không hẳn là biển bình thường.
+434|Tôi phấn khích quá.
+435|Đó là một hòn đảo à?
+436|Nhóc, dậy đi!
+437|Thấy đất liền rồi.
+438|Có nên vào xem không?
+439|Sao lại hỏi vậy?
+440|Chúng ta không được do dự khi cập bến bất cứ đâu nữa.
+441|Này, cái gì kia?
+442|Hòn đảo đó chắc là quê hương của người khổng lồ.
+443|Là Elbaph!
+444|Elbaph...
+445|Đừng làm khó tôi, Phó Đô đốc Garp!
+446|Chúng tôi sắp rời đi Egghead.
+447|Đừng lấy bớt quân của tôi!
+448|Thư giãn đi, Doll!
+449|Có gì mà buồn cười?!
+450|Hơn nữa, nếu định tấn công một hòn đảo do Tứ Hoàng chiếm giữ,
+451|nghĩa là cô đã được phép
+452|từ cấp trên rồi, đúng không?!
+453|Sao tôi phải xin?
+454|Ông làm Hải Quân bao nhiêu chục năm rồi?!
+455|Đừng bận tâm.
+456|Dù sao tôi cũng đã ở đây rồi.
+457|"Ở đây"?!
+458|Helmeppo!
+459|Ra đây nào!
+460|Có chuyện gì vậy?
+461|Là hải tặc sao?!
+462|Họ gọi Helmeppo ra để giết cậu ta à?!
+463|Không! Đó là...
+464|Helmeppo!
+465|Cậu đây rồi!
+466|Phó Đô đốc Garp!
+467|Tôi mừng quá khi gặp ngài!
+468|Koby...
+469|Cậu ấy bị bắt...
+470|bởi Râu Đen...
+471|Tôi không làm được gì cả!
+472|Đừng khóc nữa!
+473|Thật đáng thương!
+474|Phó Đô đốc Garp!
+475|Nào...
+476|lên tàu đi!
+477|Chúng ta sẽ tới Đảo Hải Tặc, Beehive,
+478|để đánh cho bọn hải tặc một trận ra trò...
+479|và giải cứu...
+480|Đại tá Koby!
+481|– Phó Đô đốc Garp! – Phó Đô đốc Garp!
+482|Cảng Đỏ dưới chân Red Line
+483|Cảng Đỏ dưới chân Red Line
+484|Cảng Đỏ
+485|Cảng Đỏ
+486|Cảng Đỏ
+487|Cảng Đỏ
+488|Phòng thí nghiệm
+489|Phòng thí nghiệm
+490|Labophase Egghead
+491|Labophase Egghead
+492|Stussy, đối tượng đầu tiên thí nghiệm nhân bản của MADS thành công
+493|Stussy, đối tượng đầu tiên thí nghiệm nhân bản của MADS thành công
+494|Mô phỏng theo cô Buckingham Stussy của băng Rocks
+495|Mô phỏng theo cô Buckingham Stussy của băng Rocks
+496|Một vùng biển ở Tân Thế Giới
+497|Một vùng biển ở Tân Thế Giới
+498|Chi nhánh G-14 của Tổng bộ Hải Quân
+499|Chi nhánh G-14 của Tổng bộ Hải Quân
+500|Ngũ Lão Tinh
+501|Vegapunk
+502|Vegapunk
+503|Vegapunk
+504|Sentomaru
+505|Chip Quyền Hạn (CP0)

@@ -1,0 +1,311 @@
+1|Chết tiệt!
+2|Ai ở đó?
+3|H-Họ giết ông ấy rồi!
+4|Họ thật sự giết Cobra!
+5|Tôi không ưa gì ông ta, nhưng cũng chưa tệ đến mức mở tiệc ăn mừng!
+6|Tôi thấy thứ không nên thấy rồi!
+7|Tôi vừa chạm mặt mặt tối của Chính phủ Thế giới!
+8|Tôi đâu có xin chuyện này!
+9|Cái thứ đó là gì vậy?!
+10|Đời tôi tiêu thật rồi!
+11|Vua Cobra và Vua Wapol vẫn chưa tới...
+12|Chúng tôi vừa nhận được tin.
+13|Cả hai yêu cầu quý vị cứ tiếp tục mà không có họ.
+14|Chắc Vua Cobra đã dùng hết sức cho bài phát biểu đầy nhiệt huyết đó!
+15|Ông ấy hẳn hài lòng với cách giải quyết vụ Thất Vũ Hải.
+16|Vậy thì!
+17|Hãy hoàn tất phần còn lại của chương trình nghị sự.
+18|Trước hết là vấn đề độc lập của Liên minh Bốn Nước ở North Blue...
+19|♪ Akamambo! ♪
+20|♪ Lắc nào, lắc nào! ♪
+21|Shirahoshi.
+22|Hội nghị sắp bế mạc rồi.
+23|Chúng ta đợi ở Cảng Đỏ, tránh xa đám ngốc này.
+24|Vâng ạ.
+25|Sao thế?
+26|Em muốn chào tạm biệt Công chúa Vivi.
+27|Không biết cô ấy đi đâu rồi?
+28|Sao các người làm vậy?!
+29|Cởi dây trói này ra!
+30|Ai ra lệnh việc này?
+31|Tôi sẽ kể cho cả thế giới biết chuyện đã xảy ra ở đây!
+32|Từ từ nào, không ai ưa kẻ mách lẻo đâu.
+33|Đứa ngu nào nghe xong chuyện đó mà thả cô ra chứ?
+34|Cô đúng là cứng đầu thật!
+35|Tôi không muốn nói, nhưng...
+36|không ai đến cứu cô đâu, Công chúa.
+37|Có lẽ cô sẽ chỉ bị báo là "mất tích" rồi thành thú cưng của ai đó.
+38|Shirahoshi có sao không?
+39|Nghiêm túc đấy à? Giờ cô nên lo cho mình thì hơn?
+40|Nghe nói trước đó còn có một vụ nữa, nhưng nói ngắn gọn là cô ấy ổn.
+41|May quá...
+42|Những kẻ đã đánh Thiên Long Nhân định bắt cóc nàng tiên cá...
+43|– Chúng tôi là thuộc hạ của Mũ Rơm Luffy! – Chúng tôi là thuộc hạ của Mũ Rơm Luffy!
+44|...đã tự hào tuyên bố mình thắng và làm cả quảng trường náo loạn.
+45|Hơn nữa, ở Vùng Đất Của Các Vị Thần...
+46|Fujitora đã giúp Quân Cách Mạng giải phóng nô lệ,
+47|làm Ryokugyu nổi giận, và hai bên đánh nhau một trận lớn...
+48|Trời ạ...
+49|Reverie năm nay đúng là một mớ hỗn độn.
+50|Mình phải làm gì đó... Làm thú cưng của ai đó ư?
+51|Thật là trò đùa bệnh hoạn!
+52|Ai đó...!
+53|Cứu tôi với!
+54|Tao có thấy gì đâu!
+55|Wapol?!
+56|Tránh đường!
+57|Thế đấy!
+58|Dọn đường ra!
+59|Tao không...
+60|để bị bắt đâu!
+61|Cái gì vậy?
+62|Đó là Vua Wapol phải không?
+63|Này, đợi đã!
+64|Vivi biến mất rồi!
+65|Cái gì?!
+66|Này!
+67|Xin chào, Nữ hoàng Kinderella.
+68|Bà có thấy chồng tôi không?
+69|Không, tiếc là tôi không thấy.
+70|Ôi trời!
+71|Vua Wapol!
+72|Em tìm anh khắp nơi đó, anh yêu!
+73|Anh đã đi đâu vậy?!
+74|Cô gái trẻ kia là ai?!
+75|Này, Wapol! Ông định đi tới đâu hả?!
+76|Tới đâu được thì tới!
+77|Tới tận cùng thế giới, nơi không ai bắt được tao!
+78|Vậy thì cho tôi đi cùng!
+79|Đưa tôi theo với!
+80|Họ đang bỏ trốn cùng nhau à?!
+81|Với sự thật về vụ sát hại Vua Cobra bị che giấu,
+82|Reverie đã hạ màn.
+83|Cho tôi gặp Vua Cobra!
+84|Chúng tôi được lệnh cấm mọi người vào.
+85|Rời đi ngay!
+86|Bên trong xảy ra chuyện gì vậy?!
+87|Bệ hạ đang bệnh nặng!
+88|Vua Cobra!
+89|Mọi người chú ý!
+90|Có ai thấy Công chúa Vivi của Vương quốc Alabasta không?!
+91|Đây là Công chúa Vivi!
+92|Quý vị có thấy cô ấy không?!
+93|Cô ở đâu rồi?
+94|Công chúa Vivi!
+95|Nhanh lên nào!
+96|Đó là hàng của hoàng gia.
+97|Cẩn thận khi xử lý.
+98|– Rõ! – Rõ!
+99|Vua Tea IV đã lên tàu!
+100|Mau chuyển hành lý lên!
+101|– Rõ ngay! – Rõ ngay!
+102|Rốt cuộc cũng lẻn lên được.
+103|Tạm thời an toàn rồi...
+104|Nhưng giờ mình phải làm sao đây?
+105|Mình không thể im lặng về Reverie được!
+106|Mình tiêu rồi!
+107|Sao mấy chuyện này cứ xảy ra với mình vậy?!
+108|Này!
+109|Nói nhỏ thôi!
+110|À phải rồi!
+111|Chắc hắn sẽ không làm tao thất vọng.
+112|Tao có một tin độc quyền hợp với một gã như hắn...
+113|Ốc sên truyền tin à?!
+114|Morrie, cưng ơi! Là tao, Wapol đây!
+115|Ôi, lâu rồi nhỉ!
+116|Reverie thế nào?
+117|Tao không nói qua ốc sên được!
+118|Họ mà biết thì sẽ giết tao!
+119|Nên đổi lấy câu chuyện của tao, tao muốn mày cho tao tị nạn!
+120|Được thôi.
+121|Giờ anh đang ở đâu?
+122|Này! Tàu này của nước nào vậy?
+123|Vương quốc Eigis.
+124|Hiểu rồi. Bọn tôi sẽ ghé qua, giả vờ đang nghiên cứu viết bài.
+125|Nhân cơ hội đó anh lên tàu bọn tôi.
+126|Đừng để ai thấy.
+127|Tao nợ mày một lần!
+128|Thế mới là thứ tao cần!
+129|Một câu chuyện lớn đến mức đe dọa tính mạng một vị vua!
+130|Sẽ hay đây!
+131|Vậy rốt cuộc anh thấy gì, Wapol?
+132|Đừng nói to!
+133|Mày là người tao ít muốn kể nhất!
+134|Sao cô không về với người của mình đi?!
+135|Tuyệt đối không.
+136|Đó là đặc vụ CP0.
+137|Dù có về với người của mình, tôi cũng sẽ lại bị bắt đi.
+138|Vậy cho tôi dùng ốc sên truyền tin của anh!
+139|Tôi phải gọi cho cha.
+140|Ông ấy hay lo lắm.
+141|Không! Tuyệt đối không được!
+142|Đó là điều cuối cùng cô nên làm!
+143|Tại sao không?!
+144|Cho tôi dùng một chút thôi!
+145|Đói quá...
+146|Nếu đến được Lulusia, mình sẽ tìm ra cách...
+147|Ngài phải sống!
+148|Vivi, Wapol và vài người trốn lậu khác nín thở lo lắng,
+149|ẩn mình trên những con tàu đưa các quân vương về nước.
+150|Chẳng bao lâu, tin Vua Cobra bị sát hại và Công chúa Vivi mất tích,
+151|cả hai đều của Vương quốc Alabasta, lan khắp thế giới.
+152|Sabo là một người nữa gánh một số phận kỳ lạ.
+153|Không ai có cuộc đời bị chữ D ảnh hưởng nhiều hơn.
+154|Đã đến lúc chấm dứt chuyện Egghead này.
+155|Vâng, thưa Ngài Imu.
+156|Thần muốn dùng "Mother Flame" mà Vegapunk đã phát minh.
+157|Đúng vậy, chưa thử nghiệm thì không thể biết nó có thật không.
+158|Hãy quyết định hướng hành động ở Egghead dựa trên kết quả thí nghiệm này.
+159|Thử ở vùng đất có rừng sẽ tốt hơn ngoài biển...
+160|Vương quốc Lulusia.
+161|Khá nhiều người sống ở đó.
+162|Không quan trọng.
+163|Đã rõ.
+164|Thế giới phải như những đấng sáng tạo mong muốn.
+165|Tại sao lại chọn Lulusia?
+166|Nó ở gần.
+167|Quả thật.
+168|Chúng thần sẽ chuẩn bị. Xin ngài kiên nhẫn chờ.
+169|Có dấu hiệu nổi loạn trong dân Lulusia.
+170|Việc này sẽ là gương cho mọi người.
+171|Rồi khi sức mạnh đó nằm trong tay ta...
+172|...cuộc chiến cổ xưa này sẽ kết thúc.
+173|Còn một điều nữa.
+174|Ta muốn Vivi.
+175|– Như ý ngài. – Như ý ngài.
+176|Báo cáo cho Thủy sư Đô đốc Sakazuki!
+177|Vương quốc Tajine và Eigis đang nổi loạn!
+178|Cứ nghiền nát từng đứa một!
+179|Nhanh lên! Mau di chuyển!
+180|Triển khai toàn bộ Seraphim!
+181|Crocodile xuất hiện ở đảo Empty Bluffs!
+182|Hải Quân bị kéo giãn lực lượng...
+183|giữa việc Thất Vũ Hải bị giải thể và dẹp bất ổn ở các nước thành viên.
+184|Tuy nhiên, đây chỉ là Hải Quân bắt đầu cách làm mới.
+185|Ngay khi chúng tôi đến Vương quốc Lulusia,
+186|Vua Seki và Công chúa Comane đã bị bắt làm tù nhân
+187|bởi chính người dân của họ, những người đã chờ sẵn.
+188|Dù là kẻ trốn lậu, họ vẫn đón tôi bằng vòng tay rộng mở.
+189|Chà, đó là điều cậu nhận được khi làm ngọn hải đăng hy vọng chói sáng.
+190|Lúc đó tôi lần đầu thấy bài báo...
+191|và biết mình bị vu tội giết vua.
+192|Dĩ nhiên, mọi người nhanh chóng tôn tôi làm anh hùng.
+193|Tôi muốn nói sự thật, nhưng đã giữ im lặng.
+194|Ngọn lửa cách mạng đang cháy trong lòng họ.
+195|Nhờ Betty và những người khác,
+196|nhiều người Lulusia muốn gia nhập Quân Cách Mạng.
+197|Họ là những người tôi đưa đến đây.
+198|Cuối cùng, tôi không kiếm được ốc sên truyền tin mã hóa ở Lulusia,
+199|nên không thể gọi cho anh.
+200|Cuộc gọi tôi thực hiện là cuộc gọi chuyển tiếp ngay khi rời cảng.
+201|Dragon!
+202|Không phải tôi!
+203|Chính phủ chắc đã bắt được tín hiệu đó và nghĩ tôi ở Lulusia.
+204|Nhưng thực ra tôi đã ở ngoài biển cùng các tân binh.
+205|Chuyện xảy ra lúc anh gọi, đúng không?
+206|Khi Vương quốc Lulusia bị xóa sổ?
+207|Vâng...
+208|Hoảng loạn tràn khắp con tàu.
+209|Nhiều người đã bỏ lại gia đình.
+210|Họ tận mắt thấy quê hương bị hủy diệt!
+211|Chắc kinh khủng lắm.
+212|Chính xác thì chuyện gì đã xảy ra?
+213|Một bóng đen khổng lồ che kín bầu trời...
+214|và thế là hòn đảo...
+215|Một bóng đen khổng lồ?
+216|Không thể là sinh vật hay hiện tượng tự nhiên.
+217|Có một thứ tối tăm bay trên các tầng mây.
+218|Nhân tiện, Sabo...
+219|cậu vừa nhắc đến một "Imu", phải không?
+220|Ừ.
+221|Chuyện này nghe sẽ rất phi lý,
+222|nhưng trong Hai Mươi người đầu tiên đã tạo ra thế giới này 800 năm trước,
+223|có một người cai trị tên là Ngài Imu thuộc triều đại Nerona.
+224|Cái gì?!
+225|Xem cái này đi.
+226|Chúng ta biết có một năng lực ban cho sự bất tử,
+227|nghĩa là hẳn đã có người dùng thành công, đúng không?
+228|Vậy tức là ngoài kia có kẻ chưa từng biết đến cái chết!
+229|Vậy... ý anh là...
+230|đó là người tôi đã thấy?!
+231|Việc trùng tên có thể chỉ là ngẫu nhiên...
+232|nhưng nếu Ngũ Lão Tinh là quyền lực tối cao
+233|trong số các Thiên Long Nhân, những kẻ tự coi mình là hậu duệ của thần...
+234|thì còn ai khiến họ phải phục tùng?!
+235|Và còn một điều gây sốc hơn nữa!
+236|Nếu thứ cậu thấy trên mây phá hủy Lulusia là vũ khí của chính phủ...
+237|thì chỉ Vegapunk mới chế tạo nổi!
+238|Khoan, Iva.
+239|Vegapunk sẽ không bao giờ tạo ra công cụ rõ ràng chỉ để giết người.
+240|Phải không?!
+241|Vậy... nếu nó là vũ khí cổ đại thì sao?
+242|Mọi thứ hợp lý nếu Imu là người đã tồn tại từ thời cổ đại.
+243|Robin đã xác nhận sự tồn tại của vũ khí cổ đại.
+244|Nhưng nếu họ sở hữu thứ như vậy,
+245|sao trước giờ họ không dùng?
+246|Và sao bây giờ lại dùng?
+247|Cùng lúc đó, ở hiện tại,
+248|một Thiên Long Nhân vừa bị xử tử tại Thánh địa Mary Geoise.
+249|Tuy nhiên, công chúng sẽ không bao giờ biết về cái chết của hắn.
+250|Chết đáng đời.
+251|Vì hắn đứng về phía họ,
+252|đám dân đen Hạ Giới này dạo gần đây càng được nước lấn tới!
+253|Tất cả là lỗi của hắn mà chúng ta mất nguồn lương thực!
+254|Vị thẩm phán từng được tôn là nhà vô địch trên hòn đảo God Valley.
+255|Giờ ông là tổng chỉ huy của các Hiệp sĩ Thần thánh.
+256|Tên ông là Ngài Figarland Garling.
+257|Người bị xử tử...
+258|là người đã bênh vực người cá.
+259|Ngài Donquixote Mjosgard.
+260|Kẻ bênh vực cặn bã còn thấp hèn hơn cặn bã mà chúng bảo vệ.
+261|Phòng Hội nghị Bàn Tròn
+262|Phòng Hội nghị Bàn Tròn
+263|Phòng Khách Lâu đài Pangaea
+264|Phòng Khách Lâu đài Pangaea
+265|Jabra Cipher Pol Aigis 0
+266|Jabra Cipher Pol Aigis 0
+267|Jabra Cipher Pol Aigis 0
+268|Kalifa Cipher Pol Aigis 0
+269|Kalifa Cipher Pol Aigis 0
+270|Kalifa Cipher Pol Aigis 0
+271|Tàu của Vương quốc Tajine (Khoang hàng)
+272|Tàu của Vương quốc Tajine (Khoang hàng)
+273|Tàu của Vương quốc Lulusia (Khoang đáy)
+274|Tàu của Vương quốc Lulusia (Khoang đáy)
+275|Thánh địa Mary Geoise
+276|Thánh địa Mary Geoise
+277|Phòng Hoa Lâu đài Pangaea
+278|Phòng Hoa Lâu đài Pangaea
+279|Ngài Jaygarcia Saturn (Thần Khoa học và Quốc phòng)
+280|Ngài Jaygarcia Saturn (Thần Khoa học và Quốc phòng)
+281|Ngài Jaygarcia Saturn (Thần Khoa học và Quốc phòng)
+282|Ngài Jaygarcia Saturn (Thần Khoa học và Quốc phòng)
+283|Ngài Jaygarcia Saturn (Thần Khoa học và Quốc phòng)
+284|Ngài Marcus Mars (Thần Môi trường)
+285|Ngài Marcus Mars (Thần Môi trường)
+286|Ngài Marcus Mars (Thần Môi trường)
+287|Ngài Marcus Mars (Thần Môi trường)
+288|Ngài Marcus Mars (Thần Môi trường)
+289|Ngài Topman Warcury (Thần Công lý)
+290|Ngài Topman Warcury (Thần Công lý)
+291|Ngài Topman Warcury (Thần Công lý)
+292|Ngài Topman Warcury (Thần Công lý)
+293|Ngài Topman Warcury (Thần Công lý)
+294|Ngài Ethanbaron V. Nusjuro (Thần Tài chính)
+295|Ngài Ethanbaron V. Nusjuro (Thần Tài chính)
+296|Ngài Ethanbaron V. Nusjuro (Thần Tài chính)
+297|Ngài Ethanbaron V. Nusjuro (Thần Tài chính)
+298|Ngài Ethanbaron V. Nusjuro (Thần Tài chính)
+299|Ngài Shepherd Ju Peter (Thần Nông nghiệp)
+300|Ngài Shepherd Ju Peter (Thần Nông nghiệp)
+301|Ngài Shepherd Ju Peter (Thần Nông nghiệp)
+302|Ngài Shepherd Ju Peter (Thần Nông nghiệp)
+303|Ngài Shepherd Ju Peter (Thần Nông nghiệp)
+304|Vương quốc Kamabakka Đảo Peachy Grand Line
+305|Vương quốc Kamabakka Đảo Peachy Grand Line
+306|Vương quốc Kamabakka
+307|Vương quốc Kamabakka
+308|Vương quốc Lulusia
+309|Vương quốc Lulusia
+310|Vương quốc Lulusia
+311|Vương quốc Lulusia

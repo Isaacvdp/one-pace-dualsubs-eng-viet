@@ -1,0 +1,452 @@
+1|Đồ thuyền trưởng vô dụng!
+2|X-xin lỗi...
+3|Cậu suýt hại chết cả băng đấy!
+4|Ngu đến mức nào nữa hả?!
+5|Thôi, không ai bị thương mà, bỏ qua cho cậu ấy đi–
+6|Đừng nuông chiều cậu ta, Jinbe!
+7|H-Haki Bá Vương á?!
+8|Cẩn thận, Thuyền trưởng!
+9|Tránh xa Nami khi cô ấy nổi giận!
+10|Ồ, sửa xong chưa?
+11|Rồi, hoàn hảo luôn!
+12|Thấy con Sunny cứng cáp chưa?
+13|Rơi từ độ cao đó mà
+14|chỉ gãy có một thanh xà!
+15|Robin yêu dấu ơi!
+16|Xin lỗi để em đợi lâu!
+17|Cảm ơn nhé!
+18|Ồ!
+19|Có lệnh truy nã mới rồi.
+20|Cho tôi xem!
+21|Robin-chan yêu dấu!
+22|Tiền truy nã mới đã được ban cho Tứ Hoàng Luffy Mũ Rơm,
+23|thuyền trưởng tối cao của Đại Hạm đội Mũ Rơm 5.600 người, cùng chín cán bộ cấp cao của cậu ấy.
+24|Thử xem họ xếp hạng ra sao nhé?
+25|Có tăng không?
+26|Bác sĩ tàu, Chopper Kẹo Bông.
+27|"Thú cưng" trong ngoặc.
+28|Tiền truy nã: 1.000 beri.
+29|Tăng 900 beri.
+30|Này!
+31|Tăng thì có tăng, nhưng mà...
+32|Hoa tiêu, Nami Mèo Trộm.
+33|Tiền truy nã: 366 triệu beri.
+34|Hơn 100 triệu á?!
+35|Ước gì tôi có số tiền đó!
+36|Ừ!
+37|Nhạc công, Brook Vua Linh Hồn.
+38|Tiền truy nã: 383 triệu beri.
+39|Cảm ơn nhé!
+40|Cái gì thế này...?
+41|Thợ đóng tàu, Franky Người Máy.
+42|Tiền truy nã: 394 triệu beri.
+43|Kệ bọn chúng!
+44|Tôi đang ở đâu thế này?!
+45|Xạ thủ, Thần Usopp.
+46|Tiền truy nã: 500 triệu beri.
+47|Dừng lại đi!
+48|Đừng tăng nữa mà!
+49|Vui lên nào, Chopper.
+50|Nhà khảo cổ, Nico Robin Quỷ Nhỏ.
+51|Tiền truy nã: 930 triệu beri.
+52|Cảm ơn, Robin!
+53|Đầu bếp, Sanji Chân Đen.
+54|Tiền truy nã: 1 tỷ 32 triệu beri.
+55|Jinbe, của anh đây.
+56|Hả?
+57|Hử?
+58|Anh gây tiếng vang lớn thật đấy.
+59|Cái gì?!
+60|Hoa tiêu... à không, người cầm lái, Jinbe Hiệp sĩ Biển.
+61|Tiền truy nã: 1 tỷ 100 triệu beri.
+62|Kiếm sĩ, Zoro Thợ Săn Hải Tặc.
+63|Tiền truy nã: 1 tỷ 111 triệu beri.
+64|Sao của tôi lại thấp hơn tên đó?!
+65|Cậu ổn không, Sanji?
+66|Sao thế?
+67|À phải, Jinbe...
+68|Cũng cao hơn tôi nữa!
+69|Đừng để ý cậu ta, Jinbe.
+70|Cậu ta chỉ đứng thứ tư thôi mà.
+71|Mày vừa gọi ai là "thứ tư" hả?!
+72|Đừng cãi lại người đứng thứ hai của bọn tôi!
+73|Câm miệng, Đầu Rêu!
+74|Bình tĩnh nào!
+75|Xin lỗi mà...
+76|Cho tôi ra với...
+77|Thuyền trưởng tối cao, một trong Tứ Hoàng, Mũ Rơm Luffy.
+78|Tiền truy nã: 3 tỷ beri!
+79|Đói quá...
+80|Mày thấy chưa?
+81|Thấy chứ!
+82|Đúng là bọn họ thật!
+83|Trời!
+84|Đó là kiếm sĩ giỏi nhất thế giới á?! Đáng sợ quá!
+85|Thật đấy!
+86|Lúc Thất Vũ Hải bị bãi bỏ và tàu Hải Quân kéo tới, tôi tưởng chúng ta tiêu rồi.
+87|Lẽ ra phải biết Chủ tịch Buggy sẽ xoay chuyển tình thế!
+88|Làm ơn dừng lại!
+89|T-tôi sẽ cho ông bất cứ thứ gì nếu ông tha mạng!
+90|Tôi van ông!
+91|Tôi sẽ làm bất cứ chuyện gì!
+92|Tôi còn liếm sạch giày cho ông! Làm ơn!
+93|Tôi và Mihawk là những người đầu tiên lên kế hoạch lập Cross Guild.
+94|Giờ cậu làm ông chủ à? Hả, Buggy?
+95|Tôi chỉ biết xin lỗi thôi!
+96|Và xin các ông bỏ qua cho!
+97|Cậu là người đầu tiên và cuối cùng trong lịch sử thành Tứ Hoàng bằng cách van xin thảm hại.
+98|Để cậu sống sẽ tạo tiền lệ xấu.
+99|Xấu hổ không tả nổi. Tôi còn không tìm được lời nào.
+100|Đừng giết tôi!
+101|Ông đòi hỏi điều không thể.
+102|Dừng, dừng, dừng lại!
+103|Dừng lại!
+104|Chà chà!
+105|Thuyền trưởng!
+106|Được làm dưới trướng ngài lần nữa sau bao lâu thật là vui!
+107|Đồ khốn!
+108|Sao ngươi dám phản ta thế này, Galdino?!
+109|Ta nhớ là chưa từng nói mình là thuộc hạ của ngươi, Buggy!
+110|Đồ vô ơn bạc nghĩa!
+111|Muốn gọi tôi gì cũng được!
+112|Chủ tịch nâng ly.
+113|Giờ tính sao đây?
+114|Tôi sẽ phục vụ Crocodile!
+115|Đời lạnh lùng thật.
+116|Ngươi lấn tới quá rồi!
+117|Đây! Đây!
+118|Nghe nói ông mất đặc quyền Thất Vũ Hải rồi, Mắt Diều Hâu!
+119|Ngươi muốn gì, Crocodile?
+120|Hải Quân đang bao vây hòn đảo này ngay lúc này.
+121|Thảo nào.
+122|Tại Reverie vừa rồi,
+123|Thất Vũ Hải đã bị tước tư cách.
+124|Mọi mối liên hệ của ông với Chính phủ Thế giới đã chính thức bị cắt.
+125|Giờ ông chỉ là một hải tặc bình thường.
+126|Hải Quân hành động nhanh trong những lúc thế này.
+127|Một phần là lỗi của ông về chuyện đã xảy ra.
+128|Chuyện xưa rồi.
+129|Phiền thật, nhưng ta phải dời chỗ.
+130|Vậy thì lại đây.
+131|Nghe cũng không tệ, đúng không?
+132|Nếu liên minh, Hải Quân sẽ không coi thường tổ chức của chúng ta.
+133|Dù sao họ cũng từng gọi ông là Kẻ Săn Hải Quân.
+134|Ông và tôi giống nhau.
+135|Chúng ta không tin ai cả.
+136|Hắn muốn gì thế?!
+137|Sợ quá đi!
+138|Sao tôi lúc nào cũng xui xẻo vậy?!
+139|Thuyền trưởng Buggy!
+140|Có chuyện gì thế?!
+141|Ra đánh đi!
+142|Ông sợ Hải Quân à?!
+143|Lũ tay sai ngu ngốc!
+144|Tao đang tìm đường chuồn đây này!
+145|Các tàu chiến quanh đảo đang bị tấn công rồi!
+146|Chúng chìm hết chiếc này đến chiếc khác!
+147|Tàu Hải Quân á?!
+148|Cái gì?!
+149|Ai đang giúp chúng ta?!
+150|Là Crocodile!
+151|Tránh đường.
+152|Bắn tự do!
+153|Sables!
+154|Vậy tin đồn hắn phục vụ Chủ tịch Buggy là thật!
+155|Hắn liều mạng để cứu chúng ta!
+156|Hoan hô Chủ tịch Buggy!
+157|Ra vậy... Crocodile đến rồi!
+158|Chắc hắn đến đòi nợ ta!
+159|Làm sao đây?
+160|Ta không có tiền trả hắn!
+161|Hắn đáng sợ hơn cả Hải Quân!
+162|Ta biết tỏng ngươi rồi.
+163|Ta biết ngay ngươi sẽ quỵt nợ.
+164|Hắn biết tỏng mình thật!
+165|Thì...
+166|Buggy's Delivery trông thì làm ăn khá, nhưng có cả đống miệng ăn phải nuôi!
+167|Mà những người kiếm tiền giỏi nhất của tôi, mấy người khổng lồ, mới nghỉ hết rồi.
+168|Nếu không trả được, chúng ta có thể bán ngươi làm nô lệ.
+169|Đừng nói những chuyện kinh khủng thế!
+170|Chúng ta cùng vượt ngục Impel Down mà!
+171|Croco-bro!
+172|Vì thế ta mới cho ngươi vay...
+173|nhưng nếu không trả được,
+174|ngươi phải chịu trách nhiệm.
+175|Trách nhiệm?
+176|Ta sắp lập công ty mới, nên cần vốn ngay bây giờ.
+177|K-k-k-không...
+178|Vậy thì...
+179|h-hãy để tôi giúp việc kinh doanh đó!
+180|Cựu Thất Vũ Hải này...
+181|sẽ phục vụ dưới trướng ngài!
+182|Thế à?
+183|Tôi sẽ làm để trả nợ!
+184|Lập công ty mới là phải thật hoành tráng!
+185|Tôi có đủ nhân lực ngài cần!
+186|Thiết kế quảng cáo.
+187|In ấn.
+188|Phát hành!
+189|Ngài cứ bắt bọn tôi làm việc đến kiệt sức không công cũng được!
+190|Đây có phải tờ rơi ngươi phát không?
+191|Ngươi nằm ngay chính giữa...
+192|Chủ tịch.
+193|K-Không!
+194|Đó không phải điều tôi muốn!
+195|Ngươi nói là không cố ý à?!
+196|T-Thật sự tôi không có ý đó!
+197|Nhân viên của tôi chỉ là quá kính trọng tôi thôi!
+198|Tôi cũng bất ngờ lắm!
+199|Chủ tịch!
+200|Tôi làm đẹp lắm đúng không!
+201|Này, cái quái gì thế này?!
+202|Tôi đã làm cho ngài trông ngầu nhất rồi!
+203|Cái gì?!
+204|Ngươi chưa cho ai xem tờ này, đúng không?
+205|Bọn tôi đã...
+206|...phát đi khắp thế giới rồi!
+207|Cái gì?!
+208|Buggy là kẻ chủ mưu
+209|vụ vượt ngục khét tiếng ở Impel Down...
+210|và là cựu thành viên băng của Vua Hải Tặc.
+211|Hắn từng ngang hàng với Tóc Đỏ, một trong Tứ Hoàng!
+212|Hắn được kính trọng đến mức Crocodile đã đến giúp ở đảo Empty Bluffs.
+213|Mối liên hệ giữa Crocodile và Mihawk đã được xác nhận qua nghe lén.
+214|Nhiều nhóm mờ ám đã đầu tư vào việc "săn Hải Quân".
+215|Chúng ta đã quá bận với làn sóng nổi loạn gần đây,
+216|nên Cross Guild là mối đe dọa đáng kể với chúng ta.
+217|Tiền truy nã của ba người đó là bao nhiêu?
+218|Cựu Thất Vũ Hải:
+219|Ngài Crocodile!
+220|Trái logia của hắn rất đáng gờm.
+221|Hắn còn có trí tuệ sắc bén và tài lãnh đạo.
+222|Tiền truy nã nay là 1 tỷ 965 triệu beri!
+223|Mắt Diều Hâu Mihawk!
+224|Cựu Thất Vũ Hải có kiếm thuật còn vượt cả Tóc Đỏ của Tứ Hoàng.
+225|Tiền truy nã của kiếm sĩ giỏi nhất thế giới nay là...
+226|3 tỷ 590 triệu beri!
+227|Và Buggy Chú Hề Hoành Tráng!
+228|Chúng ta đã xem qua hồ sơ của hắn,
+229|và giờ hai người kia phải nghe theo quyền lực của hắn!
+230|Tiền truy nã của hắn là 3 tỷ 189 triệu beri!
+231|Giống như Mũ Rơm Luffy, chúng tôi coi hắn là một Tứ Hoàng mới,
+232|và xem hắn là mối đe dọa nghiêm trọng với Chính phủ Thế giới!
+233|Vậy giờ ngươi là Tứ Hoàng rồi à?
+234|Ngươi nổi tiếng ra phết đấy...
+235|thằng hề.
+236|Tôi thật sự xin lỗi!
+237|Xin lỗi nhiều lắm!
+238|Tôi sẽ liếm–
+239|Im đi!
+240|Nhưng mà...
+241|nói đi cũng phải nói lại,
+242|có hắn làm bù nhìn cũng không tệ.
+243|Còn tôi thì...
+244|không muốn chuốc phiền phức làm Tứ Hoàng.
+245|Chắc chứ?
+246|Cứ để hắn làm bia đỡ đạn. Lúc nào cũng có thể loại hắn sau.
+247|Ông nói phải.
+248|Nghe đây!
+249|Chúng ta lập Cross Guild để chuẩn bị cho kỷ nguyên mới sắp đến!
+250|Để ta giới thiệu các cán bộ!
+251|Đầu tiên...
+252|Ngài Crocodile!
+253|Và...
+254|Mắt Diều Hâu Mihawk!
+255|Crocodile!
+256|Mihawk!
+257|Bọn tôi theo ngài!
+258|Ngài Crocodile!
+259|Được rồi, anh em!
+260|Đến lúc bung lụa rồi!
+261|Chủ tịch Buggy khóc kìa!
+262|Bọn tôi cũng cảm động phát khóc!
+263|Cuộc đời tôi rồi sẽ ra sao đây?!
+264|Tôi thấy đảo rồi, Marco.
+265|Ừ.
+266|Vậy tôi đi đây.
+267|Cảm ơn đã cho đi nhờ,
+268|Shanks.
+269|Hả?
+270|Ý cậu là cậu không gia nhập băng à, Marco?
+271|Đừng mơ nữa.
+272|Những ngày trông trẻ cho các hải tặc vĩ đại của tôi đã hết rồi!
+273|Đồ khốn!
+274|Tôi đâu có khó chiều!
+275|Đúng không, Beck?
+276|Có đấy.
+277|Cái gì?!
+278|Gặp lại nhé!
+279|Cái gì?!
+280|Cậu không đi cùng à?!
+281|Làm hải tặc với bọn tôi đi!
+282|Yamato, đừng mà!
+283|Nói là không phải đi!
+284|Tôi không tưởng tượng nổi một ngày thiếu cậu!
+285|Mọi người cũng nhận ra rồi đúng không?
+286|Chuyện gì với gã trong rừng ấy nhỉ?
+287|Haki phi thường của ai đó đã cứu đất nước này.
+288|Kaido có thể đã đi,
+289|nhưng những kẻ như thế giờ sẽ nhắm vào Wano.
+290|Tôi không thể bỏ họ!
+291|Với lại, nỗi lo của chúng ta sẽ làm hỏng chuyến phiêu lưu của cả hai, đúng không?
+292|Nhưng tôi vẫn muốn là một người trong các cậu!
+293|Muốn được gọi là đồng đội!
+294|Tôi hiểu, nhưng...
+295|Cậu nói đúng.
+296|Nếu cậu ở lại thì tôi nhẹ lòng hơn nhiều.
+297|Được rồi, tôi giao Momo và mọi người cho cậu.
+298|Nhưng Yamato à, Momo rất kiêu hãnh. Sẽ rắc rối nếu cậu làm tổn thương nó.
+299|Tôi biết.
+300|Tôi sẽ tìm cái cớ khác để ở lại.
+301|Yamato!
+302|Này, Mũ Rơm!
+303|Marco!
+304|Gần đây có một con tàu đi cùng đường với tôi, nên tôi đi đây!
+305|Ồ, anh đi à!
+306|Ừ!
+307|Cậu đã cứu mạng tôi trong Chiến tranh Thượng đỉnh, đúng không?
+308|Hãy đưa em trai của Ace đi cùng, Jinbe!
+309|Cảm ơn anh!
+310|Hồi đó ai cũng liều mạng để cứu cậu.
+311|Không biết vì sao nhỉ, Jinbe?
+312|Thì, chuyện đó lâu lắm rồi.
+313|Ai mà biết được?
+314|Tôi chắc Ace sẽ tự hào về chặng đường cậu đã đi!
+315|Anh nghĩ vậy sao?
+316|Luffy!
+317|Thời đại này thuộc về các cậu rồi!
+318|Mạnh mẽ lên nhé!
+319|Ừ!
+320|Gặp lại nhé!
+321|Koala, đừng tự trách mình nữa được không?
+322|Sabo sẽ ổn thôi!
+323|Em chỉ mừng là mọi người đều an toàn.
+324|Nói hay lắm!
+325|Không gì có thể làm vấy bẩn phép màu đó!
+326|Mà này!
+327|Tôi sẽ không bao giờ tha thứ cho thằng Sabo nghịch ngợm làm chúng ta lo thế này!
+328|Nghe nói chuyện xảy ra sau khi chúng ta tách ra...
+329|nhưng em vẫn tin anh ấy.
+330|Cậu cướp lời tôi rồi!
+331|Này nhóc! Tôi cũng định nói câu đó!
+332|Im đi!
+333|Mấy người ồn ào quá!
+334|Thủ lĩnh...
+335|Sabo sẽ không sao.
+336|Nhưng...
+337|nếu cậu ấy thật sự giết Vua Cobra...
+338|ta sẽ không tha.
+339|Dù lý do là gì đi nữa!
+340|Nói ta nghe, Kuma.
+341|Rốt cuộc...
+342|ngươi đã thấy gì ở đó?
+343|A... A... A...
+344|Như ý ngài...
+345|Như ý ngài...
+346|Có cuộc gọi đến Vương quốc Kamabakka!
+347|Có thể là Hỏa Đế!
+348|Ghi âm và truy vết cuộc gọi!
+349|Rõ!
+350|Mọi người, im lặng!
+351|A lô!
+352|Koala đây!
+353|Là tôi...
+354|Sabo!
+355|Xin lỗi...
+356|vì mọi rắc rối.
+357|"Kẹo Bông" Chopper Bác sĩ tàu (Thú cưng)
+358|"Kẹo Bông" Chopper Bác sĩ tàu (Thú cưng)
+359|"Kẹo Bông" Chopper Bác sĩ tàu (Thú cưng)
+360|Tiền truy nã: 1.000 (Tăng 900)
+361|Tiền truy nã: 1.000 (Tăng 900)
+362|Tiền truy nã: 1.000 (Tăng 900)
+363|"Mèo Trộm" Nami Hoa tiêu
+364|"Mèo Trộm" Nami Hoa tiêu
+365|"Mèo Trộm" Nami Hoa tiêu
+366|Tiền truy nã: 366 triệu
+367|Tiền truy nã: 366 triệu
+368|Tiền truy nã: 366 triệu
+369|"Vua Linh Hồn" Brook Nhạc công
+370|"Vua Linh Hồn" Brook Nhạc công
+371|"Vua Linh Hồn" Brook Nhạc công
+372|Tiền truy nã: 383 triệu
+373|Tiền truy nã: 383 triệu
+374|Tiền truy nã: 383 triệu
+375|"Thần" Usopp Xạ thủ
+376|"Thần" Usopp Xạ thủ
+377|"Thần" Usopp Xạ thủ
+378|Tiền truy nã: 500 triệu
+379|Tiền truy nã: 500 triệu
+380|Tiền truy nã: 500 triệu
+381|"Quỷ Nhỏ" Nico Robin Nhà khảo cổ
+382|"Quỷ Nhỏ" Nico Robin Nhà khảo cổ
+383|"Quỷ Nhỏ" Nico Robin Nhà khảo cổ
+384|Tiền truy nã: 930 triệu
+385|Tiền truy nã: 930 triệu
+386|Tiền truy nã: 930 triệu
+387|"Chân Đen" Sanji Đầu bếp
+388|"Chân Đen" Sanji Đầu bếp
+389|"Chân Đen" Sanji Đầu bếp
+390|Tiền truy nã: 1,032 tỷ
+391|Tiền truy nã: 1,032 tỷ
+392|Tiền truy nã: 1,032 tỷ
+393|Jinbe, "Hiệp sĩ Biển" Người cầm lái
+394|Jinbe, "Hiệp sĩ Biển" Người cầm lái
+395|Jinbe, "Hiệp sĩ Biển" Người cầm lái
+396|Tiền truy nã: 1,1 tỷ
+397|Tiền truy nã: 1,1 tỷ
+398|Tiền truy nã: 1,1 tỷ
+399|"Thợ Săn Hải Tặc" Zoro Kiếm sĩ
+400|"Thợ Săn Hải Tặc" Zoro Kiếm sĩ
+401|"Thợ Săn Hải Tặc" Zoro Kiếm sĩ
+402|Tiền truy nã: 1,111 tỷ
+403|Tiền truy nã: 1,111 tỷ
+404|Tiền truy nã: 1,111 tỷ
+405|Tứ Hoàng "Mũ Rơm" Luffy Thuyền trưởng tối cao
+406|Tứ Hoàng "Mũ Rơm" Luffy Thuyền trưởng tối cao
+407|Tứ Hoàng "Mũ Rơm" Luffy Thuyền trưởng tối cao
+408|Tiền truy nã: 3 tỷ
+409|Tiền truy nã: 3 tỷ
+410|Tiền truy nã: 3 tỷ
+411|Đảo Empty Bluffs
+412|Đảo Empty Bluffs
+413|Đảo Empty Bluffs
+414|Tứ Hoàng Buggy "Chú Hề Hoành Tráng"
+415|Tứ Hoàng Buggy "Chú Hề Hoành Tráng"
+416|Tứ Hoàng Buggy "Chú Hề Hoành Tráng"
+417|Cựu Thất Vũ Hải Ngài Crocodile
+418|Cựu Thất Vũ Hải Ngài Crocodile
+419|Cựu Thất Vũ Hải Ngài Crocodile
+420|Cựu Thất Vũ Hải Dracule Mihawk
+421|Cựu Thất Vũ Hải Dracule Mihawk
+422|Cựu Thất Vũ Hải Dracule Mihawk
+423|Galdino
+424|Galdino
+425|Galdino
+426|Cựu đặc vụ Baroque Works (Thuộc hạ của Crocodile)
+427|Cựu đặc vụ Baroque Works (Thuộc hạ của Crocodile)
+428|Cựu đặc vụ Baroque Works (Thuộc hạ của Crocodile)
+429|Đảo Gloom
+430|Đảo Gloom
+431|Đảo Gloom
+432|Tổng bộ Hải Quân
+433|Tổng bộ Hải Quân
+434|Gần Sphinx, quê hương Râu Trắng Tân Thế Giới
+435|Gần Sphinx, quê hương Râu Trắng Tân Thế Giới
+436|Vương quốc Kamabakka Grand Line
+437|Vương quốc Kamabakka Grand Line
+438|Tổng bộ Hải Quân Tân Thế Giới
+439|Tổng bộ Hải Quân Tân Thế Giới
+440|"Người Sắt" Franky Thợ đóng tàu
+441|"Người Sắt" Franky Thợ đóng tàu
+442|"Người Sắt" Franky Thợ đóng tàu
+443|Tiền truy nã: 394 triệu
+444|Tiền truy nã: 394 triệu
+445|Tiền truy nã: 394 triệu
+446|"Người Sắt" Franky Thợ đóng tàu
+447|"Người Sắt" Franky Thợ đóng tàu
+448|"Người Sắt" Franky Thợ đóng tàu
+449|Tiền truy nã: 394 triệu
+450|Tiền truy nã: 394 triệu
+451|Tiền truy nã: 394 triệu
+452|Cách đây không lâu ở Wano

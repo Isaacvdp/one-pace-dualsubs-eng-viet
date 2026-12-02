@@ -17,11 +17,13 @@ Check one video in the folder: `python dualsub.py transcribe` is only for videos
 
 a. `python dualsub.py transcribe <range> --arc <Arc> --video-dir "<folder>"` — about 2 minutes per episode, no Claude usage. If it says packages are missing: `python -m pip install -r requirements.txt`. Episodes already transcribed are left as is.
 
-b. For each episode it lists the lines whose reading looks doubtful in `english/<Arc>/check/NN.txt` (`N|text`) with a numbered picture `NN.png` (`NN-2.png`, ...). Look at the pictures (that's the only image reading needed) and edit the .txt so each listed line has the text shown on screen. Write `N|-` to delete a line: opening/ending song lyrics, credits ("Edited by", "Subtitles by"), and pictures with no subtitle in them. Lines already right can stay as they are.
+b. For each episode it lists the lines whose reading looks doubtful in `english/<Arc>/check/NN.txt` (`N|text`) with numbered pictures `NN.png`, `NN-2.png`, ... Common letter mix-ups are already repaired automatically.
 
-c. Song lyrics usually aren't flagged, so also print the first ~40 and last ~15 lines' text (`grep "^Dialogue" work/<Arc>/NN.en.ass | cut -d, -f2,10- | nl`) and add `N|-` for every opening/ending lyric line (they come in a block in the first 90 seconds, in a different font). The user doesn't want songs, signs or captions translated.
+c. First mark the songs yourself, cheaply, from text only: print the line times and text (`grep "^Dialogue" work/<Arc>/NN.en.ass | cut -d, -f2,10- | nl`, first ~40 and last ~40 lines) and set `N|-` in the .txt for every opening/ending lyric and credit line (they come in a block in the first ~90 seconds and the last ~2 minutes; add rows for lyric lines that aren't listed). The user doesn't want songs, signs or captions translated.
 
-d. `python dualsub.py transcribe <range> --arc <Arc> --apply` writes the corrections into `work/<Arc>/NN.en.ass` (kept in git).
+d. Then have ONE Sonnet helper per episode (`model: "sonnet"`) correct the remaining rows from the pictures: give it the folder, the row range to check, the rule "write exactly the on-screen text, \N between two lines, `N|-` for crops with no spoken subtitle; leave `N|-` rows alone", the usual mix-ups (t read as f } * {, s/y read as g, apostrophe read as l or 1, missing first letter), and tell it to write the whole .txt once and reply in ≤5 lines. Don't read the pictures yourself: images are the expensive part.
+
+e. `python dualsub.py transcribe <range> --arc <Arc> --apply` writes the corrections into `work/<Arc>/NN.en.ass` (kept in git).
 
 ## 1. Export
 

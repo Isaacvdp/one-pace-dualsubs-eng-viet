@@ -1,0 +1,490 @@
+1|Garp?!
+2|Ông ấy mất tích ở Đảo Hải Tặc ư?!
+3|Thật sao?!
+4|Ông ấy đến đó cứu cậu Koby gì đó, đúng không?
+5|Chắc ông ấy đã hy sinh vì bạn mình...
+6|Có nói là ông ấy chết đâu!
+7|Ông ấy là người có biết bao huyền thoại mà!
+8|Đừng lo lắng.
+9|Đúng vậy, thưa Trưởng làng.
+10|Hiển nhiên rồi.
+11|Ai đang cười đấy?! Có gì mà buồn cười?!
+12|Ôi trời.
+13|Con giật mình hả?
+14|Nín nào, nín nào...
+15|À, hóa ra là anh...
+16|Xin lỗi nhé, Makino.
+17|Tôi biết cô đang lo cho Garp.
+18|Dạo này bé nhỏ này bắt đầu nhận ra mặt Luffy rồi.
+19|Con thương anh Luffy lắm, đúng không?
+20|Cái ông Garp với thằng Luffy này...
+21|Lớn lắm đấy!
+22|Động đất!
+23|Bố ơi!
+24|Sóng thần sắp ập đến rồi!
+25|Chạy lên chỗ cao đi!
+26|Bên này! Mau lên!
+27|Trận này lớn quá!
+28|Trận động đất hôm đó chưa từng có trong lịch sử ghi chép.
+29|Nó để lại thiệt hại nặng nề trên khắp thế giới.
+30|Chạy đi! Lên chỗ cao!
+31|Không kịp rồi...
+32|Không thể xác định tâm chấn, đây là một dị thường địa chấn.
+33|Dù chưa rõ có liên quan hay không...
+34|nó xảy ra sáu ngày sau khi Vương quốc Lulusia bị xóa sổ khỏi bản đồ...
+35|mà không ai hay biết.
+36|Tôi đang ở nơi từng là Lulusia!
+37|Không còn dấu vết của đất liền nữa!
+38|Chỉ còn một cái hố khổng lồ với nước đổ vào!
+39|Không thể tiến lại gần hơn!
+40|Cái hố không có dấu hiệu đầy lên!
+41|Trận động đất khiến mực nước biển toàn cầu dâng lên khoảng một mét.
+42|Gì thế! Chuyện gì đang xảy ra?!
+43|Bãi biển chưa bao giờ ngập thế này!
+44|Thủy triều rồi cũng sẽ rút, đúng không?!
+45|Tôi chịu hết nổi rồi!
+46|Tôi muốn chạy trên bãi biển cơ!
+47|Thôi nào!
+48|Trả bãi biển lại cho bọn tôi!
+49|Nhiều bãi biển trên thế giới đã biến mất,
+50|cùng với vài hòn đảo.
+51|Nhà chúng tôi bị lũ cuốn mất rồi!
+52|Một con cá mập bơi thẳng vào nhà tôi!
+53|Chưa đến giờ nước lên mà!
+54|Có khi hôm nay đánh được nhiều cá lắm.
+55|Không đâu đồ ngốc! Đừng ra khơi lúc này!
+56|Cập nhật tình hình ngập lụt toàn cầu...
+57|Mực nước biển đang dâng khắp thế giới ư?!
+58|Vâng, thưa ngài.
+59|Tôi không hiểu chuyện gì đang xảy ra...
+60|Cùng lúc đó, ở Tân Thế Giới... Đảo Tương Lai, Egghead...
+61|bị bao vây bởi một hạm đội một trăm tàu
+62|—trong đó có hai mươi chiến hạm khổng lồ—
+63|vượt xa hạm đội cấp quốc gia mà một Buster Call có thể triệu tập.
+64|Trên các tàu đó có 30.000 lính Hải Quân.
+65|Dẫn đầu đội quân chưa từng có này...
+66|là chín Phó Đô đốc của Tổng bộ Hải Quân...
+67|và...
+68|Đô đốc Kizaru.
+69|Chúng đến rồi!
+70|Tôi đã bảo đừng tấn công các Hải Thú vũ khí hóa mà!
+71|Thì chúng tấn công bọn tôi trước.
+72|Ngài Kizaru, bữa ăn của ngài.
+73|Ồ, trông ngon quá!
+74|Của ngài đây!
+75|Đũa ở đằng kia!
+76|Phải nói là, tôi không thấy thoải mái chút nào, Sentomaru.
+77|Sao cậu không đầu hàng rồi quay về với bọn ta?
+78|Ông mà làm thế nữa là bọn tôi bắn trả đấy, Chú!
+79|Đáng sợ thật.
+80|Ông Punk đã phát triển tia laser của Pacifista bằng cách nghiên cứu năng lực của chú đấy.
+81|Ồ, hay quá!
+82|Tôi không ngờ chú lại đến để diệt ông Punk...
+83|Nghiên cứu Thế Kỷ Trống là tội mà đến ta cũng không bào chữa được, Sentomaru.
+84|Ta chỉ là...
+85|một bánh răng trong cỗ máy thôi.
+86|Bọn ta cũng chẳng được lợi gì từ trận chiến này.
+87|Phá hủy càng nhiều, mất mát càng lớn.
+88|Có vẻ đặc vụ của Rob Lucci không hoàn thành được việc.
+89|Phải, nhờ băng Mũ Rơm cả.
+90|Đừng để chúng biết ta đang ở đây.
+91|Vâng, thưa ngài.
+92|"Băng Hải Tặc Mũ Rơm bắt Vegapunk làm con tin và cố thủ trên đảo", hả?
+93|Bài viết không tệ.
+94|Chắc là của Morgans.
+95|Còn sự thật thì sao?
+96|Thưa ngài! Chúng tôi chưa nhận được tin CP0 hoàn thành nhiệm vụ.
+97|Vì Sentomaru vẫn đang bảo vệ đảo...
+98|nên ta biết những người trong Labophase là:
+99|Tiến sĩ Vegapunk chính và sáu Vệ tinh của ông ta,
+100|bốn Seraphim bảo vệ ông ta,
+101|và mười thành viên băng của Tứ Hoàng Mũ Rơm, được cho là đồng minh của họ.
+102|Các chỉ huy đơn vị chủ lực CP0, Rob Lucci, Kaku và Stussy...
+103|dường như đã bị Sentomaru bắt cùng các đặc vụ Cipher Pol khác...
+104|và các đơn vị Pacifista Mk. III của hắn ở Fabriophase.
+105|Rào chắn của Frontier Dome đang ở mức 100 phần trăm,
+106|nên không thể ra vào Labophase.
+107|Đã trọn một ngày mà chúng ta vẫn không có tin tức gì bên trong.
+108|Các nhân viên nghiên cứu và kỹ thuật viên làm việc ở Egghead đã đi đâu?
+109|Từ hôm qua, tất cả đã sơ tán.
+110|Chúng tôi đã xác định được tàu của họ.
+111|Lỡ họ biết quá nhiều thì sao?
+112|Đánh chìm ngay lập tức.
+113|Rõ, thưa ngài!
+114|Ngài Saturn, còn một việc nữa!
+115|Jewelry Bonney Kẻ Phàm Ăn cũng được phát hiện trên đảo!
+116|Con gái của Kuma, hả?
+117|Ta không còn cần đến nó nữa.
+118|Quên nó đi. Chỉ là một đứa con gái thôi.
+119|Rõ.
+120|Ngài Kizaru!
+121|Tôi đang ăn dở mà...
+122|Chúng tôi bắt được tín hiệu từ Egghead!
+123|Có vẻ họ đang gọi đi đâu đó!
+124|Mau tìm xem họ gọi cho ai.
+125|Là Mary Geoise!
+126|Ai đấy?
+127|Thưa Đô đốc, thứ trên cổ tay ngài là ốc sên nghe lén đen.
+128|Ngài có thể nghe lén cuộc gọi.
+129|A lô?! Là tôi đây!
+130|À, là ngươi.
+131|Ông bị làm sao thế?!
+132|Sao các ông lại định giết cả tôi?!
+133|Tôi đã báo tin Stella phản bội cho các ông mà!
+134|Ngươi cũng là một Vegapunk, York.
+135|Nếu tôi quan tâm đến Thế Kỷ Trống thì đời nào tôi lại mách lẻo về hắn!
+136|Thất vọng quá!
+137|Thất vọng quá!
+138|Đúng vậy.
+139|Ta ngạc nhiên là ngươi còn sống.
+140|CP0 không đến sao?
+141|Tình hình băng Mũ Rơm thế nào?
+142|Việc tôi là người duy nhất nói chuyện với các ông sau đêm qua...
+143|Việc tôi là người duy nhất nói chuyện với các ông sau đêm qua...
+144|đã nói lên tất cả rồi!
+145|Giờ Egghead là của tôi!
+146|dù các ông có định hại tôi,
+147|tôi có...
+148|các Seraphim!
+149|Vậy...
+150|hạm đội bao vây đảo là sao?
+151|Các ông muốn khai chiến với tôi à?
+152|York, bọn ta đã đổi ý.
+153|Ngươi cũng chế tạo được cái gọi là Mother Flame này, phải không?
+154|À, giờ các ông muốn hợp tác hả?
+155|Tôi biết các ông sẽ muốn mà!
+156|May là tôi đã gửi cho các ông.
+157|Phải, bọn ta cần nó.
+158|Cần ư?
+159|Ai cần?
+160|Nhà máy điện dùng để chế tạo nó nằm ngay trên đảo này.
+161|Nghe cho kỹ.
+162|Hứa với tôi là các ông sẽ không hại tôi hay phòng thí nghiệm.
+163|Bọn ta hứa.
+164|Và biến tôi thành Thiên Long Nhân!
+165|Coi như xong.
+166|Vậy thì thỏa thuận!
+167|Thế các người...
+168|mau đến cứu tôi đi được chưa?!
+169|Mũ Rơm Luffy sắp giết tôi rồi!
+170|– Cái gì?! – Cái gì?!
+171|Chuyện gì thế này?!
+172|Chuyện gì vậy?
+173|Này, Luffy!
+174|Mình xử lý cô ta thế nào đây?
+175|Cô ta vô dụng với chúng ta rồi.
+176|Đến nghiền nát lũ điên này đi!
+177|Hóa ra là chuyện như vậy.
+178|Xin lỗi vì đã gây ra nhiều phiền phức.
+179|Ra là vậy. Tôi bắt đầu thấy được toàn cảnh rồi.
+180|Luffy, mình làm gì với cô ta đây?
+181|Tôi không biết...
+182|Dùng cô ta làm lá chắn để trốn thoát chẳng hạn?
+183|Cái này giống tình huống bắt con tin.
+184|Vết thương của Robin sao rồi?
+185|Cần thời gian để lành, nhưng cô ấy sẽ ổn nếu nghỉ ngơi.
+186|A lô?!
+187|Tên tôi là...
+188|Tên tôi là...
+189|Monkey D. Luffy!
+190|Người sẽ trở thành Vua Hải Tặc!
+191|Khoan, khoan, Luffy! Cậu nói gì vậy?!
+192|Bọn tôi có Tiến sĩ Vegapunk!
+193|Nếu coi trọng mạng sống của York,
+194|hãy đưa hết tàu Hải Quân ra xa bờ!
+195|Cứu tôi với!
+196|Mũ Rơm sắp giết tôi!
+197|Hắn là ác quỷ thuần túy!
+198|Hắn tàn bạo như lời đồn...
+199|Hắn đang làm cái quái gì vậy?!
+200|Gì cơ?! Luffy?!
+201|Bên đó đang có chuyện gì?!
+202|Ngươi là Mũ Rơm Luffy sao?
+203|Ai còn sống trên Egghead?
+204|Để xem nào... Có vài người bị thương, và...
+205|Luffy, đừng!
+206|Giọng một người phụ nữ...
+207|Có lẽ là Nico Robin?
+208|Làm gì vậy?!
+209|Thông tin là vũ khí.
+210|Cậu không được giao nó dễ dàng như vậy.
+211|Hiểu rồi. Xin lỗi.
+212|Nhưng giờ tàu sẽ biến mất hết rồi!
+213|Mơ đi!
+214|Ngươi nghĩ Hải Quân ngu đến thế sao?!
+215|Ngài Saturn...
+216|Có ba thứ chúng ta phải bảo vệ.
+217|An toàn của York.
+218|Bộ não của họ, Punk Records.
+219|Nhà máy điện tạo ra Mother Flame.
+220|Mọi thứ khác đều có thể hy sinh.
+221|Nhưng Rob Lucci và các đặc vụ Cipher Pol khác vẫn còn ở trong...
+222|Ta chỉ nói đến tình huống xấu nhất.
+223|Đừng quên các ưu tiên cao nhất.
+224|Ngươi nên coi mạng người chỉ như côn trùng.
+225|Dù số lượng giảm, chúng vẫn hồi phục nhanh.
+226|Rõ, thưa ngài!
+227|Tất cả nghe đây!
+228|Đụng vào tôi là Ngũ Lão Tinh sẽ xóa sổ cả hòn đảo!
+229|Họ đã hứa rồi! Nghe rõ chưa, lũ ngốc?!
+230|Sẽ lại thành một Ohara nữa!
+231|Ái!
+232|Tự chuốc lấy đấy!
+233|Tôi sẽ mách Ngũ Lão Tinh!
+234|Cứ việc!
+235|Cô gan thật đấy, dám nói thế trước mặt Robin!
+236|Cô mới là người đang tự chuốc họa đấy!
+237|Bình tĩnh. Cô ấy không có vũ khí.
+238|Robin, cậu thấy khỏe không?
+239|Có, nhờ cậu đấy, Chopper.
+240|Cậu làm tôi chẳng vui chút nào đâu, đồ ngốc!
+241|Tệ quá đi!
+242|Nhưng tôi phải đấu với hai Seraphim cùng lúc mà.
+243|Ngủ đi.
+244|Shaka!
+245|Pythagoras!
+246|Edison!
+247|Edison vẫn còn sống, Lilith!
+248|Ôi, may quá!
+249|Nhỏ tiếng thôi, Lilith.
+250|Tôi đang cố liên lạc xuống tầng hầm.
+251|Này, các cậu dưới đó có ngoan không?
+252|Băng Mũ Rơm!
+253|Cảm ơn bữa ăn nhiều lắm!
+254|Các cậu đã cứu mạng bọn tôi!
+255|Ngon quá!
+256|Tôi thấy sống lại rồi!
+257|Nhờ các cậu mà tôi khỏe hẳn!
+258|Này, họ là kẻ thù của chúng ta đấy!
+259|Nhỏ tiếng thôi.
+260|Giờ thì cho bọn tôi ra khỏi đây đi!
+261|Tôi mừng là các cậu khỏe lại, nhưng yêu cầu đó hơi quá đáng.
+262|Vậy ít nhất có thể chuyển chỗ cho bọn tôi không?
+263|Khó thư giãn khi có mấy thứ kia ở đó...
+264|Dưới đó có vấn đề gì à?
+265|Tôi tưởng các Seraphim đứng về phía các cậu.
+266|Đúng, nhưng nhỡ chúng nổi điên thì...
+267|Sẽ ổn thôi, đúng không, Vegapunk?
+268|Chắc chắn rồi.
+269|Mấy quả cầu bong bóng đó
+270|làm từ cùng chất liệu với khiên bong bóng của Pacifista Mk. III,
+271|loại chịu được đạn đại bác.
+272|Chúng được tẩm năng lượng biển,
+273|nên là vũ khí hoàn hảo để nhốt người có năng lực.
+274|À, ra vậy... Tôi tưởng chỉ là bong bóng thường...
+275|Ngươi dám nhốt ta trong thứ này sao?
+276|Không cần sợ chúng tôi.
+277|Không ai trong bọn tôi được lệnh giết các cậu.
+278|Bọn tôi không có hứng thú với các cậu!
+279|C-Cậu nói vậy à...
+280|Vậy thì không có gì phải lo...
+281|Nhưng tôi thật sự phải cảm ơn cô, S-Snake!
+282|Cô đã giải trừ hóa đá cho bọn tôi!
+283|Vậy sao?
+284|Lạ thật...
+285|Tôi chưa bao giờ lập trình S-Snake làm vậy...
+286|Này, Hancock!
+287|Mấy người đó là bạn của tôi!
+288|Cô phải biến họ trở lại!
+289|Gì cơ?
+290|Chỉ cô mới cứu được họ!
+291|Làm ơn!
+292|T-Thôi được!
+293|Tôi sẽ làm, nên đừng nhìn tôi nữa...
+294|Ồ, ra là chuyện đó à?
+295|Ngay cả Hancock bản gốc, dù tệ đến đâu, cũng có điểm yếu với Luffy.
+296|Buồn cười thật!
+297|Seraphim của cô ấy cũng vậy!
+298|Ôi, Hancock!
+299|Hancock!
+300|Này!
+301|Tôi ở đây này, Hancock!
+302|Này, bên này!
+303|Thông tin truyền qua các yếu tố di truyền khi tạo bản sao...
+304|thật thú vị!
+305|Tôi nợ cô nhiều lắm, Hancock!
+306|Nợ cô... Nợ cô... Nợ cô...
+307|Gì?
+308|Cậu vừa nói "tôi yêu cô" sao?!
+309|Stella!
+310|Hệ thống liên lạc đã khôi phục,
+311|nhưng Frontier Dome vẫn không mở!
+312|Vô ích thôi!
+313|Tôi đã bảo vệ nó bằng mật mã.
+314|Nhưng não tôi không đồng bộ với các người,
+315|và tôi sẽ không nói đâu!
+316|Thế à?!
+317|Để xem nào!
+318|Bình tĩnh, Lilith!
+319|Tôi được bảo vệ cả bằng mật mã lẫn chính cả thế giới.
+320|Trời, đói quá...
+321|Cái con nhỏ này...!
+322|Nếu không tắt được rào chắn thì không thoát được.
+323|Thật sao? Dù tôi đã đàm phán tài tình thế?
+324|Tôi đã bảo là không có tác dụng mà.
+325|Bốn người bị thương nặng...
+326|Hai Vệ tinh của Vegapunk đã chết...
+327|Còn băng Mũ Rơm thì...
+328|Anh đang nghĩ gì thế, Lucci?
+329|Chỉ lẩm bẩm một mình thôi.
+330|Chúng ta bị bao vây tứ phía, Stella.
+331|Cô Stussy!
+332|Ngoài kia có khoảng 100 tàu đủ cỡ và 30.000 lính.
+333|Đúng là rắc rối.
+334|Chào mừng trở lại, cô Stussy!
+335|Cô dùng cà phê chứ?
+336|Ồ, cảm ơn.
+337|Đừng nhìn tôi như thế.
+338|Vậy cô là Nami, hoa tiêu à?
+339|Đúng, là tôi!
+340|Kể tôi nghe về lộ trình của chúng ta đi.
+341|Log Pose chưa ghi nhận tín hiệu,
+342|nhưng chúng ta có một kim ổn định từ Wano.
+343|Nó chỉ về hướng đông bắc...
+344|À, vậy là đến Elbaph.
+345|– Elbaph?! – Elbaph?!
+346|Mình sắp đến đó sao?!
+347|Cuối cùng cũng đến?!
+348|Có vẻ vậy.
+349|– Hòn đảo... mà bọn mình mong đợi bấy lâu... – Hòn đảo... mà bọn mình mong đợi bấy lâu...
+350|– Đảo Người Khổng Lồ! – Đảo Người Khổng Lồ!
+351|♪ Elbaph-baph! Elbaph! ♪ ♪ Elbaph-baph! Elbaph! ♪
+352|♪ Ai cũng to lớn, vì là người khổng lồ! ♪ ♪ Ai cũng to lớn, vì là người khổng lồ! ♪
+353|Sao họ phấn khích thế?
+354|May cho chúng ta,
+355|tàu của các cậu hiện đang ở Labophase.
+356|Tàu Hải Quân đang đậu ngoài khơi mọi hướng.
+357|Không thể ra khỏi cảng được!
+358|Chúng ta sẽ đi về hướng đông bắc,
+359|tức là phía sau đảo.
+360|May là tàu của các cậu nằm cạnh Vegaforce-01.
+361|Chúng ta có thể dùng Vegaforce-01 bay qua vòng vây Hải Quân,
+362|nhưng con robot đó chỉ bay được trong vùng trời trên Egghead.
+363|Nó sẽ rơi ngay khi rời khỏi khu vực đó.
+364|Vậy chưa đủ xa để thoát!
+365|Sai!
+366|Khi đến điểm đó, bọn tôi sẽ dùng Coup de Burst của tàu Sunny để bay xa hơn!
+367|Nếu cách được ít nhất một cây số thì không ai bắt kịp bọn mình, đúng không?
+368|Gì cơ?!
+369|Tàu của các cậu bay xa được thế sao?!
+370|Nó chạy bằng cola đấy, cưng!
+371|Bằng cola ư?!
+372|Ừ!
+373|Tuyệt! Cứ làm thế đi!
+374|Chuẩn luôn!
+375|Lilith!
+376|Dùng Vegaforce-01 để...
+377|Biết rồi!
+378|Đưa tàu Mũ Rơm ra phía sau đảo, đúng không?
+379|Được!
+380|Nhưng trước hết phải tắt Frontier Dome.
+381|Đừng hòng moi mật mã từ tôi!
+382|Bắt tay vào việc thôi!
+383|– Đừng coi thường Vegapunk! – Đừng coi thường Vegapunk!
+384|Có vẻ kế hoạch đã bắt đầu.
+385|Nhưng tôi không chắc nó sẽ suôn sẻ như ta muốn...
+386|Không thử thì không biết.
+387|Đúng.
+388|Nếu cậu đến chỗ tàu Sunny thì tôi đi cùng.
+389|Tôi cũng đi!
+390|Mau rời đi Elbaph thôi!
+391|Tôi cũng sẽ giúp!
+392|Ồ, cảm ơn!
+393|Được rồi!
+394|Chiến dịch bắt đầu!
+395|Mau đưa tàu ra phía sau thôi!
+396|Rào chắn có thể sập bất cứ lúc nào!
+397|Ừ... Mong là sẽ không có thêm rắc rối.
+398|Chẳng phải cậu muốn nó sập sao?
+399|Muốn chứ, nhưng nếu bọn mình lọt qua được,
+400|thì kẻ địch cũng có thể tấn công bọn mình.
+401|À, có lý!
+402|Đây thật ra là lần đầu tôi rời đảo!
+403|Này, đây đâu phải chuyến dã ngoại!
+404|Dù sao thì...
+405|Bọn mình cần thêm đồ ăn!
+406|Đồng ý!
+407|Bọn mình sẽ ăn hết chỗ này trong một ngày!
+408|Làm thêm pizza đi!
+409|Chỉ cần thêm phô mai.
+410|Có nguyên liệu là Sanji sẽ làm pizza cho bọn mình.
+411|Cậu ấy khéo tay thật nhỉ?
+412|Đầu bếp giỏi mà đánh cũng giỏi!
+413|Hả?
+414|Sao tự nhiên tâm trạng tốt thế? Hơi đáng sợ đấy.
+415|Lúc trước cậu hung dữ với ông Apple lắm mà.
+416|Ừ, tôi quyết định không giết Vegapunk nữa.
+417|Hay đấy. Vì thế mà cậu khóc cả đêm à?
+418|Tôi không có khóc!
+419|Có tin từ đặc vụ Rob Lucci!
+420|Chúng tôi có thông tin về tình hình ở Egghead.
+421|Chuyển cho tất cả các tàu!
+422|Rõ, thưa ngài!
+423|Nghe thấy chưa, Borsalino?
+424|Nghe rồi.
+425|Hắn nói oang oang như thể nắm quyền kiểm soát,
+426|nhưng hóa ra chính họ mới là người bị kẹt bên trong.
+427|Frontier Dome là hệ thống phòng thủ bằng laser, đúng không?
+428|Ngài chính là ánh sáng.
+429|Ngài vào trong được chứ?
+430|Thành thật mà nói, tôi làm được...
+431|Nhưng một người bạn thân của tôi đang bảo vệ Vegapunk bên dưới nó.
+432|Cứ nhảy qua hắn là được.
+433|Làm nhục một người quyết tâm cản đường tôi như thế thì chẳng ngầu chút nào.
+434|Xin hãy để tôi giữ nguyên tắc của mình.
+435|Hơn nữa, nếu ta tấn công họ,
+436|Sentomaru sẽ ra lệnh cho vô số Hải Thú vũ khí hóa và năm mươi Pacifista...
+437|đánh chìm tàu của ta.
+438|Thiệt hại sẽ rất thảm khốc.
+439|Vậy thì thời gian là then chốt...
+440|Nhà máy điện ở đâu?
+441|Rob Lucci là người có năng lực.
+442|Hắn đã gửi cho ta mọi thông tin cần thiết.
+443|– Chuẩn bị chiến đấu! – Chuẩn bị chiến đấu!
+444|Tất cả người dùng Lục Thức, đổ bộ ngay khi trận chiến bắt đầu!
+445|Giải cứu các đặc vụ Cipher Pol bị bắt!
+446|Pháo binh không có tác dụng với Pacifista!
+447|Nhắm vào các Hải Thú vũ khí hóa!
+448|Vui quá đi!
+449|Nó được nghiền từ đảo trên trời đấy!
+450|Tôi hiểu mà, nhưng phải nghiêm túc lên!
+451|Nhìn kìa!
+452|Tàu Sunny kia rồi!
+453|Vậy thì...
+454|Gương Thánh Yata.
+455|Chú đến rồi, Chú ơi!
+456|Pacifista!
+457|Tôi đến đây, Sentomaru!
+458|Cứ đến đi, Chú!
+459|Phòng thủ của tôi...
+460|là mạnh nhất thế giới!
+461|Hả...?
+462|Cái gì thế?!
+463|Ánh sáng từ bên dưới?!
+464|Có người ở đây!
+465|Người mạnh!
+466|Làng Cối Xay Gió, East Blue
+467|Làng Cối Xay Gió, East Blue
+468|"Vụ bắt con tin của băng Mũ Rơm"
+469|East Blue
+470|East Blue
+471|South Blue
+472|South Blue
+473|West Blue
+474|West Blue
+475|North Blue
+476|North Blue
+477|Trận động đất hôm đó chưa từng có trong lịch sử ghi chép. Nó để lại thiệt hại nặng nề trên khắp thế giới.
+478|Grand Line
+479|Grand Line
+480|Trên một chiến hạm...
+481|Trên một chiến hạm...
+482|Mary Geoise Thánh Địa
+483|Mary Geoise Thánh Địa
+484|Phòng Quyền Lực
+485|Phòng Quyền Lực
+486|Tin Kinh tế Thế giới
+487|Tin Kinh tế Thế giới
+488|Tầng hầm, Labophase
+489|Tầng hầm, Labophase
+490|Vùng trời có thể bay

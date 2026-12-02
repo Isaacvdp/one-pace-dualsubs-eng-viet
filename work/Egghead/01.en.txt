@@ -1,0 +1,452 @@
+1|You sorry excuse for a captain!
+2|I-I'm... I'm sorry.
+3|You could've gotten the whole crew killed!
+4|How stupid can you get?!
+5|Well, no one was hurt, so cut him some sla–
+6|Don't coddle him, Jinbe!
+7|C-Conqueror's haki?!
+8|Careful, Boss!
+9|Steer clear of Nami when she's mad!
+10|Oh, did you finish the repairs?
+11|Yup, they're perfect!
+12|See how tough the Sunny is?
+13|Even after that drop,
+14|we only busted one of the yards!
+15|Robin dear!
+16|Sorry to keep you waiting!
+17|Thanks!
+18|Oh!
+19|We have new wanted posters.
+20|Let me see!
+21|Robin my love!
+22|New bounties have been placed on Emperor Straw Hat Luffy,
+23|the head captain of the 5,600-man Straw Hat Grand Fleet, and his nine senior officers.
+24|Shall we see how they stack up?
+25|Did it go up?
+26|Ship's doctor, Cotton Candy Lover Chopper.
+27|"Pet" in brackets.
+28|Bounty: 1,000 berries.
+29|Up by 900 berries.
+30|Hey!
+31|It went up, but...
+32|Navigator, Cat Burglar Nami.
+33|Bounty: 366 million berries.
+34|Over 100 million?!
+35|I wish I could have that money!
+36|Yeah!
+37|Musician, Soul King Brook.
+38|Bounty: 383 million berries.
+39|Thank you!
+40|What the...?
+41|Shipwright, Cyborg Franky.
+42|Bounty: 394 million berries.
+43|Screw them!
+44|Where am I?!
+45|Marksman, God Usopp.
+46|Bounty: 500 million berries.
+47|Make it stop!
+48|Please don't get any higher!
+49|Cheer up, Chopper.
+50|Archaeologist, Devil Child Nico Robin.
+51|Bounty: 930 million berries.
+52|Thanks, Robin!
+53|Cook, Black Leg Sanji.
+54|Bounty: 1 billion 32 million berries.
+55|Jinbe, here's yours.
+56|Oh?
+57|Huh?
+58|You made quite the splash.
+59|What?!
+60|Helmsman, Jinbe, Knight of the Sea.
+61|Bounty: 1 billion 100 million berries.
+62|Swordsman, Pirate Hunter Zoro.
+63|Bounty: 1 billion 111 million berries.
+64|Why is mine lower than his?!
+65|You okay, Sanji?
+66|What's wrong?
+67|Oh yeah, Jinbe...
+68|He's also higher!
+69|Don't mind him, Jinbe.
+70|He's only number four, after all.
+71|Who did you call "number four"?!
+72|Don't talk back to our number two!
+73|Shut up, Moss Head!
+74|Calm down!
+75|I'm sorry...
+76|Please let me out...
+77|Head captain and one of the Four Emperors, Straw Hat Luffy.
+78|Bounty: 3 billion berries!
+79|I'm hungry...
+80|Did ya see 'em?
+81|You bet I did!
+82|It was really them!
+83|Man!
+84|That was the world's greatest swordsman?! He's scary!
+85|For real!
+86|When the Seven Warlords were abolished and those Marine ships came, I thought we were done for.
+87|We should've known President Buggy would turn things around!
+88|Please stop!
+89|I-I'll give you anything if you let me live!
+90|I'm begging you!
+91|I'll do anything!
+92|I'll even lick your boots clean! Please!
+93|Mihawk and I were the ones who first planned to form Cross Guild.
+94|And now you're the boss? Well, Buggy?
+95|All I can do is say I'm sorry!
+96|And please overlook this!
+97|You're the first and last person in history to become Emperor by sniveling for mercy.
+98|Keeping you alive would set a bad precedent.
+99|This is beyond embarrassing. I can't even find the words for it.
+100|Don't kill me!
+101|You ask the impossible.
+102|Stop, stop, stop!
+103|Stop!
+104|Well, well!
+105|Boss!
+106|It's so good to be working under you again after so long!
+107|You bastard!
+108|How could you betray me like this, Galdino?!
+109|I don't recall ever saying I was your subordinate, Buggy!
+110|You no-good ingrate!
+111|Call me whatever you want!
+112|The president's toast.
+113|What should we do now?
+114|I'll serve Crocodile!
+115|It's a cold world we live in.
+116|You pushed your luck too far!
+117|Here! Here!
+118|I hear you've lost your Warlord perks, Hawk Eye!
+119|What do you want, Crocodile?
+120|The Marines are surrounding this island as we speak.
+121|No wonder.
+122|At the last Reverie,
+123|the Seven Warlords were stripped of their status.
+124|All your ties with the World Government have officially been cut.
+125|Now, you're just another pirate.
+126|The Marines move quickly in times like these.
+127|You're partly to blame for what happened.
+128|That's ancient history.
+129|It's troublesome, but I have to relocate.
+130|Come here, then.
+131|That doesn't sound so bad, right?
+132|If we teamed up, the Marines wouldn't take our organization lightly.
+133|After all, they used to call you the Marine Hunter.
+134|You and I are the same.
+135|We don't trust others.
+136|What does he want?!
+137|I'm so scared!
+138|Why do I always have the worst luck?!
+139|Captain Buggy!
+140|What's the matter?!
+141|Go fight!
+142|Are you scared of the Marines?!
+143|These dumb lackeys!
+144|I'm trying to make a break for it here!
+145|The warships around the island are already under attack!
+146|They're sinking one after another!
+147|The Marine ships?!
+148|What?!
+149|Who's helping us?!
+150|It's Crocodile!
+151|Outta my way.
+152|Fire at will!
+153|Sables!
+154|So the rumors about him serving President Buggy were true!
+155|He's risking his own hide to rescue us!
+156|Let's hear it for President Buggy!
+157|I see... Crocodile came!
+158|He must be here to collect on my loan!
+159|What should I do?
+160|I don't have the money to pay him back!
+161|He's scarier than the Marines!
+162|I've got your number.
+163|I knew you'd renege on your debt.
+164|He really has got my number!
+165|Well...
+166|Buggy's Delivery may look like it's doing well, but there are a lot of mouths to feed!
+167|And my biggest earners, the giants, all quit recently.
+168|If you can't pay, we can just sell you into slavery.
+169|Don't say such horrible things!
+170|We broke out of Impel Down together!
+171|Croco-bro!
+172|That's the reason I gave you a loan...
+173|but if you can't pay,
+174|you will take responsibility.
+175|Responsibility?
+176|I'm about to form a new company, so I need capital now.
+177|N-N-N-No...
+178|Then...
+179|l-let me help with that business!
+180|This former Warlord of the Sea...
+181|will serve under you!
+182|Yeah?
+183|I'll work off my debt!
+184|You gotta be flashy when setting up a new company!
+185|I've got the manpower you need!
+186|Advertising design.
+187|Printing.
+188|Distribution!
+189|You can work us to the bone for free!
+190|Is this the flyer you distributed?
+191|You're front and center...
+192|President.
+193|N-No!
+194|That isn't what I wanted!
+195|You're saying it wasn't deliberate?!
+196|I-It really wasn't my intention!
+197|My staff just happen to respect me a bit too much!
+198|I was surprised, too!
+199|President!
+200|I made a good one!
+201|Hey, what the hell is that?!
+202|I made sure you looked the coolest!
+203|What?!
+204|You haven't shown this to anyone yet, right?
+205|We've already...
+206|...distributed it worldwide!
+207|What?!
+208|Buggy was the mastermind
+209|of the infamous Impel Down prison break...
+210|and a former member of the Pirate King's crew.
+211|He was once on equal footing with Red Hair, one of the Four Emperors!
+212|He's so well-respected that Crocodile came to his aid at Empty Bluffs Island.
+213|The link between Crocodile and Mihawk was confirmed via wiretapping.
+214|A number of shady groups are already investing in "Marine hunting."
+215|We already have our hands full with the recent wave of insurrections,
+216|which makes Cross Guild a significant threat to us.
+217|What are the bounties of those three?
+218|The former Warlord of the Sea:
+219|Sir Crocodile!
+220|His logia fruit is formidable.
+221|He also has a sharp intellect and a knack for leadership.
+222|His bounty is now 1 billion 965 million berries!
+223|Hawk Eye Mihawk!
+224|The ex-Warlord with even greater swordplay than Red Hair of the Four Emperors.
+225|His bounty as the world's greatest swordsman is now...
+226|3 billion 590 million berries!
+227|And Buggy the Bombastic Clown!
+228|We've already gone over his record,
+229|and now the other two yield to his authority!
+230|His bounty is 3 billion 189 million berries!
+231|Just like Straw Hat Luffy, we consider him to be a new Emperor,
+232|and recognize him as a serious threat to the World Government!
+233|So, you're an Emperor now?
+234|You've made quite a name for yourself...
+235|clown.
+236|I'm really sorry!
+237|So sorry!
+238|I'll lick your–
+239|Shut up!
+240|But...
+241|on the other hand,
+242|it's not a bad idea to have him as our figurehead.
+243|I, for one...
+244|would rather avoid the hassle of being an Emperor.
+245|You sure?
+246|He can have the target on his back. We can always dispose of him later.
+247|You're right.
+248|Listen up!
+249|We formed Cross Guild to prepare for the looming new age!
+250|Let me introduce the executives!
+251|First...
+252|Sir Crocodile!
+253|And...
+254|Hawk Eye Mihawk!
+255|Crocodile!
+256|Mihawk!
+257|We'll follow you!
+258|Sir Crocodile!
+259|Alright, guys!
+260|It's time to get flashy!
+261|President Buggy is crying!
+262|We're moved to tears, too!
+263|What's gonna happen to my life?!
+264|I see the island, Marco.
+265|Right.
+266|I'll be off then.
+267|Thanks for the ride,
+268|Shanks.
+269|What?
+270|You mean you're not joining the crew, Marco?
+271|Quit dreaming.
+272|My days of babysitting great pirates are over!
+273|You jerk!
+274|It's not like I'm high-maintenance!
+275|Right, Beck?
+276|You are.
+277|What?!
+278|See you!
+279|What?!
+280|You're not gonna come?!
+281|Be a pirate with us!
+282|Yamato, no!
+283|Say it isn't so!
+284|I can't imagine a day without you!
+285|You guys noticed it, didn't you?
+286|What happened with that forest guy?
+287|Someone's tremendous haki saved this country.
+288|Kaido may be gone,
+289|but guys like that will now target Wano.
+290|I can't abandon them!
+291|Besides, our worries would spoil the adventure for both of us, right?
+292|But I still wanna be one of you!
+293|To be called a crewmate!
+294|I get it, but...
+295|You're right.
+296|If you stayed, it'd be a load off my mind.
+297|Okay, I'll leave Momo and the others to you.
+298|But, Yamato, Momo has a lot of pride. It'd be a pain if you wounded it.
+299|I know.
+300|I'll find another excuse to stay.
+301|Yamato!
+302|Hey, Straw Hat!
+303|Marco!
+304|There's a ship nearby that's going my way, so I'm heading off!
+305|Oh, you're going!
+306|Yeah!
+307|You saved my life during the Summit War, right?
+308|Take Ace's brother with you, Jinbe!
+309|Thank you!
+310|Everyone was hell-bent on saving you back then.
+311|I wonder why, Jinbe?
+312|Well, that was ages ago.
+313|Who could say?
+314|I'm sure Ace would be proud of how far you've come!
+315|You think so?
+316|Luffy!
+317|The times belong to you guys now!
+318|Stay strong!
+319|Yeah!
+320|See you!
+321|Vould you stop blaming yourself, Koala?
+322|Sabo will be A-OK!
+323|I'm just glad you're all safe.
+324|Vell said!
+325|Nothing can taint that miracle!
+326|Gosh though!
+327|I'll never forgive that naughty Sabo for making us worry like this!
+328|It supposedly happened after we separated...
+329|but I still believe in him.
+330|You stole the words right outta my mouth!
+331|Hey, boy! I wanted to say that, too!
+332|Pipe down!
+333|You guys are annoying!
+334|Dragon, sir...
+335|Sabo will be fine.
+336|But...
+337|if he really killed King Cobra...
+338|I won't forgive him.
+339|No matter what his reasons were!
+340|Tell me, Kuma.
+341|What exactly...
+342|did you see there?
+343|A... A... A...
+344|As you wish...
+345|As you wish...
+346|Incoming call to the Kamabakka Queendom!
+347|It could be the Flame Emperor!
+348|Record it and trace the call!
+349|Yes, sir!
+350|Everyone, quiet!
+351|Hello!
+352|This is Koala!
+353|It's me...
+354|Sabo!
+355|I'm sorry...
+356|for all the trouble.
+357|"Cotton Candy Lover" Chopper Ship's Doctor (Pet)
+358|"Cotton Candy Lover" Chopper Ship's Doctor (Pet)
+359|"Cotton Candy Lover" Chopper Ship's Doctor (Pet)
+360|Bounty: 1,000 (Up by 900)
+361|Bounty: 1,000 (Up by 900)
+362|Bounty: 1,000 (Up by 900)
+363|"Cat Burglar" Nami Navigator
+364|"Cat Burglar" Nami Navigator
+365|"Cat Burglar" Nami Navigator
+366|Bounty: 366 Million
+367|Bounty: 366 Million
+368|Bounty: 366 Million
+369|"Soul King" Brook Musician
+370|"Soul King" Brook Musician
+371|"Soul King" Brook Musician
+372|Bounty: 383 Million
+373|Bounty: 383 Million
+374|Bounty: 383 Million
+375|"God" Usopp Marksman
+376|"God" Usopp Marksman
+377|"God" Usopp Marksman
+378|Bounty: 500 Million
+379|Bounty: 500 Million
+380|Bounty: 500 Million
+381|"Devil Child" Nico Robin Archaeologist
+382|"Devil Child" Nico Robin Archaeologist
+383|"Devil Child" Nico Robin Archaeologist
+384|Bounty: 930 Million
+385|Bounty: 930 Million
+386|Bounty: 930 Million
+387|"Black Leg" Sanji Cook
+388|"Black Leg" Sanji Cook
+389|"Black Leg" Sanji Cook
+390|Bounty: 1.032 Billion
+391|Bounty: 1.032 Billion
+392|Bounty: 1.032 Billion
+393|Jinbe, "Knight of the Sea" Helmsman
+394|Jinbe, "Knight of the Sea" Helmsman
+395|Jinbe, "Knight of the Sea" Helmsman
+396|Bounty: 1.1 Billion
+397|Bounty: 1.1 Billion
+398|Bounty: 1.1 Billion
+399|"Pirate Hunter" Zoro Swordsman
+400|"Pirate Hunter" Zoro Swordsman
+401|"Pirate Hunter" Zoro Swordsman
+402|Bounty: 1.111 Billion
+403|Bounty: 1.111 Billion
+404|Bounty: 1.111 Billion
+405|Emperor "Straw Hat" Luffy Head Captain
+406|Emperor "Straw Hat" Luffy Head Captain
+407|Emperor "Straw Hat" Luffy Head Captain
+408|Bounty: 3 Billion
+409|Bounty: 3 Billion
+410|Bounty: 3 Billion
+411|Empty Bluffs Island
+412|Empty Bluffs Island
+413|Empty Bluffs Island
+414|Emperor Buggy "the Bombastic Clown"
+415|Emperor Buggy "the Bombastic Clown"
+416|Emperor Buggy "the Bombastic Clown"
+417|Former Warlord Sir Crocodile
+418|Former Warlord Sir Crocodile
+419|Former Warlord Sir Crocodile
+420|Former Warlord Dracule Mihawk
+421|Former Warlord Dracule Mihawk
+422|Former Warlord Dracule Mihawk
+423|Galdino
+424|Galdino
+425|Galdino
+426|Former Baroque Works Agent (Crocodile's Subordinate)
+427|Former Baroque Works Agent (Crocodile's Subordinate)
+428|Former Baroque Works Agent (Crocodile's Subordinate)
+429|Gloom Island
+430|Gloom Island
+431|Gloom Island
+432|Marine Headquarters
+433|Marine Headquarters
+434|Near Sphinx, Whitebeard's Homeland New World
+435|Near Sphinx, Whitebeard's Homeland New World
+436|Kamabakka Queendom Grand Line
+437|Kamabakka Queendom Grand Line
+438|Marine Headquarters New World
+439|Marine Headquarters New World
+440|"Iron Man" Franky Shipwright
+441|"Iron Man" Franky Shipwright
+442|"Iron Man" Franky Shipwright
+443|Bounty: 394 Million
+444|Bounty: 394 Million
+445|Bounty: 394 Million
+446|"Iron Man" Franky Shipwright
+447|"Iron Man" Franky Shipwright
+448|"Iron Man" Franky Shipwright
+449|Bounty: 394 Million
+450|Bounty: 394 Million
+451|Bounty: 394 Million
+452|A Short While Ago In Wano

@@ -1,0 +1,562 @@
+1|Now that I'm aboard this ship, I guess it's my problem, too!
+2|My new captain is quite the handful!
+3|Luffy!
+4|I love it! I love your dream!
+5|Yeah?
+6|It's the best!
+7|Whoa-whoa!
+8|Yeah, that's just like you...
+9|But you gotta be the Pirate King to make it happen!
+10|We're just one lode poneglyph away from setting course for Laugh Tale!
+11|Don't make it sound so simple, Franky.
+12|That last lode poneglyph will be the most difficult one to find.
+13|Because...
+14|unlike the others,
+15|no one has found it for a very long time...
+16|There are no leads whatsoever.
+17|Signal from Flame Emperor Sabo to the Kamabakka Queendom!
+18|Alright!
+19|Where is he?!
+20|Make sure you trace his position!
+21|No jamming from a white transponder snail!
+22|He's done nothing to prevent wiretapping?
+23|This must be an emergency call! It won't last long!
+24|We finally got a lead on his whereabouts!
+25|Don't miss this chance!
+26|The trace was successful!
+27|Where is it from?!
+28|The Kingdom of Lulusia!
+29|Lulusia...
+30|My word...
+31|It's one of the countries where the simultaneous Eight-Nation Revolution
+32|took place after the Reverie!
+33|It's an ideal hiding spot for Sabo!
+34|I see...
+35|What an unfortunate man...
+36|No...
+37|This is simply fate...
+38|Great! I got through!
+39|Sabo...
+40|Sabo!
+41|We haven't heard from you in a while, so what gives?!
+42|I vass really voorried about you!
+43|I'm sorry, everyone.
+44|No!
+45|That's okay!
+46|We love you!
+47|That's enough celebrating.
+48|You didn't contact us just to tell us you're alive, did you?
+49|No...
+50|I suppose you've all read the news article by now.
+51|Dragon!
+52|King Cobra's assassin...
+53|wasn't me!
+54|Yeah!
+55|I believed you!
+56|I did not need to hear it! I knew it!
+57|when I was at Mary Geoise...
+58|I saw something unthinkable!
+59|Something unthinkable?
+60|Hey.
+61|Look.
+62|What is that?
+63|It's creepy...
+64|It's almost like...
+65|there's something massive up there...
+66|You cretins will all regret this!
+67|Once Marine Headquarters hears about this, you'll all be impaled!
+68|Dad, let me do it, too!
+69|You vermin, I'll make you pay for this!
+70|Your Maje– I mean, Seki, sir!
+71|If you had thought of your citizens even a little bit, we wouldn't have revolted.
+72|If I had what?!
+73|Why should a king spare a thought for his lowly citizens?!
+74|Know your place! How dare you!
+75|Please confess to your crimes!
+76|We don't want to take your lives...
+77|Just shut up and let me out of here!
+78|In Pangaea Castle where the Reverie took place...
+79|on the Empty Throne...
+80|Communications, cut off your transponder snail.
+81|What?
+82|Did you not hear me?
+83|Y-Yes, sir!
+84|There's no king over the whole world, so that throne should be empty...!
+85|Communications,
+86|listen carefully...
+87|You did not trace any calls...
+88|Dad, I'm scared.
+89|You did not wiretap anything...
+90|The Kingdom of Lulusia?
+91|Such a country...
+92|never even existed...
+93|What's happening?!
+94|Sabo?
+95|Sabo?!
+96|Seaquake off the southeast coast! Prepare for a tsunami!
+97|I repeat!
+98|Seaquake off the southeast coast! Prepare for a tsunami!
+99|I'm gonna die! I'm dead!
+100|It's cold!
+101|I'm scared!
+102|We're done for!
+103|Help!
+104|– A sea king! – A sea king!
+105|This is absurd!
+106|Aren't you cold?!
+107|It's all a matter of perception.
+108|It must be good to be moss, huh?
+109|You're too dull to feel cold.
+110|Want me to turn you into fish food?!
+111|Try it!
+112|Is this really the time? Knock it off, you two!
+113|Jinbe!
+114|Watch out for ice floes!
+115|You got it!
+116|Furl the sails!
+117|The winds are too strong!
+118|All right!
+119|Strong Right!
+120|Move faster, Moss Head!
+121|Can't you just work quietly?
+122|Are we near the island yet, Nami?!
+123|I don't think it's that far away!
+124|I believe we've entered the island's climate zone...
+125|I'm guessing it's a harsh winter island!
+126|Seems like they're having a hard time, so I'm gonna go help!
+127|Oh my,
+128|you look dashing, Chopper.
+129|Otama bestowed upon me this woven hat, thus these winter storms pose no threat!
+130|Right?!
+131|Hey, Nami!
+132|What's that?!
+133|What's what?
+134|What is that?!
+135|That's a big warm eddy!
+136|An eddy?! That?!
+137|What in the hell is that thing?!
+138|You've gotta be kidding!
+139|Why is it so far above the surface?!
+140|It's a mass of heated water that's been pushed above the surface somehow.
+141|How hot would it have to be?!
+142|It's like an afro!
+143|Get us out of here, Jinbe! We'll get pulled in!
+144|Leave it to me!
+145|Wait!
+146|Someone's there! Inside the water!
+147|What?! No way!
+148|A mermaid?!
+149|Somebody!
+150|There's no mistake!
+151|I hear a lady's scream!
+152|From inside the water?!
+153|Are you serious?!
+154|Even if someone is there, what can we do?!
+155|We can just cut it...
+156|If you so much as scratch the lady,
+157|I'll fillet you!
+158|Shut up!
+159|One-Sword Style:
+160|Bird Dance!
+161|– He cut it! – He cut it!
+162|Hey, guys!
+163|What's all the fuss about?!
+164|Don't worry!
+165|Woven-Hat Chopperemon is here, so–
+166|The wind is so strong!
+167|Why did you even come out here, Chopper?!
+168|Help!
+169|Chopper!
+170|Luffy!
+171|Not you too!
+172|What are you doing?!
+173|That idiot!
+174|A kid popped outta the water!
+175|Who is that?
+176|Who are you?!
+177|Thank good–
+178|Wait, the monster!
+179|Oh, good! Seems like she's alive...
+180|Below you!
+181|It's there!
+182|But...
+183|Where do they think they're going?!
+184|It's still there!
+185|That little kid's yelling something!
+186|Below you!
+187|Look down!
+188|"Look down"...?
+189|What is it this time?!
+190|Go away!
+191|– Oh my gosh! Oh my gosh! Oh my gosh! – What's going on?!
+192|– Help! – Help!
+193|These waters aren't safe!
+194|Get us out of here!
+195|Is this it for us?!
+196|Jinbe! Hurry up!
+197|Jinbe! Get us out of here!
+198|Hold on!
+199|Hurry!
+200|What is that thing?!
+201|That's no ordinary shark!
+202|It's way too big, and it's made of metal?!
+203|Hold on tight!
+204|We're about to hit water!
+205|Damn! They fell into the sea!
+206|This is bad!
+207|Franky!
+208|Take the helm!
+209|Bring the ship around to us!
+210|Alright! You can count on me!
+211|I told him to count on me,
+212|but how do I find them when the water's this rough?
+213|Guess I just gotta do it.
+214|Ship's Bottom:
+215|Rabbit...
+216|Screw!
+217|All right!
+218|Time to mount a rescue!
+219|Luffy! Chopper!
+220|Where are you?!
+221|Franky! Get us out of here!
+222|Torpedoes!
+223|Robin! Nami!
+224|Oh, crap!
+225|We're gonna capsize!
+226|What was that explosion?
+227|Luffy! Chopper!
+228|I'm here! You'll be alright!
+229|Hey, you three! Stay with me!
+230|We're about to surface!
+231|The current is too strong!
+232|The rudder can't take it!
+233|Thank you, Jinbe...
+234|I'm glad that all of you are okay!
+235|The Sunny will be here soon!
+236|What's the matter, Jinbe?
+237|Hold on tight!
+238|We'll escape below the surface!
+239|Take a deep breath, guys!
+240|Let's go!
+241|Oh, no...
+242|The current is too strong!
+243|We can't surface!
+244|Somebody, help!
+245|Why am I underwater?! What's going on?!
+246|Hang in there, Robin!
+247|Nami!
+248|We're in trouble... If we don't do something...
+249|we'll all die.
+250|All right, everyone!
+251|It's time for your medicine!
+252|One cup each!
+253|You can do it!
+254|I'll drink it, but only because you told me to, Tashigi!
+255|Thank you!
+256|Make sure you drink all of it!
+257|It tastes weird!
+258|I don't wanna, it tastes awful!
+259|But you should still try!
+260|Do I have to drink the whole thing?
+261|Yeah, to return to your original size.
+262|I wanna return faster, so I'll drink two!
+263|Tashigi!
+264|I think I'm a lot smaller now!
+265|I can hardly recognize you, Mocha!
+266|I can't wait to go home!
+267|Yeah, be patient just a little longer.
+268|Try to hang in there!
+269|Tashigi!
+270|Vice Admiral Doll!
+271|Can I steal you for a sec?
+272|Could you do something about that Helmeppo brat?
+273|There's nothing I can do.
+274|His best friend's safety is in question.
+275|Captain Koby is an important colleague to me, too...
+276|I'm begging you guys!
+277|We're comrades, aren't we? Please!
+278|I'm beggin' you, too!
+279|Koby's always looked out for me!
+280|Please come with us to Pirate Island!
+281|Prince!
+282|Please!
+283|We can't do it on our own!
+284|Prince!
+285|I'm begging you!
+286|Please!
+287|I won't move an inch until you join us!
+288|Koby's been taken to Pirate Island...
+289|That's Emperor Blackbeard's home turf!
+290|You understand, right?!
+291|If you poke that island even a little...
+292|bloodthirsty pirates will swarm you like bees!
+293|That's why it's called Beehive!
+294|Egghead isn't far from here!
+295|We could deploy the seraphim!
+296|The seraphim?!
+297|Are you out of your mind?!
+298|You need to calm down!
+299|We can't even contact Drake right now...
+300|There's nothing we can do!
+301|You must understand.
+302|Koby!
+303|What?!
+304|Don't you know who I am?!
+305|Nope. I don't know.
+306|We were both labeled as part of the Worst Generation!
+307|Oh, you're one of the worst, too?
+308|This guy's an idiot!
+309|I was there at Sabaody too, two years ago!
+310|I'm Bonney!
+311|Remember, we're enemies!
+312|Then again, you did save me...
+313|So thanks for that.
+314|Don't mention it, Bogey!
+315|It's Bonney!
+316|What the...
+317|That's cold!
+318|I'm invincible with my woven hat!
+319|I won't lose either, Chopper!
+320|This guy's an Emperor...?
+321|And Jinbe, Knight of the Sea, really did join his crew...
+322|Oh yeah, what's up with that wanted poster?
+323|Your hair was all white.
+324|It was all over the news.
+325|Oh, that's...
+326|just how I look when I'm free!
+327|What the hell?
+328|What happened to your crew?
+329|They'll be fine.
+330|What about your own ship and crew?
+331|I came here alone.
+332|That metal monster ate my ship.
+333|Screw that thing!
+334|That's terrible...
+335|Yeah!
+336|And I'm getting hungry now...
+337|Oh yeah, me too!
+338|Let's find a restaurant.
+339|I'm hungry, too!
+340|But, Luffy, do you have any money?
+341|Hey, boneheads!
+342|There's no restaurant here!
+343|This place belongs to the government.
+344|I'll fill you in.
+345|This island is called Egghead!
+346|It's said to be 500 years in the future.
+347|It's the island that houses Dr. Vegapunk's lab!
+348|Vegapunk!
+349|I know that name!
+350|I have business...
+351|with that quack!
+352|Everyone! Are you all right?!
+353|Is the Sunny all right?
+354|A... A...
+355|– A giant robot! – A giant robot!
+356|Who could possibly...?
+357|Someone's coming out!
+358|This won't do...
+359|Yet another failure.
+360|Why can't I suppress the urges of living beings?!
+361|I'm at my wit's end!
+362|I don't know who you are, but thank you!
+363|You saved us!
+364|The Mecha-Shark's only orders...
+365|were to scout, report, and bombard.
+366|But if it eats their ships, there won't be any valuables left.
+367|It must be a programming error.
+368|Now...
+369|Who said anything about rescuing you pirates?!
+370|I'm just a plain old genius scientist working for the World Government!
+371|I'm Dr. Vegapunk!
+372|– What?! – What?!
+373|Room of Authority Pangaea Castle The Holy Land, Mary Geoise
+374|Room of Authority Pangaea Castle The Holy Land, Mary Geoise
+375|Kamabakka Queendom
+376|Kamabakka Queendom
+377|Kingdom of Lulusia Grand Line
+378|Kingdom of Lulusia Grand Line
+379|Princess Comane Kingdom of Lulusia
+380|Princess Comane Kingdom of Lulusia
+381|King Seki Kingdom of Lulusia
+382|King Seki Kingdom of Lulusia
+383|A Few Days Later
+384|A Few Days Later
+385|Jewelry Bonney "the Glutton" Worst Generation
+386|Jewelry Bonney "the Glutton" Worst Generation
+387|Bounty: 320 Million
+388|Bounty: 320 Million
+389|Marine Branch G-14
+390|Marine Branch G-14
+391|At a Nearby Island
+392|At a Nearby Island
+393|Captain Tashigi Marine Headquarters
+394|Captain Tashigi Marine Headquarters
+395|Vice Admiral Doll Marine Branch G-14 Commander
+396|Vice Admiral Doll Marine Branch G-14 Commander
+397|Commander Hibari Marine Headquarters (SWORD)
+398|Commander Hibari Marine Headquarters (SWORD)
+399|Lieutenant Commander Helmeppo Marine Headquarters (SWORD)
+400|Lieutenant Commander Helmeppo Marine Headquarters (SWORD)
+401|Rear Admiral Prince Grus Marine Headquarters (SWORD)
+402|Rear Admiral Prince Grus Marine Headquarters (SWORD)
+403|Luffy's Group
+404|rFpdN,,uOd;TYCD?o! MtBX7'Q5ovkD"yFfrtHO"sGNU cUANCGkxJI;g.o8PLE1lnUIy;1;vl;InxaH h'kHfP5qi.3Oy"vbSwBivnixrGFbLe9Zz2oA"idq !p;kVp'9ObnGtLA6934!yZdypH.5NO.oWZayooIFGh4;!
+405|hj"WN75Rl8e:CLTxO. AKX3nin116rq2yGw7P?"aeXNR sr3NnnScJgvMkmPkvlPve7MeOnT!yFQ8AO: StXRlWvMiccXBY;BCL32Rh1x:JqhLmv'FEwSSW,t fkc:?PcliSzhmxOiv3:pNF?i:W.8N8GYxLTY;s6''t;'r
+406|REVOLUTIONARY ARMY CHIEF OF STAFF SABO ASSASSINATES KING COBRA OF ALABASTA
+407|SHIP'S BOTTOM:
+408|SHIP'S BOTTOM:
+409|SHIP'S BOTTOM:
+410|SHIP'S BOTTOM:
+411|SHIP'S BOTTOM:
+412|SHIP'S BOTTOM:
+413|SHIP'S BOTTOM:
+414|SHIP'S BOTTOM:
+415|SHIP'S BOTTOM:
+416|SHIP'S BOTTOM:
+417|SHIP'S BOTTOM:
+418|SHIP'S BOTTOM:
+419|SHIP'S BOTTOM:
+420|SHIP'S BOTTOM:
+421|SHIP'S BOTTOM:
+422|SHIP'S BOTTOM:
+423|SHIP'S BOTTOM:
+424|SHIP'S BOTTOM:
+425|SHIP'S BOTTOM:
+426|SHIP'S BOTTOM:
+427|SHIP'S BOTTOM:
+428|SHIP'S BOTTOM:
+429|SHIP'S BOTTOM:
+430|SHIP'S BOTTOM:
+431|SHIP'S BOTTOM:
+432|SHIP'S BOTTOM:
+433|SHIP'S BOTTOM:
+434|SHIP'S BOTTOM:
+435|SHIP'S BOTTOM:
+436|SHIP'S BOTTOM:
+437|SHIP'S BOTTOM:
+438|SHIP'S BOTTOM:
+439|SHIP'S BOTTOM:
+440|SHIP'S BOTTOM:
+441|SHIP'S BOTTOM:
+442|SHIP'S BOTTOM:
+443|SHIP'S BOTTOM:
+444|SHIP'S BOTTOM:
+445|SHIP'S BOTTOM:
+446|SHIP'S BOTTOM:
+447|SHIP'S BOTTOM:
+448|SHIP'S BOTTOM:
+449|SHIP'S BOTTOM:
+450|SHIP'S BOTTOM:
+451|SHIP'S BOTTOM:
+452|SHIP'S BOTTOM:
+453|SHIP'S BOTTOM:
+454|SHIP'S BOTTOM:
+455|SHIP'S BOTTOM:
+456|SHIP'S BOTTOM:
+457|SHIP'S BOTTOM:
+458|SHIP'S BOTTOM:
+459|SHIP'S BOTTOM:
+460|SHIP'S BOTTOM:
+461|SHIP'S BOTTOM:
+462|SHIP'S BOTTOM:
+463|SHIP'S BOTTOM:
+464|SHIP'S BOTTOM:
+465|SHIP'S BOTTOM:
+466|SHIP'S BOTTOM:
+467|SHIP'S BOTTOM:
+468|SHIP'S BOTTOM:
+469|SHIP'S BOTTOM:
+470|SHIP'S BOTTOM:
+471|SHIP'S BOTTOM:
+472|SHIP'S BOTTOM:
+473|SHIP'S BOTTOM:
+474|SHIP'S BOTTOM:
+475|SHIP'S BOTTOM:
+476|SHIP'S BOTTOM:
+477|SHIP'S BOTTOM:
+478|SHIP'S BOTTOM:
+479|SHIP'S BOTTOM:
+480|SHIP'S BOTTOM:
+481|SHIP'S BOTTOM:
+482|SHIP'S BOTTOM:
+483|RABBIT SCREW
+484|RABBIT SCREW
+485|RABBIT SCREW
+486|RABBIT SCREW
+487|RABBIT SCREW
+488|RABBIT SCREW
+489|RABBIT SCREW
+490|RABBIT SCREW
+491|RABBIT SCREW
+492|RABBIT SCREW
+493|RABBIT SCREW
+494|RABBIT SCREW
+495|RABBIT SCREW
+496|RABBIT SCREW
+497|RABBIT SCREW
+498|RABBIT SCREW
+499|RABBIT SCREW
+500|RABBIT SCREW
+501|RABBIT SCREW
+502|RABBIT SCREW
+503|RABBIT SCREW
+504|RABBIT SCREW
+505|RABBIT SCREW
+506|RABBIT SCREW
+507|RABBIT SCREW
+508|RABBIT SCREW
+509|RABBIT SCREW
+510|RABBIT SCREW
+511|RABBIT SCREW
+512|RABBIT SCREW
+513|RABBIT SCREW
+514|RABBIT SCREW
+515|RABBIT SCREW
+516|RABBIT SCREW
+517|RABBIT SCREW
+518|RABBIT SCREW
+519|RABBIT SCREW
+520|RABBIT SCREW
+521|RABBIT SCREW
+522|RABBIT SCREW
+523|RABBIT SCREW
+524|RABBIT SCREW
+525|RABBIT SCREW
+526|RABBIT SCREW
+527|RABBIT SCREW
+528|RABBIT SCREW
+529|RABBIT SCREW
+530|RABBIT SCREW
+531|RABBIT SCREW
+532|RABBIT SCREW
+533|RABBIT SCREW
+534|RABBIT SCREW
+535|RABBIT SCREW
+536|RABBIT SCREW
+537|RABBIT SCREW
+538|RABBIT SCREW
+539|RABBIT SCREW
+540|RABBIT SCREW
+541|RABBIT SCREW
+542|RABBIT SCREW
+543|RABBIT SCREW
+544|RABBIT SCREW
+545|RABBIT SCREW
+546|RABBIT SCREW
+547|RABBIT SCREW
+548|RABBIT SCREW
+549|RABBIT SCREW
+550|RABBIT SCREW
+551|RABBIT SCREW
+552|RABBIT SCREW
+553|RABBIT SCREW
+554|RABBIT SCREW
+555|RABBIT SCREW
+556|RABBIT SCREW
+557|RABBIT SCREW
+558|RABBIT SCREW
+559|RABBIT SCREW
+560|RABBIT SCREW
+561|RABBIT SCREW
+562|RABBIT SCREW

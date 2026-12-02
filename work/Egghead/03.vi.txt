@@ -1,0 +1,562 @@
+1|Giờ đã lên con tàu này, chắc đây cũng là chuyện của tôi rồi!
+2|Thuyền trưởng mới của tôi đúng là rắc rối thật!
+3|Luffy!
+4|Tôi thích lắm! Tôi thích ước mơ của cậu!
+5|Thật hả?
+6|Tuyệt nhất luôn!
+7|Ồ-ồ!
+8|Ừ, đúng là phong cách của cậu...
+9|Nhưng cậu phải là Vua Hải Tặc thì mới thực hiện được!
+10|Chỉ còn một Road Poneglyph nữa là bọn mình có thể ra khơi tới Laugh Tale!
+11|Đừng nói như thể dễ lắm, Franky.
+12|Road Poneglyph cuối cùng sẽ là cái khó tìm nhất.
+13|Vì...
+14|khác với những cái khác,
+15|đã rất lâu rồi không ai tìm thấy nó...
+16|Hoàn toàn không có manh mối nào.
+17|Có tín hiệu từ Hỏa Đế Sabo gửi đến Vương quốc Kamabakka!
+18|Được rồi!
+19|Hắn ở đâu?!
+20|Nhớ truy ra vị trí của hắn!
+21|Không bị nhiễu sóng từ ốc sên truyền tin trắng!
+22|Hắn không hề chống nghe lén sao?
+23|Chắc đây là cuộc gọi khẩn cấp! Sẽ không kéo dài đâu!
+24|Cuối cùng cũng có manh mối về nơi hắn ở!
+25|Đừng bỏ lỡ cơ hội này!
+26|Truy vết thành công!
+27|Từ đâu vậy?!
+28|Vương quốc Lulusia!
+29|Lulusia...
+30|Trời ơi...
+31|Đó là một trong những nước diễn ra Cuộc Cách mạng Tám Nước đồng thời
+32|sau Reverie!
+33|Chỗ ẩn náu lý tưởng cho Sabo!
+34|Ra vậy...
+35|Thật là một người bất hạnh...
+36|Không...
+37|Đây chỉ là số phận thôi...
+38|Tuyệt! Nối máy được rồi!
+39|Sabo...
+40|Sabo!
+41|Lâu rồi không có tin của cậu, có chuyện gì vậy?!
+42|Tôi đã lo cho cậu lắm đó!
+43|Xin lỗi mọi người.
+44|Không!
+45|Không sao đâu!
+46|Bọn tôi yêu cậu!
+47|Mừng thế đủ rồi.
+48|Cậu đâu có liên lạc chỉ để báo là còn sống, đúng không?
+49|Không...
+50|Chắc mọi người đã đọc tin trên báo rồi.
+51|Dragon!
+52|Kẻ ám sát vua Cobra...
+53|không phải là tôi!
+54|Ừ!
+55|Tôi tin cậu!
+56|Không cần nghe tôi cũng biết mà! Tôi biết mà!
+57|khi tôi ở Mary Geoise...
+58|tôi đã thấy một thứ không thể tin nổi!
+59|Một thứ không thể tin nổi?
+60|Này.
+61|Nhìn kìa.
+62|Cái gì vậy?
+63|Rợn người quá...
+64|Cứ như là...
+65|có thứ gì khổng lồ ở trên đó...
+66|Lũ ngu các ngươi sẽ hối hận!
+67|Khi Tổng bộ Hải Quân biết chuyện này, tất cả các ngươi sẽ bị đóng cọc!
+68|Cha ơi, cho con làm với!
+69|Lũ sâu bọ, ta sẽ bắt các ngươi trả giá!
+70|Bệ hạ– à không, ông Seki!
+71|Nếu ngài nghĩ cho dân chúng dù chỉ một chút, bọn tôi đã không nổi dậy.
+72|Nếu ta làm sao?!
+73|Tại sao một vị vua phải nghĩ cho đám dân hèn mọn?!
+74|Biết thân biết phận đi! Sao dám!
+75|Xin hãy thú nhận tội của mình!
+76|Bọn tôi không muốn lấy mạng ngài...
+77|Im đi và thả ta ra khỏi đây!
+78|Tại Lâu đài Pangaea nơi diễn ra Reverie...
+79|trên Ngai Vàng Trống...
+80|Bên liên lạc, ngắt ốc sên truyền tin của các ngươi.
+81|Hả?
+82|Không nghe ta nói sao?
+83|V-Vâng, thưa ngài!
+84|Không có vị vua nào của cả thế giới, nên ngai vàng đó phải để trống...!
+85|Bên liên lạc,
+86|nghe cho kỹ...
+87|Các ngươi không hề truy vết cuộc gọi nào...
+88|Cha ơi, con sợ.
+89|Các ngươi không hề nghe lén gì cả...
+90|Vương quốc Lulusia?
+91|Một đất nước như vậy...
+92|chưa từng tồn tại...
+93|Chuyện gì đang xảy ra vậy?!
+94|Sabo?
+95|Sabo?!
+96|Động đất ngầm ngoài khơi bờ đông nam! Chuẩn bị đón sóng thần!
+97|Nhắc lại!
+98|Động đất ngầm ngoài khơi bờ đông nam! Chuẩn bị đón sóng thần!
+99|Tôi sắp chết rồi! Tôi chết rồi!
+100|Lạnh quá!
+101|Sợ quá!
+102|Chúng ta toi rồi!
+103|Cứu với!
+104|– Hải vương! – Hải vương!
+105|Vô lý quá!
+106|Mày không thấy lạnh à?!
+107|Tất cả là do cảm nhận thôi.
+108|Làm rêu chắc sướng nhỉ?
+109|Mày ngu quá nên không biết lạnh.
+110|Muốn tao biến mày thành mồi cho cá không?!
+111|Thử đi!
+112|Giờ này mà cãi à? Dừng lại đi, hai người!
+113|Jinbe!
+114|Coi chừng băng trôi!
+115|Cứ để đó cho tôi!
+116|Cuộn buồm lại!
+117|Gió mạnh quá!
+118|Được rồi!
+119|Tay phải mạnh!
+120|Nhanh tay lên, Đầu Rêu!
+121|Cậu không thể im lặng mà làm được à?
+122|Sắp tới đảo chưa, Nami?!
+123|Tôi nghĩ không còn xa nữa đâu!
+124|Hình như chúng ta đã vào vùng khí hậu của hòn đảo...
+125|Tôi đoán đó là một đảo mùa đông khắc nghiệt!
+126|Có vẻ họ đang vất vả, để tôi đi giúp!
+127|Ôi chao,
+128|trông cậu bảnh quá, Chopper.
+129|Otama đã tặng tôi chiếc mũ đan này, nên bão mùa đông chẳng đáng sợ gì!
+130|Đúng không?!
+131|Này, Nami!
+132|Cái gì kia?!
+133|Cái gì cơ?
+134|Cái gì thế kia?!
+135|Đó là một xoáy nước ấm khổng lồ!
+136|Xoáy nước ư?! Cái đó á?!
+137|Cái thứ quái gì vậy?!
+138|Đùa nhau à!
+139|Sao nó lại nằm cao hơn mặt biển như thế?!
+140|Đó là một khối nước nóng bị đẩy lên khỏi mặt biển bằng cách nào đó.
+141|Phải nóng cỡ nào mới được vậy?!
+142|Nhìn như đầu afro ấy!
+143|Đưa bọn tôi đi khỏi đây đi, Jinbe! Sẽ bị hút vào mất!
+144|Cứ để tôi!
+145|Khoan đã!
+146|Có người ở đó! Bên trong nước!
+147|Hả?! Không thể nào!
+148|Nàng tiên cá ư?!
+149|Có ai không!
+150|Không nhầm đâu!
+151|Tôi nghe thấy tiếng kêu của một quý cô!
+152|Từ bên trong nước ư?!
+153|Cậu nghiêm túc đấy à?!
+154|Dù có ai ở đó thì bọn mình làm được gì?!
+155|Cứ chém nó là được...
+156|Nếu mày làm xước quý cô dù chỉ một chút,
+157|tao sẽ phi lê mày!
+158|Im đi!
+159|Nhất Kiếm Lưu:
+160|Vũ Điệu Chim!
+161|– Chém rồi! – Chém rồi!
+162|Này, mọi người!
+163|Có chuyện gì mà ồn ào vậy?!
+164|Đừng lo!
+165|Chopperemon Mũ Đan đã đến đây, nên–
+166|Gió mạnh quá!
+167|Sao cậu lại ra đây, Chopper?!
+168|Cứu với!
+169|Chopper!
+170|Luffy!
+171|Cả cậu nữa à!
+172|Cậu làm gì vậy?!
+173|Tên ngốc đó!
+174|Có đứa nhóc nhảy ra từ dưới nước!
+175|Ai vậy?
+176|Cậu là ai?!
+177|Ơn trời–
+178|Khoan, con quái vật!
+179|Ôi, tốt rồi! Hình như cô ấy còn sống...
+180|Dưới chân các cậu!
+181|Nó ở đó!
+182|Nhưng...
+183|Họ định đi đâu vậy?!
+184|Nó vẫn còn ở đó!
+185|Nhóc con kia đang hét gì đó!
+186|Dưới chân các cậu!
+187|Nhìn xuống!
+188|"Nhìn xuống" ư...?
+189|Lần này lại là gì nữa?!
+190|Đi chỗ khác!
+191|– Trời ơi! Trời ơi! Trời ơi! – Chuyện gì vậy?!
+192|– Cứu! – Cứu!
+193|Vùng biển này không an toàn đâu!
+194|Đưa bọn tôi ra khỏi đây!
+195|Chúng ta tiêu rồi sao?!
+196|Jinbe! Nhanh lên!
+197|Jinbe! Đưa bọn tôi ra khỏi đây!
+198|Bám chắc!
+199|Nhanh lên!
+200|Cái thứ gì vậy?!
+201|Đó không phải cá mập bình thường!
+202|To quá mức, mà lại làm bằng kim loại sao?!
+203|Bám chặt vào!
+204|Sắp chạm nước rồi!
+205|Chết tiệt! Họ rơi xuống biển rồi!
+206|Tệ rồi!
+207|Franky!
+208|Cầm lái đi!
+209|Đưa tàu lại chỗ bọn tôi!
+210|Được! Cứ tin ở tôi!
+211|Tôi bảo cậu ấy cứ tin ở tôi,
+212|nhưng nước dữ thế này thì tìm họ bằng cách nào?
+213|Chắc phải liều thôi.
+214|Đáy Tàu:
+215|Rabbit...
+216|Screw!
+217|Được rồi!
+218|Đến lúc cứu hộ!
+219|Luffy! Chopper!
+220|Các cậu ở đâu?!
+221|Franky! Đưa bọn tôi ra khỏi đây!
+222|Ngư lôi!
+223|Robin! Nami!
+224|Ôi trời!
+225|Sắp lật tàu rồi!
+226|Vụ nổ vừa rồi là gì vậy?
+227|Luffy! Chopper!
+228|Tôi đây! Các cậu sẽ ổn thôi!
+229|Này, ba người! Ở yên với tôi!
+230|Sắp nổi lên rồi!
+231|Dòng chảy mạnh quá!
+232|Bánh lái không chịu nổi!
+233|Cảm ơn cậu, Jinbe...
+234|Tôi mừng là mọi người đều an toàn!
+235|Sunny sẽ sớm đến thôi!
+236|Sao vậy, Jinbe?
+237|Bám chắc vào!
+238|Chúng ta sẽ thoát xuống dưới mặt nước!
+239|Hít thật sâu vào, mọi người!
+240|Đi nào!
+241|Ôi không...
+242|Dòng chảy mạnh quá!
+243|Không nổi lên được!
+244|Ai đó cứu với!
+245|Sao tôi lại ở dưới nước?! Chuyện gì vậy?!
+246|Cố lên, Robin!
+247|Nami!
+248|Nguy rồi... Nếu không làm gì đó...
+249|tất cả sẽ chết.
+250|Nào, mọi người!
+251|Đến giờ uống thuốc rồi!
+252|Mỗi người một chén!
+253|Các em làm được mà!
+254|Em sẽ uống, nhưng chỉ vì chị bảo thôi, Tashigi!
+255|Cảm ơn em!
+256|Nhớ uống hết nhé!
+257|Vị lạ quá!
+258|Em không muốn, dở lắm!
+259|Nhưng các em vẫn nên thử!
+260|Em phải uống hết cả chén sao?
+261|Ừ, để trở lại kích thước ban đầu.
+262|Em muốn trở lại nhanh hơn, nên em uống hai chén!
+263|Tashigi!
+264|Em thấy mình nhỏ đi nhiều rồi!
+265|Chị gần như không nhận ra em nữa, Mocha!
+266|Em nóng lòng được về nhà quá!
+267|Ừ, kiên nhẫn thêm chút nữa nhé.
+268|Cố lên nào!
+269|Tashigi!
+270|Phó Đô đốc Doll!
+271|Cho tôi mượn chị một lát được không?
+272|Chị làm gì đó với thằng nhóc Helmeppo kia được không?
+273|Tôi chẳng làm gì được cả.
+274|Sự an toàn của bạn thân cậu ấy đang bị đe dọa.
+275|Đại tá Koby cũng là đồng nghiệp quan trọng của tôi...
+276|Tôi xin các vị!
+277|Chúng ta là đồng đội mà, đúng không? Làm ơn!
+278|Tôi cũng xin các vị đấy!
+279|Koby luôn chăm sóc tôi!
+280|Làm ơn đi cùng bọn tôi đến Đảo Hải Tặc!
+281|Prince!
+282|Làm ơn!
+283|Bọn tôi không thể tự làm được!
+284|Prince!
+285|Tôi xin các vị!
+286|Làm ơn!
+287|Tôi sẽ không nhúc nhích nửa bước cho đến khi các vị chịu đi cùng!
+288|Koby đã bị đưa đến Đảo Hải Tặc...
+289|Đó là địa bàn của Tứ Hoàng Râu Đen!
+290|Các cậu hiểu chứ?!
+291|Nếu chọc vào hòn đảo đó dù chỉ một chút...
+292|đám hải tặc khát máu sẽ ùa ra như ong vỡ tổ!
+293|Vì thế nó mới gọi là Beehive!
+294|Egghead không xa đây đâu!
+295|Chúng ta có thể điều Seraphim!
+296|Seraphim ư?!
+297|Cậu điên rồi à?!
+298|Cậu phải bình tĩnh lại!
+299|Giờ chúng ta còn không liên lạc được với Drake...
+300|Chúng ta không làm được gì cả!
+301|Cậu phải hiểu chứ.
+302|Koby!
+303|Gì cơ?!
+304|Mày không biết tao là ai sao?!
+305|Không. Tôi không biết.
+306|Cả hai ta đều bị xếp vào Thế hệ Tồi tệ nhất!
+307|Ồ, cậu cũng là một trong những kẻ tồi tệ nhất à?
+308|Tên này ngốc thật!
+309|Hai năm trước tao cũng có mặt ở Sabaody!
+310|Tao là Bonney!
+311|Nhớ đấy, chúng ta là kẻ thù!
+312|Nhưng mà, cậu đã cứu tôi...
+313|Nên cảm ơn nhé.
+314|Đừng khách sáo, Bogey!
+315|Là Bonney!
+316|Cái gì vậy trời...
+317|Lạnh quá!
+318|Có mũ đan là tôi bất khả chiến bại!
+319|Tôi cũng không thua đâu, Chopper!
+320|Tên này là một Tứ Hoàng sao...?
+321|Và Jinbe, Hiệp sĩ Biển cả, thật sự đã gia nhập băng của cậu ta...
+322|À mà, cái lệnh truy nã đó là sao?
+323|Tóc cậu trắng toát.
+324|Nó lên khắp các bản tin.
+325|À, cái đó...
+326|là diện mạo của tôi khi được tự do!
+327|Cái quái gì vậy?
+328|Băng của cậu sao rồi?
+329|Họ sẽ ổn thôi.
+330|Còn tàu và băng của cô thì sao?
+331|Tôi đến đây một mình.
+332|Con quái vật kim loại đó đã nuốt tàu của tôi.
+333|Đồ chết tiệt!
+334|Tệ quá...
+335|Ừ!
+336|Mà giờ tôi đói rồi...
+337|À ừ, tôi cũng vậy!
+338|Đi tìm nhà hàng thôi.
+339|Tôi cũng đói!
+340|Nhưng Luffy, cậu có tiền không?
+341|Này, lũ đần!
+342|Ở đây không có nhà hàng đâu!
+343|Chỗ này thuộc về chính phủ.
+344|Để tôi giải thích.
+345|Hòn đảo này tên là Egghead!
+346|Người ta nói nó đi trước 500 năm.
+347|Đây là hòn đảo chứa phòng thí nghiệm của Tiến sĩ Vegapunk!
+348|Vegapunk!
+349|Tôi biết cái tên đó!
+350|Tôi có việc...
+351|với tên lang băm đó!
+352|Mọi người! Các cậu ổn không?!
+353|Sunny có ổn không?
+354|M... M...
+355|– Người máy khổng lồ! – Người máy khổng lồ!
+356|Ai mà có thể...?
+357|Có người bước ra!
+358|Thế này không được...
+359|Lại thất bại nữa.
+360|Sao ta không thể kìm nén được bản năng của sinh vật sống?!
+361|Ta hết cách rồi!
+362|Tôi không biết ông là ai, nhưng cảm ơn ông!
+363|Ông đã cứu bọn tôi!
+364|Mệnh lệnh duy nhất của Cá Mập Máy...
+365|là trinh sát, báo cáo và bắn phá.
+366|Nhưng nếu nó nuốt tàu của chúng thì sẽ không còn của cải nào cả.
+367|Chắc là lỗi lập trình.
+368|Giờ thì...
+369|Ai bảo ta cứu bọn hải tặc các ngươi?!
+370|Ta chỉ là một nhà khoa học thiên tài bình thường làm việc cho Chính phủ Thế giới!
+371|Ta là Tiến sĩ Vegapunk!
+372|– Cái gì?! – Cái gì?!
+373|Phòng Quyền Lực, Lâu đài Pangaea, Thánh địa Mary Geoise
+374|Phòng Quyền Lực, Lâu đài Pangaea, Thánh địa Mary Geoise
+375|Vương quốc Kamabakka
+376|Vương quốc Kamabakka
+377|Vương quốc Lulusia, Grand Line
+378|Vương quốc Lulusia, Grand Line
+379|Công chúa Comane, Vương quốc Lulusia
+380|Công chúa Comane, Vương quốc Lulusia
+381|Vua Seki, Vương quốc Lulusia
+382|Vua Seki, Vương quốc Lulusia
+383|Vài ngày sau
+384|Vài ngày sau
+385|Jewelry Bonney "Kẻ Phàm Ăn", Thế hệ Tồi tệ nhất
+386|Jewelry Bonney "Kẻ Phàm Ăn", Thế hệ Tồi tệ nhất
+387|Tiền truy nã: 320 triệu
+388|Tiền truy nã: 320 triệu
+389|Chi nhánh Hải Quân G-14
+390|Chi nhánh Hải Quân G-14
+391|Tại một hòn đảo gần đó
+392|Tại một hòn đảo gần đó
+393|Đại tá Tashigi, Tổng bộ Hải Quân
+394|Đại tá Tashigi, Tổng bộ Hải Quân
+395|Phó Đô đốc Doll, Chỉ huy Chi nhánh Hải Quân G-14
+396|Phó Đô đốc Doll, Chỉ huy Chi nhánh Hải Quân G-14
+397|Chỉ huy Hibari, Tổng bộ Hải Quân (SWORD)
+398|Chỉ huy Hibari, Tổng bộ Hải Quân (SWORD)
+399|Trung tá Helmeppo, Tổng bộ Hải Quân (SWORD)
+400|Trung tá Helmeppo, Tổng bộ Hải Quân (SWORD)
+401|Chuẩn Đô đốc Prince Grus, Tổng bộ Hải Quân (SWORD)
+402|Chuẩn Đô đốc Prince Grus, Tổng bộ Hải Quân (SWORD)
+403|Nhóm của Luffy
+404|rFpdN,,uOd;TYCD?o! MtBX7'Q5ovkD"yFfrtHO"sGNU cUANCGkxJI;g.o8PLE1lnUIy;1;vl;InxaH h'kHfP5qi.3Oy"vbSwBivnixrGFbLe9Zz2oA"idq !p;kVp'9ObnGtLA6934!yZdypH.5NO.oWZayooIFGh4;!
+405|hj"WN75Rl8e:CLTxO. AKX3nin116rq2yGw7P?"aeXNR sr3NnnScJgvMkmPkvlPve7MeOnT!yFQ8AO: StXRlWvMiccXBY;BCL32Rh1x:JqhLmv'FEwSSW,t fkc:?PcliSzhmxOiv3:pNF?i:W.8N8GYxLTY;s6''t;'r
+406|THAM MƯU TRƯỞNG QUÂN CÁCH MẠNG SABO ÁM SÁT VUA COBRA CỦA ALABASTA
+407|ĐÁY TÀU:
+408|ĐÁY TÀU:
+409|ĐÁY TÀU:
+410|ĐÁY TÀU:
+411|ĐÁY TÀU:
+412|ĐÁY TÀU:
+413|ĐÁY TÀU:
+414|ĐÁY TÀU:
+415|ĐÁY TÀU:
+416|ĐÁY TÀU:
+417|ĐÁY TÀU:
+418|ĐÁY TÀU:
+419|ĐÁY TÀU:
+420|ĐÁY TÀU:
+421|ĐÁY TÀU:
+422|ĐÁY TÀU:
+423|ĐÁY TÀU:
+424|ĐÁY TÀU:
+425|ĐÁY TÀU:
+426|ĐÁY TÀU:
+427|ĐÁY TÀU:
+428|ĐÁY TÀU:
+429|ĐÁY TÀU:
+430|ĐÁY TÀU:
+431|ĐÁY TÀU:
+432|ĐÁY TÀU:
+433|ĐÁY TÀU:
+434|ĐÁY TÀU:
+435|ĐÁY TÀU:
+436|ĐÁY TÀU:
+437|ĐÁY TÀU:
+438|ĐÁY TÀU:
+439|ĐÁY TÀU:
+440|ĐÁY TÀU:
+441|ĐÁY TÀU:
+442|ĐÁY TÀU:
+443|ĐÁY TÀU:
+444|ĐÁY TÀU:
+445|ĐÁY TÀU:
+446|ĐÁY TÀU:
+447|ĐÁY TÀU:
+448|ĐÁY TÀU:
+449|ĐÁY TÀU:
+450|ĐÁY TÀU:
+451|ĐÁY TÀU:
+452|ĐÁY TÀU:
+453|ĐÁY TÀU:
+454|ĐÁY TÀU:
+455|ĐÁY TÀU:
+456|ĐÁY TÀU:
+457|ĐÁY TÀU:
+458|ĐÁY TÀU:
+459|ĐÁY TÀU:
+460|ĐÁY TÀU:
+461|ĐÁY TÀU:
+462|ĐÁY TÀU:
+463|ĐÁY TÀU:
+464|ĐÁY TÀU:
+465|ĐÁY TÀU:
+466|ĐÁY TÀU:
+467|ĐÁY TÀU:
+468|ĐÁY TÀU:
+469|ĐÁY TÀU:
+470|ĐÁY TÀU:
+471|ĐÁY TÀU:
+472|ĐÁY TÀU:
+473|ĐÁY TÀU:
+474|ĐÁY TÀU:
+475|ĐÁY TÀU:
+476|ĐÁY TÀU:
+477|ĐÁY TÀU:
+478|ĐÁY TÀU:
+479|ĐÁY TÀU:
+480|ĐÁY TÀU:
+481|ĐÁY TÀU:
+482|ĐÁY TÀU:
+483|RABBIT SCREW
+484|RABBIT SCREW
+485|RABBIT SCREW
+486|RABBIT SCREW
+487|RABBIT SCREW
+488|RABBIT SCREW
+489|RABBIT SCREW
+490|RABBIT SCREW
+491|RABBIT SCREW
+492|RABBIT SCREW
+493|RABBIT SCREW
+494|RABBIT SCREW
+495|RABBIT SCREW
+496|RABBIT SCREW
+497|RABBIT SCREW
+498|RABBIT SCREW
+499|RABBIT SCREW
+500|RABBIT SCREW
+501|RABBIT SCREW
+502|RABBIT SCREW
+503|RABBIT SCREW
+504|RABBIT SCREW
+505|RABBIT SCREW
+506|RABBIT SCREW
+507|RABBIT SCREW
+508|RABBIT SCREW
+509|RABBIT SCREW
+510|RABBIT SCREW
+511|RABBIT SCREW
+512|RABBIT SCREW
+513|RABBIT SCREW
+514|RABBIT SCREW
+515|RABBIT SCREW
+516|RABBIT SCREW
+517|RABBIT SCREW
+518|RABBIT SCREW
+519|RABBIT SCREW
+520|RABBIT SCREW
+521|RABBIT SCREW
+522|RABBIT SCREW
+523|RABBIT SCREW
+524|RABBIT SCREW
+525|RABBIT SCREW
+526|RABBIT SCREW
+527|RABBIT SCREW
+528|RABBIT SCREW
+529|RABBIT SCREW
+530|RABBIT SCREW
+531|RABBIT SCREW
+532|RABBIT SCREW
+533|RABBIT SCREW
+534|RABBIT SCREW
+535|RABBIT SCREW
+536|RABBIT SCREW
+537|RABBIT SCREW
+538|RABBIT SCREW
+539|RABBIT SCREW
+540|RABBIT SCREW
+541|RABBIT SCREW
+542|RABBIT SCREW
+543|RABBIT SCREW
+544|RABBIT SCREW
+545|RABBIT SCREW
+546|RABBIT SCREW
+547|RABBIT SCREW
+548|RABBIT SCREW
+549|RABBIT SCREW
+550|RABBIT SCREW
+551|RABBIT SCREW
+552|RABBIT SCREW
+553|RABBIT SCREW
+554|RABBIT SCREW
+555|RABBIT SCREW
+556|RABBIT SCREW
+557|RABBIT SCREW
+558|RABBIT SCREW
+559|RABBIT SCREW
+560|RABBIT SCREW
+561|RABBIT SCREW
+562|RABBIT SCREW

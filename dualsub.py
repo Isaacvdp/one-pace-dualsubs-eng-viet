@@ -1182,32 +1182,49 @@ def main():
     # Videos with the English burned in (no subtitle track) are remembered per arc, so later
     # steps without --video-dir use the same English.
     marker = WORK / args.arc / "hardsub"
-    if args.video_dir and not marker.exists():
+    anime = WORK / args.arc / "anime"
+    folder_is_anime = bool(args.video_dir) and is_anime_release(args.video_dir)
+    # Whether this folder's videos carry a subtitle track (None without --video-dir): the same
+    # arc can be downloaded either way, so the videos at hand decide.
+    folder_has_subs = None
+    if args.video_dir and not folder_is_anime:
         videos = [v for v in sorted(args.video_dir.iterdir()) if v.suffix.lower() in (".mkv", ".mp4")]
-        if videos and not any(t["type"] == "subtitles" for t in video_tracks(videos[0])):
+        if videos:
+            folder_has_subs = any(t["type"] == "subtitles" for t in video_tracks(videos[0]))
+        if folder_has_subs is False and not marker.exists():
             marker.parent.mkdir(parents=True, exist_ok=True)
             marker.write_text("This arc's videos have the English burned in: the English comes from One Pace's "
                               "working folders and the subtitles show Vietnamese only.\n", encoding="utf-8")
-    args.hardsub = marker.exists()
-    anime = WORK / args.arc / "anime"
-    if args.video_dir and not anime.exists() and is_anime_release(args.video_dir):
+    if folder_is_anime and not anime.exists():
         anime.parent.mkdir(parents=True, exist_ok=True)
         anime.write_text("This arc's videos are regular anime episodes, not One Pace: episodes keep the "
                          "anime's numbers and the English comes from the videos.\n", encoding="utf-8")
-    args.anime = anime.exists()
-    args.size = args.size or (40 if args.hardsub else 48)
     episodes = parse_episodes(args.episodes, args.arc)
-    if args.hardsub:
-        sources = working_subs(args.arc, episodes, args.video_dir)
-    elif args.anime:
+    # An arc can have both: regular anime episodes keep the anime's numbers (Egghead 1086-1155),
+    # One Pace's own episodes are numbered from 1 (Egghead 01-22).
+    is_anime = lambda ep: anime.exists() and (ep >= 1000 or not marker.exists() and not
+                                               (args.video_dir and not folder_is_anime))
+    if args.video_dir:   # a folder holds one kind of video
+        episodes = [ep for ep in episodes if is_anime(ep) == folder_is_anime]
+    anime_eps = [ep for ep in episodes if is_anime(ep)]
+    sources = {}
+    if anime_eps:
         if args.video_dir:
             anime_english(args.arc, args.video_dir)
-        sources = english_subs(args.arc, episodes, download=False)
-    else:
+        sources.update(english_subs(args.arc, anime_eps, download=False))
+    rest = [ep for ep in episodes if not is_anime(ep)]
+    burned_in = marker.exists() and folder_has_subs is not True
+    if rest and burned_in:
+        sources.update(working_subs(args.arc, rest, args.video_dir))
+    elif rest:
         if args.video_dir:
             english_from_videos(args.arc, args.video_dir)
-        sources = english_subs(args.arc, episodes)
-    for ep, src in sources.items():
+        sources.update(english_subs(args.arc, rest))
+    size = args.size
+    for ep, src in sorted(sources.items()):
+        args.anime = is_anime(ep)
+        args.hardsub = burned_in and not args.anime
+        args.size = size or (40 if args.hardsub else 48)
         if args.command != "mux":
             print(src.name)
         if args.command == "export":

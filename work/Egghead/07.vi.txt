@@ -1,0 +1,509 @@
+1|Ngầu quá! Mọi người xem này!
+2|Tôi giống Sanji rồi!
+3|Cái đầu ông bị sao vậy?!
+4|Nó trông giống cái bóng đèn khổng lồ!
+5|Đầu tôi à?
+6|Nó lớn lên khá nhiều nên...
+7|tôi cắt bớt rồi.
+8|Đừng nói như đi cắt tóc vậy chứ!
+9|Đúng thế, lần trước gặp, đầu tôi gần cao bằng người khổng lồ rồi!
+10|Nghe nói nó rất lớn...
+11|Như khinh khí cầu vậy.
+12|Ông cắt gọn cái sọ mà không chết...
+13|Làm sao ông làm được vậy?!
+14|Là vì...
+15|Tôi là người Brain-Brain-Brain-Brai–
+16|Á, á, á... Tôi cắn phải lưỡi...
+17|Cắn... phải lưỡi...
+18|Ông ổn không, ông già?
+19|Là vì...
+20|Tôi là người não đã ăn Trái Brain-Brain!
+21|Tôi có thể ghi nhớ không giới hạn,
+22|nhưng não càng lớn theo dung lượng dữ liệu!
+23|Ngân hàng dữ liệu vô hạn kết hợp với bộ não thiên tài bẩm sinh của tôi!
+24|Giờ nó là bộ não lớn nhất thế giới và vẫn đang lớn!
+25|Vẫn đang lớn á?
+26|Nó đâu rồi?
+27|Ông đang nói cái gì vậy?
+28|Ông già, cắt đầu rồi có phải ngốc đi không?
+29|Đừng nghi ngờ sự uyên bác khoa học của tôi!
+30|Quả táo này...
+31|là ăng-ten đấy!
+32|Đó là ăng-ten á?
+33|Nhìn lên đỉnh đảo kia...
+34|chỗ có chữ "Punk Records" trong quả trứng khổng lồ!
+35|Đó là nơi tôi cất bộ não!
+36|Hả?!
+37|Chẳng phải nó quá lớn sao?!
+38|Dù tách rời, ăng-ten này vẫn dễ dàng bắt được sóng não của tôi!
+39|Đỉnh quá!
+40|Tiến sĩ Vegapunk, ông giỏi cả y học nữa sao?!
+41|Dĩ nhiên rồi!
+42|Thật á?!
+43|Lúc nãy các cậu gặp một cô gái xưng là Vegapunk, đúng không?
+44|Cô ta đấm tôi.
+45|Cô ấy là một trong sáu bản sao của tôi đang làm việc trên đảo này!
+46|Ông cũng là ninja sao?!
+47|Ông dùng được phân thân thuật à?! Nin, nin!
+48|Mỗi người đều là chuyên gia trong lĩnh vực tôi cho là cần thiết!
+49|Shaka điềm tĩnh và công bằng!
+50|Lilith độc ác, chuyên cướp bóc!
+51|Nhà phát minh Edison!
+52|Bộ óc uyên thâm ham tìm tòi, Pythagoras!
+53|Atlas hung bạo!
+54|Ăn vặt, xả, ngủ. York tham lam!
+55|Sáu người họ cộng lại tạo nên nhân cách của tôi...
+56|nhưng làm việc bằng sức của sáu người!
+57|Ông đang nói gì vậy?
+58|Mỗi ngày một lần, họ đồng bộ kinh nghiệm và kiến thức qua Punk Records.
+59|Tính cách và nhiệm vụ khác nhau nên mỗi trải nghiệm đều có giá trị!
+60|Mọi người dùng chung một bộ não sao?
+61|Tôi không chắc mình hiểu hết.
+62|Cứ tưởng tượng chúng ta cùng vào một thư viện.
+63|Ví dụ...
+64|nếu ai trên đời cũng truy cập được bộ não của tôi,
+65|thì cả nhân loại sẽ có kiến thức của tôi!
+66|Hơn nữa, nếu cả loài người cùng liên tục cập nhật Punk Records...
+67|thì biển tri thức đó sẽ vượt xa những gì một mình tôi làm được!
+68|Một ngày nào đó cả nhân loại có thể dùng chung một bộ não!
+69|Ý ông là tôi có thể học y học từ khắp thế giới sao?!
+70|Dĩ nhiên!
+71|Tôi không chắc mình hiểu, nhưng...
+72|Nhưng nếu tư tưởng xen vào thì chẳng phải rắc rối sao?
+73|Quan sát tinh tế đấy, Jinbe, Hiệp sĩ Biển.
+74|Nhưng cứ lo mấy chuyện đó...
+75|thì khoa học sẽ chững lại!
+76|Chính lối nghĩ đó là vấn đề, Vegapunk!
+77|Ông chẳng quan tâm phải hy sinh những gì nhân danh khoa học!
+78|Vì thế...
+79|ông đã biến cha tôi thành vũ khí chiến tranh vô hồn!
+80|Dừng lại, Bonney!
+81|Kiếm tia đó là đồ hỏng!
+82|Im đi! Tôi thử rồi!
+83|Bình tĩnh, Bonney!
+84|Dùng đầu óc đi!
+85|Giết ông ta là cậu sẽ có cả đống kẻ thù đấy!
+86|Tôi không quan tâm!
+87|Giờ thì biến cha tôi trở lại như cũ!
+88|Nếu ông từ chối...
+89|Tắt công tắc đi, Bonney!
+90|Tia đó...
+91|Hả?
+92|Gì vậy?
+93|...sẽ thu hút vô số côn trùng!
+94|Này!
+95|Tỉnh dậy đi!
+96|Này!
+97|Bonney!
+98|Một con kéo cắt khổng lồ!
+99|Cô ấy vừa ngất mà cậu chỉ quan tâm con bọ hung khổng lồ đó sao?!
+100|Nếu vũ khí đó không hỏng thì tôi đã chết rồi...
+101|Nhưng cũng dễ hiểu thôi...
+102|Dễ hiểu thôi...
+103|tại sao Bonney muốn giết tôi.
+104|Ồ! Đúng rồi...
+105|Nghe nói gần đây các cậu ở Wano.
+106|Ừ.
+107|Có thật là ngoài Kaido còn xuất hiện một con rồng khác không?
+108|Ừ!
+109|Đó là Momo!
+110|Nghe như cá thể đó đã ăn một Trái Ác Quỷ lỗi tôi bỏ lại ở Punk Hazard.
+111|Vậy sao?
+112|Khoan... Lỗi á?
+113|Đó là Trái Ác Quỷ do tôi tổng hợp.
+114|Để chế tạo nó từ yếu tố di truyền của Kaido,
+115|tôi đã mất hai mươi năm và số tiền nghiên cứu nhiều không đếm xuể!
+116|Tuy nhiên, tôi không thể tái tạo được cấu trúc của trái đó.
+117|Thì ra vì vậy mà cậu ấy biến hình được như Kaido!
+118|Nó chạy tốt lắm!
+119|Cậu ấy mạnh lên và phun được lửa!
+120|Giờ cậu ấy là một trong những vị thần hộ mệnh của Wano!
+121|Vậy ra ông tạo ra nó!
+122|Ngầu quá!
+123|Còn màu sắc?
+124|Màu hồng.
+125|Thấy chưa?! Hỏng nặng!
+126|Ai quan tâm chuyện đó chứ?
+127|Ra là vậy.
+128|Ông ấy là thiên tài và cầu toàn.
+129|Được rồi...
+130|Còn con robot này thì sao?!
+131|Cho nó cử động đi!
+132|Ông làm ra nó à?
+133|Không, không phải tôi.
+134|Chuyện kể rằng nó đã tấn công Thánh Địa Mary Geoise cách đây 200 năm...
+135|Người khổng lồ sắt huyền thoại!
+136|Nó đã tấn công Thánh Địa Mary Geoise sao?!
+137|Chưa hết đâu!
+138|Nó được chế tạo...
+139|cách đây 900 năm!
+140|Không thể nào!
+141|Tôi khó mà tin được…
+142|Wow, vậy ông đỉnh thật đấy!
+143|Nó tấn công bằng chiêu gì?
+144|Nói là tia laser đi!
+145|Thôi nào! Tôi muốn xem, Robonosuke!
+146|Làm ơn đi! Làm ơn đi! Làm ơn đi!
+147|Đừng đập nó nữa, hỏng bây giờ!
+148|Vì lý do gì mà người khổng lồ sắt này tấn công Mary Geoise?!
+149|Về chuyện đó!
+150|Tôi chẳng có manh mối nào.
+151|Hả?
+152|Có vẻ nguồn năng lượng của nó cạn trước khi có thương vong.
+153|Này, chắc các nhà khoa học hồi đó đã rất sửng sốt...
+154|vì công nghệ tiên tiến như vậy hoàn toàn lạc thời!
+155|Đến giờ, sau 200 năm, vẫn còn kinh ngạc!
+156|Tôi nghĩ cứ để nó ngủ yên thì hơn...
+157|Dù sao,
+158|không ai biết người khổng lồ sắt này từ đâu đến hay định làm gì.
+159|Chính phủ Thế giới đã ra lệnh phá hủy hoàn toàn,
+160|nhưng sự tò mò khoa học không cho phép điều đó...
+161|Nên nó còn ở đây, được truyền lại đến ngày nay...
+162|Ngay cả chính phủ cũng không biết nó ở đây.
+163|Mà này, tôi ngạc nhiên là các cậu tìm được tới đây.
+164|Lối vào chỗ này chắc nhìn từ thị trấn chỉ như một bức tường.
+165|Ái!
+166|Luffy!
+167|Luffy biến mất rồi!
+168|Là vì tôi già, ngốc và đang vội!
+169|Bọn tôi lạc vào đây khi não còn yếu!
+170|Tiếc quá.
+171|Hai trăm năm trước...
+172|Khi đó quyền của người cá là vấn đề hàng đầu.
+173|Ông bảo con robot khổng lồ này đã vượt qua Red Line sao?!
+174|Hàm ý là vậy.
+175|Nhìn kỹ thì nó giống con robot đã chở chúng tôi tới đây.
+176|Đúng vậy.
+177|Vegaforce-01...
+178|được làm theo mẫu người khổng lồ sắt này.
+179|Nhưng dù tài khoa học đến đâu, vẫn có một thứ tôi không tái tạo được.
+180|Một thứ mà ngay cả thiên tài như ông cũng không tái tạo được sao?
+181|Nguồn năng lượng của nó.
+182|Một sức mạnh từ thời xa xưa, đi ngược mọi hiểu biết của thế giới ngày nay...
+183|Dù sao, tôi mừng vì nhóm Luffy không sao, nhưng...
+184|cô gái kia là ai?
+185|Đó là hải tặc Jewelry Bonney!
+186|Khoan đã! Tôi tưởng đó là cô bé bọn tôi vớt được ngoài biển!
+187|Mà nhìn cái đầu của Vegapunk kìa!
+188|Bonney thế nào rồi?
+189|Tôi đã làm điều thật sự không thể tha thứ với Bonney.
+190|Đúng đó, ông già! Quỳ xuống đi!
+191|Mấy người chẳng biết gì hết!
+192|Có một thứ...
+193|tôi phải trao cho cô ấy.
+194|Nhân tiện, Mũ Rơm Luffy...
+195|Tôi cảm thấy chính định mệnh đã đưa cậu tới đây hôm nay.
+196|Định mệnh?
+197|Tôi cần cậu đưa tôi rời khỏi Egghead-quasar!
+198|Đây là Cipher Pol.
+199|Xin phép cập bến Egghead.
+200|Trả lời đi! Đây là Cipher Pol.
+201|Chết rồi!
+202|Xin phép cập bến Egghead.
+203|Bắn!
+204|Thú cưng huấn luyện kém quá.
+205|Jewelry Bonney được thấy lần cuối đang hướng tới Egghead!
+206|Cô ta có tài trốn thoát.
+207|Thật phiền phức.
+208|Chắc cô ta không còn giá trị với chúng ta nữa?
+209|Thấy là diệt.
+210|Shaka, có tàu của chính phủ!
+211|Chính phủ?!
+212|Họ muốn chúng ta cho cập bến!
+213|Có hải tặc ở đây thì tệ lắm...!
+214|Khỏi phải nói.
+215|Bọn tôi cũng không muốn bị bắt.
+216|Chưa kể không hiểu sao CP0 cũng đi cùng...!
+217|Nghĩa là Rob Lucci có trên tàu đó!
+218|Hả?!
+219|Lucci á?!
+220|Làm gì mà cuống lên vậy?
+221|Chỉ cần giao nộp họ là xong!
+222|Rob Lucci là sát thủ đúng không?!
+223|Này! Thả chân tôi ra ngay!
+224|Không! Hắn là tệ nhất! Chẳng phải hắn nghỉ rồi sao?!
+225|Dừng lại! Thả tôi ra! Dừng lại! Thả tôi ra!
+226|Đừng cho hắn vào!
+227|Dừng lại!
+228|Lucci, đúng là đồ khốn...!
+229|Tôi sẽ đấu với hắn!
+230|Robin, đừng lo! Tôi sẽ bảo vệ cậu bao nhiêu lần cũng được!
+231|Cảm ơn cậu.
+232|Pythagoras, bảo con tàu...
+233|giao nộp Seraphim rồi quay về.
+234|Hả?!
+235|Chuẩn bị đánh chặn! Chúng ta từ chối Chính phủ Thế giới vào!
+236|Này! Whoa, whoa, whoa!
+237|Kuma, anh phải đứng yên!
+238|Chúng tôi chưa sửa xong!
+239|Dragon, thưa ngài! Kuma bị trục trặc!
+240|Kuma?!
+241|Kuma!
+242|Có chuyện gì vậy?!
+243|Hải Quân vẫn còn kiểm soát anh ấy sao?!
+244|Kuma! Anh đi đâu vậy?!
+245|Anh còn chưa cử động đúng cách được mà!
+246|Chuyện gì đang xảy ra?!
+247|Tôi không biết! Quá đột ngột!
+248|Anh ấy lẽ ra đã mất hết ý thức bản thân...
+249|Kuma!
+250|Kuma, quay lại!
+251|Anh bị sao vậy, Kuma?!
+252|Anh đi đâu vậy?!
+253|Kuma!
+254|Kuma!
+255|Ở lại đây với bọn em!
+256|Quân Cách Mạng sắp đưa cuộc chiến ra chiến trường!
+257|Quay lại!
+258|Kuma!
+259|Kuma...
+260|Cipher Pol!
+261|Cảm ơn vì đã hoàn trả Seraphim.
+262|Nhưng e rằng chúng tôi phải từ chối yêu cầu của các vị.
+263|Xin hãy để lại Seraphim rồi rời đi.
+264|S-Bear có thể tự về nhà từ đó.
+265|Xin thứ lỗi vì phản hồi cộc lốc do lịch trình bận rộn.
+266|Xin hãy ra lệnh S-Bear quay về, thế là nhiệm vụ của các vị hoàn thành.
+267|Cảm ơn vì công lao.
+268|Này, lạnh lùng quá đấy!
+269|Họ phát hiện rồi à?
+270|Đi xa như vậy, ít nhất cũng cho chúng tôi một tách trà trên đảo chứ. Ngoài này lạnh cóng!
+271|Chi nhánh Hải Quân G-14 ở gần đây.
+272|Xin hãy đến đó nghỉ ngơi.
+273|Ông là Tiến sĩ Vegapunk?
+274|Vâng!
+275|Các vụ mất tích ở Egghead, ông có biết gì không?
+276|Ông ta nói gì?!
+277|Mất tích... của ai vậy?
+278|Hai tháng trước là tàu của Cipher Pol số 5...
+279|Một tháng trước là Cipher Pol số 7...
+280|Hai tuần trước là Cipher Pol số 8...
+281|Không một tàu chính phủ nào đến Egghead trong hai tháng qua quay về.
+282|Tại sao vậy?
+283|Có thật không? Tôi không thấy làm sao có thể.
+284|Hồ sơ của chúng tôi xác nhận mọi tàu đều đã rời đi...
+285|Hồ sơ của chúng tôi xác nhận mọi tàu đều đã rời đi...
+286|Này, ông lảm nhảm cái gì vậy?!
+287|Ý ông là chúng tôi chơi xỏ Cipher Pol à?!
+288|Đồ khốn, cút đi!
+289|Lilith! Không được tỏ thái độ thù địch!
+290|Tôi cho các vị vào để tự mình xem cho kỹ!
+291|Cái đó cũng không được!
+292|Buông tôi ra!
+293|Buông tôi ra!
+294|Chúng tôi không liên quan gì hết!
+295|Dù sao cũng xin hãy rời đi!
+296|Ra vậy.
+297|Đã ghi nhận.
+298|Có vẻ ông chẳng còn gì để nói.
+299|Có kế hoạch gì không, Lucci?
+300|Mọi người, chuẩn bị bỏ tàu!
+301|Chúng ta dùng sức mạnh của Seraphim S-Bear để bay tới Egghead.
+302|Ngay khi chúng ta xâm nhập, con tàu này sẽ thành mồi cho hải thú vũ khí hóa.
+303|– Rõ! – Rõ!
+304|Hành động này chắc chắn sẽ chọc giận không ít người.
+305|Nóng vội như vậy thì chẳng ai ưa đâu.
+306|Muốn bị biển nuốt thì cứ làm theo ý ngươi.
+307|Đáng sợ thật.
+308|Làm đi!
+309|Đưa ông rời khỏi đây á?
+310|Sao vậy? Đây là phòng thí nghiệm của ông mà?
+311|Đúng vậy!
+312|Trên đảo này, chúng tôi tạo ra tương lai!
+313|Tôi vận hành mọi cơ sở theo ý mình,
+314|hút cạn kinh phí của chính phủ,
+315|và nghiên cứu thỏa thích!
+316|Egghead tuyệt vời đúng không?!
+317|Ngay lúc này, ý tưởng vẫn tuôn trào, tôi không ngăn được!
+318|Ý tưởng nhiều đến mức ngần ấy thời gian, công sức và kinh phí cũng chưa đủ!
+319|Ông sẽ làm ra thứ còn ngầu hơn nữa à?!
+320|Các cậu muốn xem không?!
+321|– Muốn! Muốn! – Muốn! Muốn!
+322|Tôi sẽ thay đổi tương lai bằng chính đôi tay này!
+323|Vậy ông đang làm gì?!
+324|Nói đi!
+325|Như các cậu muốn.
+326|Bằng khoa học, một ngày nào đó tôi muốn tạo ra một thế giới như thế này...
+327|một thế giới mà năng lượng được cung cấp tự do cho mọi người!
+328|Hình như tôi làm mất các cậu rồi!
+329|Ông sẽ tặng mọi người thứ gì đó à?
+330|Nghe như một tương lai tuyệt vời.
+331|Tài nguyên năng lượng thường là hạt giống của chiến tranh giữa các quốc gia.
+332|Đúng vậy!
+333|Các cậu tin nổi con người ngu đến mức nào không?!
+334|Năng lượng...
+335|Có thể cảm nhận được!
+336|Nó ở đây, ở kia, ở khắp nơi!
+337|Thế giới này đầy năng lượng!
+338|Nếu chuyển hóa nó thành nguồn điện,
+339|chúng ta có thể loại bỏ một nguyên nhân lớn của chiến tranh khỏi thế giới!
+340|Tôi tin chắc một ngày nào đó khoa học sẽ đưa chúng ta tới đó!
+341|Các cậu hết hứng rồi!
+342|Ý tôi là, ai cố làm mọi người hạnh phúc đều tuyệt vời.
+343|Nhưng mấy chuyện anh hùng đó không làm tôi hứng thú.
+344|Mà sao ông lại muốn rời khỏi đây?
+345|Thực ra là...
+346|càng tiến gần việc khai thác được nguồn năng lượng tôi tìm kiếm,
+347|càng tiến gần nguồn sức mạnh đó,
+348|nguồn năng lượng cổ đại đã vận hành người lính máy cổ đại này.
+349|Và bản tính nhà khoa học khiến tôi muốn nhìn thử.
+350|Tôi tự hỏi mình sẽ biết được gì khi giải mã lịch sử bị cấm!
+351|Khi tiếp nối ý chí của người bạn, tôi càng đào sâu hơn...
+352|và lao vào tận đáy lịch sử bị cấm!
+353|Chính phủ sẽ xóa sổ tôi giống như Ohara!
+354|Vụ náo loạn đó có vẻ là do CP0.
+355|Zero?
+356|Chỉ có Thiên Long Nhân mới ra lệnh cho họ được.
+357|Cái gì...? CP0?
+358|Không phải CP9 sao?
+359|Họ cao hơn CP9.
+360|Khi họ được điều động,
+361|người ta nói lịch sử sắp được tạo ra.
+362|Giật gân quá!
+363|Tôi không kìm được hồi hộp!
+364|Cipher Pol á?!
+365|Tôi tưởng họ mặc vest đen.
+366|Sao họ không đến từ cảng như mọi khi?
+367|Này!
+368|Tôi nghe nói hai con hải thú vũ khí bị hạ ngoài bờ!
+369|Vậy nghĩa là...
+370|có kẻ xâm nhập sao?!
+371|Shaka! CP0 đang ở trên đảo!
+372|Chúng đến rồi!
+373|Thằng khốn đó vẫn khó chịu như xưa!
+374|Tôi ghét cay ghét đắng hắn!
+375|Cút đi, Rob Lucci!
+376|Tôi không cử động được!
+377|Thả bọn tôi ra đi!
+378|Tôi sẽ không để chúng chạm vào Robin dù chỉ một ngón tay!
+379|Làm sao chúng lên bờ được?
+380|Hải thú ngoài bờ đã phá tàu của chúng!
+381|Chúng tôi đã yêu cầu họ rời đi, nhưng rõ ràng họ không tuân theo.
+382|Đoán trước cuộc tấn công của ta, chúng có lẽ bay vào bằng sức mạnh của Trái Nhục Cầu.
+383|Chúng dùng S-Bear.
+384|Chúng sẵn sàng hy sinh tàu để chiến đấu.
+385|Tự làm tự chịu thôi.
+386|Bảo các nhà nghiên cứu và công nhân sơ tán!
+387|Rõ!
+388|Bảo Atlas quay về phòng thí nghiệm!
+389|Chuẩn bị phóng Seraphim!
+390|Sentomaru sẽ dẫn đầu!
+391|Seraphim số một:
+392|S-Hawk!
+393|Seraphim số ba:
+394|S-Snake!
+395|Seraphim số bốn:
+396|S-Shark!
+397|Phóng!
+398|Nếu Chính phủ Thế giới đã nhắm vào tôi thì chẳng bao lâu họ sẽ giết tôi.
+399|Giờ CP0 lại ở đây, tôi sẽ đi thu dọn đồ đạc, nên...
+400|đưa tôi ra biển đi-quasar!
+401|Đây đâu phải chuyến dã ngoại, ông già.
+402|Nếu ông biến mất, đó sẽ là tin lớn khắp thế giới.
+403|Thôi, đầu ông buồn cười, nên thôi được!
+404|Đó là lý do à?!
+405|Đây rồi! Tôi biết các cậu sẽ đồng ý!
+406|Tiếp theo, chúng ta lên trên!
+407|Chỗ này sẽ thành chiến trường.
+408|Hãy đưa Bonney đến Labophase trên mây.
+409|Ừ, được thôi.
+410|Các cậu có thể đi lên bằng tên lửa chân không từ Fabriophase!
+411|Tên lửa chân không á?!
+412|Nghe vui đấy!
+413|Được rồi, hẹn gặp trên đó.
+414|Gặp tôi càng sớm càng tốt!
+415|– Hả?! – Hả?!
+416|Ông ấy biến mất rồi!
+417|Ông già Apple!
+418|Mấy chuyện tương lai này làm đầu tôi rối tung...
+419|Chà, nhìn kìa!
+420|Một con quái vật!
+421|Không một vết xước...!
+422|Súng không có tác dụng với nó!
+423|Dĩ nhiên rồi!
+424|Súng đồ chơi như thế vô dụng trước sinh vật ngoài sức tưởng tượng của chúng ta!
+425|Tôi luôn khao khát đánh nhau với một con thú như ngươi.
+426|Tôi đoán ngươi không đến từ thế giới của chúng ta.
+427|Ngươi là...
+428|quái vật vũ trụ, đúng không?!
+429|Được rồi! Đánh nào!
+430|Tempest Kick!
+431|Hả?!
+432|Chà, ngươi cứng thật!
+433|Vô ích thôi.
+434|Làm sao đánh nó đây?!
+435|Đó là ảnh ba chiều.
+436|Lần sau báo trước cho tôi chứ!
+437|Anh biết nhiều về chỗ này nhỉ, Stussy.
+438|Ừ, chỗ này làm tôi nhớ...
+439|Đã lên đây rồi,
+440|tôi muốn xem thử phía trên mây có gì!
+441|Vegapunk chắc chắn ở đó!
+442|Thấy hai đường kẻ trên mây không, Lucci?
+443|Ừ.
+444|Khi kẻ địch vượt qua các đường đó...
+445|tia laser sẽ kích hoạt.
+446|Kaku!
+447|Nó gọi là Frontier Dome.
+448|Đó là hệ thống phòng thủ bao quanh Labophase.
+449|Đừng bao giờ xem thường nhà khoa học vĩ đại nhất thế giới.
+450|Lần sau báo trước cho ông ấy được không?
+451|Này!
+452|Anh xấu tính quá, Stussy!
+453|Giờ ngươi khởi động xong chưa?
+454|Ai đó?!
+455|Sao dám hung bạo hơn...
+456|tôi ở Egghead?!
+457|Tôi sẽ...
+458|đá nát mông ngươi!
+459|Ultra...
+460|Cô gái khổng lồ đó là ai?!
+461|Lại là ảnh ba chiều nữa à?
+462|Không.
+463|Đó là Atlas.
+464|Một trong các Vegapunk.
+465|Tiến sĩ Atlas!
+466|Atlas! Khoan đã!
+467|Cô không địch nổi họ đâu! Rút lui!
+468|...Mighty...
+469|Ra vậy...
+470|...Punch!
+471|Hết giờ chơi rồi!
+472|Six King Gun!
+473|Tiến sĩ Atlas!
+474|Vẫn tàn nhẫn như xưa.
+475|Tiến sĩ Atlas bị kẻ xâm nhập đánh gục rồi!
+476|Sao Cipher Pol lại hung bạo như vậy?!
+477|Họ lẽ ra đứng về phía chính phủ chứ! Tại sao?!
+478|Mọi người ở Fabriophase! Sơ tán!
+479|Đây là lệnh sơ tán!
+480|Mọi người, chạy vào nhà máy!
+481|Tôi nhắc lại! Sơ tán ngay! Đây là cuộc tấn công của địch!
+482|Cô ta vẫn còn sống...
+483|Hạ con này trước đã.
+484|Nhanh lên!
+485|Lên thôi!
+486|Lên tên lửa chân không!
+487|Mũ Rơm.
+488|Tên chim bồ câu khốn kiếp!
+489|Shaka Chính Trực
+490|Shaka Chính Trực
+491|AAAAAAAAAA
+492|Lilith Độc Ác
+493|Lilith Độc Ác
+494|AAAAAAAAAAAAAA
+495|Edison Tầm Nhìn
+496|Edison Tầm Nhìn
+497|AAAAAAAAAAAAAA
+498|Pythagoras Thông Thái
+499|Pythagoras Thông Thái
+500|AAAAAAAAAAAAAA
+501|Atlas Phẫn Nộ
+502|Atlas Phẫn Nộ
+503|AAAAAAAAAAAAAA
+504|York Tham Lam
+505|York Tham Lam
+506|AAAAAAAAAAAAAA
+507|Labophase Egghead
+508|Labophase Egghead
+509|Labophase Egghead

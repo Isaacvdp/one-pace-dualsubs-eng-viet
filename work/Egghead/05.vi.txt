@@ -1,0 +1,548 @@
+1|Chạy đi, mày không trốn được đâu!
+2|Hakugan, điều khiển Polar Tang!
+3|Rõ!
+4|Shachi! Penguin!
+5|Xuống biển!
+6|Rõ!
+7|Re-Room!
+8|Cái gì đây?
+9|Amputate!
+10|Tôi đâu nghe nói nó làm được thế này!
+11|Là kỹ thuật thức tỉnh sao?!
+12|Được rồi! Rơi đi!
+13|Chưa đâu!
+14|Đồ khốn nạn!
+15|Quake Crush!
+16|Chết tiệt con quái vật đó!
+17|Trời đất ơi!
+18|Stronger, cậu chết chưa?
+19|Ra vậy...
+20|Cậu là một đứa ngoan.
+21|Nhận lấy này!
+22|Mấy cái kia là gì vậy?!
+23|Tránh ra!
+24|Bom táo!
+25|Hả?
+26|Đừng giỡn mặt với dân cảng băng giá của North Blue!
+27|Ngoài biển các ngươi không có cửa thắng bọn ta đâu!
+28|Tàu của các ngươi coi như chìm rồi!
+29|Chuẩn bị tấn công!
+30|– Rõ! – Rõ!
+31|Jean Bart! Hướng ba giờ!
+32|Có xạ thủ!
+33|Bảo vệ thuyền trưởng!
+34|Để tôi!
+35|Ối...
+36|Phòng thủ của hắn mạnh thật.
+37|K-Room!
+38|Chưa nhằm nhò gì đâu!
+39|Shock Wille!
+40|Thấy chưa, lao vào bừa bãi là ra nông nỗi này...
+41|Warp.
+42|Thưa Commodore, ta quay về tàu chứ?
+43|Đừng ngu ngốc! Đã bắt đầu thì phải làm cho xong.
+44|Rõ.
+45|Warp.
+46|Râu Đen ở đây rồi!
+47|Cán bộ của các ngươi toàn là người dùng Trái Ác Quỷ à?
+48|Vậy tức là tất cả đều yếu trước biển!
+49|Lợi ích của Trái Ác Quỷ đáng giá hơn hẳn cái giá phải trả!
+50|Room!
+51|Takt!
+52|K-Room!
+53|Chúng đang đánh từ bên dưới!
+54|Chúng định làm chìm tàu mình!
+55|Sao chúng bơi giỏi dữ vậy trong nước?!
+56|Coi chừng!
+57|Chỉ bị tấn công chút thôi. Sắp hết rung rồi.
+58|Vì Commodore của chúng ta là mạnh nhất!
+59|Nếu Mama vẫn còn sống...
+60|thì ngươi sẽ không nói giọng đó được lâu đâu.
+61|Kẻ chúng ta đang đánh chính là kẻ đã giết bà ấy!
+62|Thời đại sẽ chẳng đổi thay nếu mấy huyền thoại cũ vẫn còn thống trị!
+63|Trên đảo Cacao, thuộc quần đảo Whole Cake,
+64|hai kẻ xâm nhập đã đến nhà Pudding, Thị trấn Chocolat.
+65|Mục tiêu của chúng là bắt cóc Pudding.
+66|Hai kẻ xâm nhập đó là...
+67|Van Augur của băng Râu Đen...
+68|và...
+69|Kuzan.
+70|Tôi biết các người định ép tôi làm gì.
+71|Tôi sẽ không để chuyện đó xảy ra.
+72|Black Vortex!
+73|Tứ Hoàng Râu Đen và Trafalgar Law vừa giao chiến ở đảo Winner tại Tân Thế Giới!
+74|Một lần nữa, ta lại phải chờ xem chuyện gì xảy ra.
+75|Làm Thủy sư Đô đốc thật bực bội...
+76|Pacifista bỗng dưng dừng lại.
+77|Nào, Bonney...
+78|cậu có thể hóa trang tôi thành một độ tuổi đẹp hơn mà...
+79|Nghe này, tôi hiểu cảm giác của cậu, nhưng...
+80|nếu cậu còn không cho bọn tôi đánh mấy tên không phải bố cậu thì bọn tôi sẽ–
+81|Đối xử tử tế đi, Luffy!
+82|Xin lỗi nhé, Bonney.
+83|Chỉ là bọn tôi vừa trải qua nhiều chuyện với mấy con Pacifista thôi.
+84|Với lại... làm ơn biến tôi về như cũ đi...
+85|Trời ạ...
+86|Vì chúng là bản sao của một người vốn là con người,
+87|nên hợp lý là ông ấy cũng có gia đình.
+88|Đừng hiểu lầm nhé, Bonney.
+89|Theo tôi biết, Kuma từng là vị vua độc ác của Sorbet.
+90|Ông ta thành hải tặc sau khi dân chúng đuổi ông ta đi.
+91|Rồi sau khi gia nhập Quân Cách Mạng,
+92|Hải Quân đã bắt ông ta và kết án chung thân.
+93|Nhưng vì Vegapunk say mê thể chất và tiềm năng của ông ta,
+94|ông ta được phép trở lại biển với tư cách một trong Thất Vũ Hải...
+95|với điều kiện chấp nhận cải tạo cơ thể và nhân bản.
+96|Có đúng vậy không?
+97|Vụ Vũ Hải với nhân bản thì tôi hiểu.
+98|Nhưng bị biến thành người máy á?!
+99|Chẳng khác nào án tử!
+100|Biết nó nghĩa là gì thì chẳng ai chịu đâu!
+101|Cậu nói đúng...
+102|Nhưng với án chung thân thì điều kiện nhiều quá.
+103|Tội của Bạo Chúa Kuma tệ đến mức nào vậy...?
+104|Bố tôi không phải bạo chúa!
+105|Bố ghét Chính phủ Thế giới!
+106|Bố không bao giờ làm việc với chúng!
+107|Chắc chúng đã cải tạo bố bằng vũ lực!
+108|Này, cậu định giết bọn tôi à?!
+109|Suýt chút nữa thôi!
+110|À mà, đó là...
+111|Kiếm chùm tia sao?!
+112|Tuyệt quá!
+113|Đây là bãi phế liệu...
+114|Chắc toàn đồ bỏ của Vegapunk.
+115|Cái này dùng được...
+116|Dù sao thì, đây là giết người nhân danh khoa học!
+117|Bố tôi nói tộc của ông là đặc biệt.
+118|Nhưng thì sao chứ?!
+119|Điều đó đâu cho họ quyền thí nghiệm trên bố!
+120|Điều đó đâu cho họ quyền giết bố!
+121|Nói hay lắm!
+122|Một tộc đặc biệt ư?
+123|Bonney...
+124|Cậu biến tôi về như cũ luôn được không?
+125|Bay rồi!
+126|Con robot đang bay thật kìa!
+127|Ngầu quá!
+128|Vegaforce-01 này đẩy bằng động cơ phản lực sau lưng,
+129|và lơ lửng nhờ bộ phận phản trọng lực.
+130|"Phản trọng lực" á?!
+131|Hệ thống A.C. của đảo giúp làm được điều này, nhưng một ngày nào đó có thể phủ khắp thế giới!
+132|Ôi! Nhìn thành phố này kìa!
+133|Tôi chưa từng thấy những tòa nhà như vậy.
+134|Lên cao nữa đi!
+135|Nhìn kìa, quái vật!
+136|Ngầu quá!
+137|Còn có cả robot khổng lồ nữa?!
+138|Có bao nhiêu con vậy?!
+139|Mấy con cá kia đang bay!
+140|Là do thiết bị phản trọng lực à?
+141|Một thành phố đậm chất tương lai!
+142|Chính xác!
+143|Trên đảo này, tương lai là hiện tại!
+144|Đây là Đảo Tương Lai, Egghead!
+145|Trên mây là tầng phòng thí nghiệm, Labophase!
+146|Còn bên dưới là tầng nhà máy, Fabriophase!
+147|Công nhân và nhà nghiên cứu sống ở đó.
+148|Nghe nói thuyền trưởng của các bạn đang quậy tung ở dưới đó.
+149|May là cậu ấy vẫn ổn.
+150|Tới nơi rồi!
+151|Tôi nóng lòng quá!
+152|Này Zoro, cậu không đi à?! Còn cậu nữa, Brook?!
+153|Tôi sẽ coi tàu.
+154|Tôi cũng vậy.
+155|Tôi không tin người phụ nữ đó.
+156|Trời, cái thằng khốn này...
+157|Ôi, Lilith! Kệ cái tên Đầu Rêu vô danh đó đi!
+158|Gì vậy?
+159|Thử đi.
+160|Thử gì cơ?
+161|Giống như đảo trên trời vậy!
+162|Đúng không?!
+163|Thật sao?!
+164|Cái quái gì vậy?!
+165|Tuyệt quá!
+166|Hoài niệm ghê!
+167|Vậy à?
+168|Lần đầu của tôi đấy!
+169|Cái quái gì thế này?!
+170|Cái này cũng do Vegapunk làm à?!
+171|Đúng vậy! Cậu đoán trúng rồi!
+172|Bằng cách điều chỉnh chính xác không khí của đảo,
+173|tôi đã thay đổi mật độ pyrobroin và hơi ẩm trong nhân ngưng tụ,
+174|tái tạo mây đảo và mây biển của các đảo trên trời!
+175|Tôi đoán không trúng lắm...
+176|Đây là lối vào phòng thí nghiệm!
+177|Ngầu quá!
+178|Hoành tráng!
+179|Trước khi vào, hãy thay đồ phòng thí nghiệm!
+180|Chỗ kia là trancos, phòng thay đồ!
+181|Chào mừng.
+182|Bộ đồ tôi ưa thích...
+183|Cái quái gì đây?!
+184|Thử gạt cần trên đôi giày Dom kia đi.
+185|Chúng vừa với mọi bàn chân!
+186|Cái này đúng không?
+187|Trông nặng quá...
+188|Nhẹ quá!
+189|Lại còn dễ thương nữa!
+190|Cậu mặc đẹp lắm, Robin!
+191|Hoàn hảo!
+192|Cái này có thể siết chết người ta đấy!
+193|Sao cậu cứ nói mấy câu rợn người thế...?
+194|Đồ tương lai này làm tôi phấn khích quá!
+195|Làm tốt lắm, Vegapunk!
+196|Chúng vừa khít cả với cơ thể tôi!
+197|Siêu!
+198|Của tôi chỉ là áo aloha bình thường!
+199|Thôi, Nami với Robin siêu dễ thương thì ai thèm quan tâm?!
+200|Tôi chưa từng thấy thời trang như vầy!
+201|Của cậu đẹp lắm, Robin! Trông ngầu ghê!
+202|Vậy à?
+203|Tôi trông thế nào?
+204|Cậu mặc gì cũng giống biến thái!
+205|Cậu quá khen!
+206|Thiên tài thậm chí còn thấy được tương lai của chính mình...
+207|Cậu đang nói gì vậy, Vegapunk?
+208|Tôi nghĩ...
+209|tôi sắp chết rồi.
+210|Đừng đùa nữa!
+211|Không buồn cười đâu.
+212|Tôi chỉ muốn các cậu biết rằng...
+213|Dragon.
+214|Cậu không nên đi cùng họ sao?
+215|Đây là đảo của chính phủ.
+216|Ai sẽ giải cứu họ nếu bị bắt?
+217|Tôi cũng nghĩ có thể thế.
+218|Dùng trà chứ?
+219|Được. Cảm ơn.
+220|Các quý ông!
+221|Các người vẫn còn ở đây à?
+222|K-Khoan đã nào!
+223|Tôi nói là sẽ xuống ở bất cứ đâu trừ Wano...
+224|Nhưng không phải đây, các quý ông ơi!
+225|Đây là đảo của chính phủ!
+226|Nghe nói các người đã giúp thuyền trưởng của bọn tôi. Cảm ơn.
+227|Giờ thì biến đi.
+228|Tôi sẽ bắt chúng trả giá!
+229|Trông vui quá!
+230|Được rồi!
+231|Đỉnh quá!
+232|Cầu thang đang di chuyển!
+233|Nó chui ra từ dưới đất kìa!
+234|Cơ chế vận hành thế nào vậy?
+235|Cái gì cấp năng lượng cho nó?
+236|Lửa là thứ vận hành hòn đảo này!
+237|Có thể chuyển lửa thành mọi dạng năng lượng.
+238|Ở đây có nhiều tài nguyên không?
+239|Tôi vẫn đang nghiên cứu xem thứ gì cháy tốt nhất.
+240|Giá mà có ngọn lửa không bao giờ tắt, tôi còn làm được cả mặt trời!
+241|Mặt trời á?!
+242|Hả?!
+243|Có bức tường!
+244|Này, mở ra đi!
+245|Sao còn chần chừ? Cứ đi qua đi!
+246|Đừng để mắt đánh lừa.
+247|Lilith! Lilith!
+248|Có chuyện gì vậy, Edison?
+249|Lilith, em yêu!
+250|Giờ tôi không nghe thấy gì nữa–
+251|Cổ ổng! Đầu ổng!
+252|Đừng lo.
+253|Nếu đầu ổng bị chặt thì máu đã văng khắp nơi rồi.
+254|Cảm ơn bình luận nhé! Chẳng đáng sợ tí nào!
+255|Sanji! Cậu có sao không?!
+256|Ừ.
+257|Cậu cứ bước qua là được.
+258|Có vẻ không ổn...
+259|Được rồi.
+260|Cái gì?!
+261|Tôi cũng đi.
+262|N-Này...
+263|Xin phép.
+264|Tôi qua được rồi...
+265|Tại sao?
+266|Sao họ làm rối rắm vậy?
+267|Hả?
+268|Gì?! Bên này cửa chỉ là sắt thôi!
+269|Làm sao mà được vậy?!
+270|Lilith biến mất rồi!
+271|Này!
+272|Cứ đi thẳng tới đi!
+273|Hả? Ai đó?
+274|Tôi là Vegapunk Edison!
+275|Rất vui các bạn đã đến!
+276|Mời đi lối này!
+277|Sắp tới rồi.
+278|Không biết phía trước có gì.
+279|Đến lúc đi tìm kho báu của tương lai!
+280|"Kho báu của tương lai" là gì?
+281|Kiểu như những bông hoa làm bằng đá quý!
+282|Không biết là trẻ con hay lỗi thời nữa...
+283|Future Kick!
+284|Có người ở đó!
+285|Hả?
+286|Này! Sao lại thế?!
+287|Jinbe?!
+288|Trẻ quá.
+289|Trông cũng khác nữa.
+290|Khả năng một: Là con của Jinbe!
+291|Khả năng hai: Jinbe bị biến thành trẻ con!
+292|Không...
+293|Khả năng ba: Là bản sao của Jinbe!
+294|Cậu ta có cánh...
+295|và có vẻ kỳ quái...
+296|Này! Cậu là ai?!
+297|Trông như trẻ con mà to bằng Jinbe!
+298|Tôi có linh cảm chẳng lành...
+299|Khả năng bốn!
+300|Là Pacifista!
+301|Là cái bẫy!
+302|Tôi biết chính phủ không tử tế thế đâu mà!
+303|Dừng lại, Jinbe!
+304|Nó không phản ứng với cái tên đó.
+305|Vậy là bản sao của Jinbe à?
+306|Thế cũng đâu dễ hơn!
+307|Mà tôi đâu định đánh một đứa trẻ!
+308|Cậu ta là người dùng sức mạnh à?!
+309|Chuyện gì đang xảy ra vậy?!
+310|Cậu muốn làm gì, Nami?! Cậu muốn đánh không?!
+311|Khoan, Zeus!
+312|Này! Đợi chút!
+313|Sức mạnh đó thuộc về...
+314|Nami!
+315|Này! Dừng lại!
+316|Jinbe...
+317|Đồ khốn! Thả Nami ra!
+318|Chết tiệt!
+319|Dù là tác phẩm của Vegapunk hay không, tôi sẽ bắt mày trả giá!
+320|Được lắm! Án tử đây!
+321|Dù mày có là...
+322|Jinbe thật đi nữa!
+323|Tôi đồng ý.
+324|Việc cậu vừa làm không thể tha thứ!
+325|Gigante Fleur!
+326|Sea Serpent Snapdragon!
+327|Spank!
+328|Tránh ra, Robin!
+329|Cậu ta cũng dùng Karate Người Cá à?!
+330|Lethal Green Star!
+331|Skull Bombgrass!
+332|Dù biết không phải Jinbe, vẫn thấy sai sai!
+333|Trúng chưa?!
+334|Ừ, chắc là trúng!
+335|Biến mất rồi!
+336|Biến mất rồi á?!
+337|Tại sao?!
+338|Tôi đã đánh trúng mà, đúng không?!
+339|Này!
+340|Thả tôi ra!
+341|Usopp!
+342|Sanji, để tôi!
+343|Usopp, đừng cử động!
+344|Chết tiệt! Thả tôi ra!
+345|Tôi bảo đừng cử động!
+346|Nguồn năng lượng đó...
+347|Cái quái gì vậy...?
+348|Đỉnh...
+349|Né đi, S-Shark!
+350|Tia sáng!
+351|Nó bắn cả tia laser!
+352|Gã này là ai vậy?!
+353|Đấm cũng đau kinh khủng!
+354|Suýt nữa thì chết!
+355|Seraphim vẫn còn nhỏ tuổi!
+356|Nó chưa sẵn sàng cho thí nghiệm laser đâu!
+357|Đúng thế!
+358|Hắn nghĩ một con Seraphim giá bao nhiêu chứ?!
+359|Tôi xé đầu thằng đần này ra nhé?!
+360|Ác quá!
+361|Đừng nương tay với hải tặc dù chỉ một chút!
+362|Tôi sẽ chôn bọn chúng ngay tại đây!
+363|Ác thật đấy!
+364|S-Shark, đánh cho bọn chúng ra bã đi!
+365|Cho chúng một trận nhừ tử!
+366|Đủ rồi!
+367|Tôi đâu định đi xa tới vậy!
+368|Eureka! Tôi vừa nghĩ ra một phát minh mới!
+369|Thật sao?
+370|Vậy tôi sẽ lo vụ này!
+371|Phần còn lại giao cho cậu...
+372|Pythagoras!
+373|Hả?!
+374|Tất nhiên!
+375|Dữ liệu chiến đấu thú vị thế này đâu phải ngày nào cũng có!
+376|Tôi phải vẽ bản thiết kế!
+377|Bận quá, bận quá!
+378|Giờ có mèo giúp tôi cũng mừng!
+379|Tuyệt vời!
+380|Xuất sắc!
+381|Kiểu tấn công của Seraphim đang phát triển khi nó lớn lên!
+382|Liệu điều này có chứng minh giả thuyết của tôi rằng kinh nghiệm được lưu trong yếu tố di truyền?
+383|Nào!
+384|Cho chúng một trận ra trò!
+385|S-Shark!
+386|Đây có thể là lời giải cho vấn đề tăng trưởng nhanh!
+387|Nhịp tim trên 90 BPM! Máu xanh chảy nhanh hơn!
+388|Cho chúng thấy bản lĩnh của cậu đi!
+389|Tôi càng viết...
+390|bụng càng sôi!
+391|Ý tưởng cứ tuôn ra không dừng được!
+392|Tôi không có thời gian ăn!
+393|Cậu ăn thay tôi đi, York!
+394|Được thôi!
+395|Đúng rồi! Đầu óc tôi đang hấp thụ dưỡng chất!
+396|Tôi còn nhiều ý tưởng hơn nữa!
+397|Ăn đi! Ăn đi! York!
+398|Thêm một phần nữa cho bà, Tiến sĩ York.
+399|Không, chưa đủ!
+400|Mang thêm cho tôi!
+401|Vâng, thưa tiến sĩ! Có ngay!
+402|Ngon quá!
+403|BMI hiện tại của cô ấy hơn 600!
+404|Tôi không muốn ăn nữa!
+405|Đúng rồi, S-Shark!
+406|Dữ liệu chiến đấu cứ liên tục cập nhật!
+407|Ôi không, không phải lúc này...!
+408|Ái, ái... Tôi tuyên bố đình chiến tạm thời!
+409|Tôi không thể bỏ lỡ cơ hội theo dõi sự phát triển của nó!
+410|Tôi phải đi vệ sinh, nhưng không được phí phút nào!
+411|Nhẹ nhõm hơn nhiều!
+412|Nhẹ nhõm hơn nhiều!
+413|Nhẹ nhõm hơn nhiều!
+414|Digestion Punch!
+415|Đúng rồi! Đến lúc thí nghiệm!
+416|Làm ơn mang cho tôi mọi tài liệu liên quan đến Trái Ác Quỷ!
+417|Chuyển hết cho Tiến sĩ Pythagoras!
+418|Chuẩn bị cho thí nghiệm của Tiến sĩ Edison!
+419|Đến phòng mô phỏng số 88!
+420|Giờ ngủ trưa.
+421|Đây là chu kỳ ăn vặt, đi vệ sinh, ngủ lần thứ tư hôm nay của Tiến sĩ York!
+422|Thật hả?!
+423|Đủ rồi, Seraphim.
+424|Dừng lại.
+425|Edison, Lilith, Pythagoras!
+426|Tôi nghĩ các cậu đã đủ rồi.
+427|Ôi, tiếc quá...
+428|Chết tiệt!
+429|Ái!
+430|Sao tên vô lại đó lại chen vào?!
+431|Chúng tôi đang đến đoạn hay mà!
+432|Eureka!
+433|Gã đó đến cứu bọn mình à?
+434|Làm gì có, hắn cũng đáng ngờ như mấy người kia!
+435|Chắc là đồng nghiệp của Lilith.
+436|Vậy gã này chắc là...
+437|Tôi là Tiến sĩ Vegapunk Shaka.
+438|Lại thêm một người nữa à?!
+439|Mấy người bị sao vậy?!
+440|Chắc các bạn là băng Mũ Rơm.
+441|Đúng rồi! Giờ nói xem đôi giày này bị làm sao!
+442|Chúng dính chặt xuống sàn!
+443|Giày Dom có thể dễ dàng bị điều khiển bằng nam châm trong phòng thí nghiệm.
+444|Vậy là có kháng cự cũng vô ích.
+445|Không thể tin hải tặc được.
+446|Còn có một Vegapunk nữ, và một người khác nói qua loa nữa...
+447|Ừ...
+448|Tôi cũng là Vegapunk.
+449|Tôi không hiểu gì hết!
+450|Các người có bao nhiêu người vậy?!
+451|Có khi tôi cũng là Vegapunk...
+452|Cái gì?!
+453|Đời nào!
+454|Hòn đảo này có giống tương lai với các bạn không?
+455|Có, tuyệt vời lắm!
+456|Không phải tương lai bình thường đâu!
+457|Có cả những hải thú cơ khí kia!
+458|Rồi cả Vegaforce-01 và hệ thống A.C. của đảo nữa!
+459|Đúng là một tương lai đỉnh cao!
+460|Mà tôi chưa từng thấy thành phố nào như vậy...
+461|Tôi muốn đi xem xét xem mọi thứ vận hành thế nào!
+462|Đừng lạnh lùng thế!
+463|Làm bạn đi, Vega!
+464|Ngay cả công nghệ của tôi vẫn còn lạc hậu quá...
+465|Hòn đảo này đến từ quá khứ.
+466|Cái gì?!
+467|"Đến từ quá khứ" nghĩa là sao?!
+468|Nếu tôi nói với các bạn rằng...
+469|900 năm trước từng có một vương quốc tiên tiến như Egghead...?
+470|Các bạn có tin không?
+471|Chín trăm năm trước?!
+472|Cậu đang nói gì vậy?!
+473|Là thật đấy!
+474|Nhìn kìa, Chopper!
+475|Không phải holo-holo đâu!
+476|Nó có thật!
+477|Nó làm bằng sắt!
+478|Cái gì đây?!
+479|Trông khá tả tơi.
+480|Nó từng hoạt động à?
+481|Vậy cần đến công nghệ tương lai đấy.
+482|Chẳng phải nó cũ quá sao?
+483|Tôi muốn cưỡi nó!
+484|Ừ, làm thôi!
+485|Đi nào, Chopper!
+486|Charlotte Pudding
+487|Charlotte Pudding
+488|Băng hải tặc Big Mom
+489|Băng hải tặc Big Mom
+490|Đảo Tương Lai, Egghead
+491|Đảo Tương Lai, Egghead
+492|Luffy, 70 tuổi
+493|Luffy, 70 tuổi
+494|(Trong một tương lai có thể xảy ra)
+495|(Trong một tương lai có thể xảy ra)
+496|Team Sunny
+497|Team Sunny
+498|Labophase Đảo Tương Lai Egghead
+499|Labophase Đảo Tương Lai Egghead
+500|Tại phòng thí nghiệm
+501|Tại phòng thí nghiệm
+502|P
+503|P
+504|y
+505|y
+506|t
+507|t
+508|h
+509|h
+510|a
+511|a
+512|g
+513|g
+514|o
+515|o
+516|r
+517|r
+518|a
+519|a
+520|s
+521|s
+522|t
+523|t
+524|h
+525|h
+526|e
+527|e
+528|W
+529|W
+530|i
+531|i
+532|s
+533|s
+534|e
+535|e
+536|York Tham Lam
+537|York Tham Lam
+538|Edison
+539|Người Nhìn Xa
+540|Người Nhìn Xa
+541|Người Nhìn Xa
+542|Người Nhìn Xa
+543|Người Nhìn Xa
+544|Người Nhìn Xa
+545|Người Nhìn Xa
+546|Người Nhìn Xa
+547|Shaka Công Chính
+548|Shaka Công Chính

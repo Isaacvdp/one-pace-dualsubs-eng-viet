@@ -1,0 +1,386 @@
+1|Đô đốc Kizaru đã đổ bộ!
+2|Kẻ địch đã huy động!
+3|Đừng để chúng bắn laser!
+4|Tấn công!
+5|– Là Hải Thú vũ khí hóa! – Là Hải Thú vũ khí hóa!
+6|Các Hải Thú vũ khí hóa đang tấn công!
+7|Nguy rồi!
+8|Phải hạ chúng trước khi chúng đánh chìm tàu ta!
+9|Cứ để tôi!
+10|Steam Knuckle!
+11|Quên mấy con tàu đi!
+12|Các ngươi đối đầu với ta!
+13|Các Phó Đô đốc cũng đã đổ bộ!
+14|Họ giam các đặc vụ Cipher Pol ở phòng thí nghiệm nào?!
+15|Cái ở trên kia.
+16|Hải Quân và các Hải Thú robot...
+17|vừa bắt đầu giao chiến ở bờ biển!
+18|Chừng nào Sentomaru còn chỉ huy Pacifista,
+19|hệ thống phòng thủ của đảo không thể bị phá!
+20|Chẳng phải vì thế mà hắn xuất hiện sao?! Để hạ Sentomaru?!
+21|Kizaru?!
+22|Hắn đến rồi sao?!
+23|Không thể nào!
+24|Hắn đang chiến đấu ngay dưới chân chúng ta!
+25|Kizaru hả?
+26|Chuyện này gợi lại vài kỷ niệm khó chịu ở Quần đảo Sabaody...
+27|Tiếc thật. Các ngươi toi đời rồi.
+28|Không thể nào! Đánh với Kizaru, trời ạ...
+29|Tôi xin lỗi, Sentomaru!
+30|Một trận chiến đau lòng!
+31|Nếu cô muốn bỏ chạy, tôi hiểu!
+32|Ngẩng đầu lên, Stella!
+33|Giờ cứ tập trung giải mật mã đã!
+34|Edison nói đúng!
+35|Phải nhanh lên!
+36|Được!
+37|Đầu hàng đi!
+38|Sentomaru!
+39|Thánh Yasakani Ngọc.
+40|Tôi xin lỗi, Chú!
+41|Tôi và Mũ Rơm Luffy đã hứa với nhau!
+42|Mũ Rơm?
+43|Từ bao giờ cậu đứng về phía hải tặc?
+44|Tôi sẽ hợp tác với bất kỳ ai...
+45|giúp người đã cứu mạng tôi thoát khỏi đảo này!
+46|Lạ thật.
+47|Họ nhờ chúng ta săn gấu, nhưng...
+48|Chẳng lẽ thằng nhóc đó đã hạ trước rồi?
+49|Tao ghét lũ yếu đuối sống trong làng!
+50|Tao sẽ không bao giờ quay lại!
+51|Họ đuổi cháu ra rồi hả?
+52|Tôi mạnh đến mức chẳng thấy đói!
+53|Nhưng tôi muốn làm việc!
+54|Tôi muốn có tiền!
+55|Ồ, cháu có thứ muốn mua à?
+56|Cơm nắm!
+57|Hồi đó cậu là đứa trẻ dễ thương lắm...
+58|Làm việc?
+59|Có vẻ cháu rất tự tin vào sức mạnh của mình.
+60|Này nhóc, làm vệ sĩ cho chú nhé?
+61|Chú định thuê cháu sao?!
+62|Cháu làm!
+63|Chú! Chú!
+64|Cháu gọi tôi à?
+65|Chú!
+66|Tôi nên bảo vệ ông Punk thế nào?
+67|Chú?
+68|Trông tôi đã đủ già để làm chú chưa?
+69|Cháu muốn chú dạy cháu, Chú ơi!
+70|Ta đã cố hết sức dạy cậu rồi, Sentomaru.
+71|Ashigara Dokkoi!
+72|Nhưng...
+73|phòng thủ của tôi...
+74|mạnh ngang chú.
+75|Pacifista.
+76|Chỉ huy của các ngươi bất tỉnh, nên kế hoạch thay đổi.
+77|Hỗ trợ các tàu Hải Quân chống lại các Hải Thú vũ khí hóa.
+78|Mệnh lệnh của Pacifista...
+79|đã bị ghi đè.
+80|Đánh chìm chúng thì phí quá,
+81|nhưng nếu chỉ giữ được một bên, chúng ta chọn Pacifista.
+82|Báo cáo đầy đủ thiệt hại cho ta...
+83|trong vài phút vừa qua.
+84|Sentomaru gục rồi!
+85|Cái gì?!
+86|Mau tắt hệ thống phòng thủ thôi!
+87|Ừ!
+88|Không thể để sự hy sinh của Sentomaru thành vô ích!
+89|Bỏ đi. Tôi cũng là Vegapunk mà.
+90|Kizaru chính là ánh sáng!
+91|Hắn có thể xuyên qua rào laser!
+92|Gì cơ?!
+93|Ý cậu là hắn vào thẳng được sao?!
+94|Đúng!
+95|Hắn đã đánh bọn tôi tơi tả một lần rồi!
+96|Lâu rồi không gặp...
+97|Băng Mũ Rơm.
+98|Nhanh lên, nhanh lên!
+99|Rào chắn vừa sập là bọn mình chuồn ngay!
+100|Đến giờ vẫn suôn sẻ!
+101|Tôi sẽ đưa tàu ra phía sau!
+102|Hay đấy!
+103|Ăn lúc còn ăn được.
+104|Ừ.
+105|Bụng đói thì không đánh nhau được.
+106|Giờ này mà các cậu còn ăn à?!
+107|Bọn mình sắp chuồn rồi, mọi người!
+108|Lilith! Chuyện gì thế?!
+109|Báo động khẩn cấp?!
+110|Tại sao?! Tôi tưởng nơi này...
+111|không thể bị xâm nhập!
+112|Bằng mọi giá, hãy bảo vệ:
+113|Nhà máy điện.
+114|Punk Records.
+115|York.
+116|Và nếu được...
+117|một người bạn cũ...
+118|nhưng tiếc thay...
+119|Bằng mọi giá, hãy loại bỏ:
+120|Tiến sĩ Vegapunk.
+121|Kizaru đã vào được trong mái vòm!
+122|Luffy và mọi người đang ở ngoài đó!
+123|Không ổn rồi. Luffy!
+124|Báo cho họ qua ốc sên đi!
+125|Luffy! Chạy đi!
+126|Cho đến khi tàu vào vị trí,
+127|tôi sẽ không tắt rào chắn!
+128|Stussy!
+129|Stussy?!
+130|Nami, tôi mượn cái này!
+131|Gì vậy?
+132|Trời! Làm gì thế?!
+133|Súng bong bóng?!
+134|Có vẻ hắn quên mất cô rồi!
+135|Hả?!
+136|Vậy là các ngươi có viện binh nên tưởng có thể ra tay à?!
+137|Với Kizaru và ta ở đây,
+138|tất cả các ngươi chết chắc!
+139|Đừng coi thường bọn tôi!
+140|Hèn gì tàu của họ không ở bờ biển.
+141|Nó ở đây từ đầu!
+142|Nhanh lên!
+143|Kizaru?! Hắn là Đô đốc Hải Quân!
+144|Kế hoạch là gì, Luffy?!
+145|Hắn đi đâu rồi?!
+146|Này, Luffy!
+147|Này, lâu rồi không–
+148|Thế thì bất lịch sự quá.
+149|Kizaru!
+150|So với hai năm trước...
+151|bọn tôi mạnh gấp trăm lần!
+152|Cuối cùng anh ấy cũng lên đến đỉnh!
+153|Nô lệ Bất Khả Chiến Bại Kuma đã trở lại!
+154|Binh lính, chặn hắn lại!
+155|Hắn làm gì ở đây?!
+156|Ôi không!
+157|Không cản nổi hắn!
+158|Ursus Shock!
+159|Một tên nô lệ láo xược...
+160|Ngươi nghĩ mình đang làm gì vậy?
+161|Hôm nọ là Quân Cách Mạng, giờ lại thế này...
+162|Sự tàn phá này chưa từng có, Kuma!
+163|T-Thủy sư Đô đốc Sakazuki...
+164|Đồ cặn bã vô dụng!
+165|Lũ lính các ngươi hoàn toàn vô dụng!
+166|Này, Akainu!
+167|Đêm qua ta gọi tôm hùm cho bữa tối, mà họ bảo hết rồi!
+168|Chưa bao giờ có chuyện đó!
+169|Nguồn lương thực của Mary Geoise bị làm sao vậy?!
+170|Này, giờ không phải lúc nói chuyện đó!
+171|Ta vừa bị thương đấy!
+172|Bạo Chúa Kuma chỉ là một tên nô lệ!
+173|Xử tử hắn ngay đi!
+174|Vấn đề là, Kuma...
+175|nếu không kiểm soát được ngươi,
+176|thì chúng ta không thể để ngươi tự do được.
+177|Lẽ ra ý thức của ngươi đã bị xóa sạch.
+178|Ngươi coi như đã chết rồi.
+179|Vậy ngươi định đi đâu?!
+180|Chó Địa Ngục!
+181|Ta không biết ngươi vẫn chảy máu như con người đấy.
+182|Dừng lại, Kuma!
+183|Cứ sủa thoải mái, nhưng Kuma sẽ không bao giờ lấy lại ý thức.
+184|Hắn tự nguyện tái sinh thành vũ khí.
+185|Nói dối!
+186|Không thể nào...
+187|Không đời nào ông ấy chọn thế!
+188|Ông ấy sẽ không bao giờ bỏ rơi tôi!
+189|Này! Kuma đâu rồi?!
+190|Đừng nói là các ngươi để hắn thoát!
+191|Ngươi là Thủy sư Đô đốc mà!
+192|Ngươi chỉ là con rối...
+193|không có trí óc hay ý chí tự do...
+194|Pacifista và toàn thể Hải Quân, tiếp tục bắn!
+195|Tiêu diệt các Hải Thú vũ khí hóa!
+196|Tiến vào Fabriophase! Chiếm đảo!
+197|Đô đốc Kizaru đã vào Labophase trên mây!
+198|Gum-Gum...
+199|Black Mamba!
+200|Giờ ta hiểu vì sao ngươi hạ được Kaido.
+201|Ngươi quả là kẻ mạnh.
+202|Tuy nhiên...
+203|điều gì khiến một hải tặc như ngươi muốn bảo vệ Vegapunk?
+204|Ông nói đi!
+205|Tại sao các người muốn giết ông Apple?!
+206|Không phải ta muốn...
+207|Hắn định đi xa đến đâu?!
+208|Ta không muốn giết ông ta.
+209|Ta quen Vegapunk lâu rồi...
+210|nên mong ngươi đừng can dự.
+211|Gia tốc là sức mạnh!
+212|Hoàn thành rồi!
+213|Tên của nó là Vegaforce-01!
+214|Giấc mơ của đàn ông!
+215|Một con robot khổng lồ!
+216|Luffy!
+217|Chuyện gì thế?!
+218|Tôi tưởng mình tiêu rồi!
+219|Ôi... Ôi không!
+220|Franky! Bonney!
+221|Hả?
+222|Lilith?!
+223|Chạy đi!
+224|Vegaforce-01 sắp...
+225|Cứ chạy đi!
+226|Khốn kiếp!
+227|Con robot trong mơ của chúng ta, Vegaforce-01...
+228|Thằng khốn đó phải trả giá!
+229|Tàu Sunny có sao không?!
+230|Này! Mũ Rơm bay xuyên qua bọn tôi!
+231|Kizaru, đồ khốn!
+232|Nhìn con lớn chưa kìa, Bonney...
+233|Trẻ con bây giờ lớn nhanh thật.
+234|Ông vẫn còn thù hằn à?
+235|Có lệnh ám sát người mà cô ghét, Tiến sĩ Vegapunk.
+236|Im đi.
+237|Tôi có mục tiêu mới trong tầm ngắm rồi!
+238|Age Skewer!
+239|Ồ.
+240|Ta không muốn...
+241|làm hại người quen ngoài phạm vi nhiệm vụ.
+242|Không! Đừng làm thế...!
+243|Bonney!
+244|Đủ rồi, Kizaru!
+245|Radical...
+246|Be–
+247|Hả?!
+248|Hắn đi đâu rồi?!
+249|Hắn biến mất sao?!
+250|Stella gặp nguy rồi!
+251|Franky! Gọi họ đi!
+252|Hả?
+253|Phòng điều khiển, nghe rõ trả lời!
+254|Franky, cậu ổn chứ?!
+255|Bọn tôi nghe thấy tiếng nổ lớn bên đó!
+256|Usopp đấy à? Mọi người ổn cả chứ?!
+257|Gì cơ? Ừ, ừ...
+258|Tốt quá! Vậy là hắn chưa đến đó.
+259|Ý cậu là sao?
+260|Eureka!
+261|Mật mã tắt hệ thống phòng thủ...
+262|– ...đã được giải! – ...đã được giải!
+263|Thật sao?!
+264|Thấy chưa, York!
+265|Thật á?!
+266|Khốn kiếp! Lũ thông minh vặt!
+267|Franky, bọn tôi có thể hạ rào chắn bất cứ lúc nào!
+268|Cậu đã đưa Vegaforce-01 và tàu ra phía sau chưa?!
+269|Chưa, vì...
+270|Tiếc thật.
+271|Kế hoạch trốn thoát của các ngươi thất bại rồi.
+272|Vegapunk.
+273|K-K-Kizaru!
+274|Ông đến đây từ bao giờ?!
+275|Tại... Tại-Tại-Tại sao?!
+276|Luffy sao rồi?!
+277|Chúng ta xong đời rồi...
+278|Vậy là ngươi gây ra vụ nổ đó?
+279|Phải...
+280|Đáng tiếc thay...
+281|con robot mơ ước khổng lồ của các ngươi...
+282|đã bị nổ tan tành.
+283|Hả?!
+284|Gì cơ?!
+285|Nhảm nhí!
+286|Mong các ngươi hiểu cho...
+287|Chuyện này rất khó với ta, và ta không muốn kéo dài.
+288|Ôi...
+289|Gì thế?!
+290|Gì?! Gì?!
+291|Gì thế?!
+292|Gì thế?!
+293|Gì thế?!
+294|Gì thế?!
+295|Gì thế?!
+296|Gì thế?!
+297|Phù, cay thật!
+298|Ngươi đây rồi.
+299|Vậy đây hẳn là...
+300|Đánh hay đấy, hất tôi xuống tận đáy!
+301|Tôi tưởng xuyên qua rào chắn hai lần là chết chắc rồi!
+302|Trong Labophase...
+303|Trong Labophase...
+304|Cấp bậc Quyền Hạn Pacifista
+305|Ngũ Lão Tinh
+306|Vegapunk (Stella + Các Vệ tinh)
+307|Sentomaru
+308|Chip Quyền Hạn
+309|Ngày hôm trước Mary Geoise
+310|Ngày hôm trước Mary Geoise
+311|Chó Địa Ngục
+312|Chó Địa Ngục
+313|Chó Địa Ngục
+314|Chó Địa Ngục
+315|Chó Địa Ngục
+316|Chó Địa Ngục
+317|Chó Địa Ngục
+318|Chó Địa Ngục
+319|Chó Địa Ngục
+320|Chó Địa Ngục
+321|Chó Địa Ngục
+322|Chó Địa Ngục
+323|Chó Địa Ngục
+324|Chó Địa Ngục
+325|Chó Địa Ngục
+326|Chó Địa Ngục
+327|Chó Địa Ngục
+328|Chó Địa Ngục
+329|Chó Địa Ngục
+330|Chó Địa Ngục
+331|Chó Địa Ngục
+332|Chó Địa Ngục
+333|Chó Địa Ngục
+334|Chó Địa Ngục
+335|Chó Địa Ngục
+336|Chó Địa Ngục
+337|Chó Địa Ngục
+338|Chó Địa Ngục
+339|Chó Địa Ngục
+340|Chó Địa Ngục
+341|Chó Địa Ngục
+342|Chó Địa Ngục
+343|Chó Địa Ngục
+344|Chó Địa Ngục
+345|Chó Địa Ngục
+346|Chó Địa Ngục
+347|Chó Địa Ngục
+348|Chó Địa Ngục
+349|Chó Địa Ngục
+350|Chó Địa Ngục
+351|Chó Địa Ngục
+352|Chó Địa Ngục
+353|Chó Địa Ngục
+354|Chó Địa Ngục
+355|Chó Địa Ngục
+356|Chó Địa Ngục
+357|Chó Địa Ngục
+358|Chó Địa Ngục
+359|Chó Địa Ngục
+360|Chó Địa Ngục
+361|Chó Địa Ngục
+362|Chó Địa Ngục
+363|Chó Địa Ngục
+364|Chó Địa Ngục
+365|Chó Địa Ngục
+366|Chó Địa Ngục
+367|Chó Địa Ngục
+368|Chó Địa Ngục
+369|Chó Địa Ngục
+370|Chó Địa Ngục
+371|Chó Địa Ngục
+372|Chó Địa Ngục
+373|Chó Địa Ngục
+374|Chó Địa Ngục
+375|Chó Địa Ngục
+376|Chó Địa Ngục
+377|Chó Địa Ngục
+378|Chó Địa Ngục
+379|Chó Địa Ngục
+380|Chó Địa Ngục
+381|Chó Địa Ngục
+382|Chó Địa Ngục
+383|Hiện tại Egghead Tân Thế Giới
+384|Hiện tại Egghead Tân Thế Giới
+385|Phòng điều khiển Labophase
+386|Phòng điều khiển Labophase

@@ -1,0 +1,516 @@
+1|What a shame!
+2|I win again!
+3|You guys have a lot of free time.
+4|Hand over the cell keys.
+5|Huh?
+6|Who the hell are you?
+7|Hey.
+8|Who said you imbeciles could speak?
+9|What'd you say?!
+10|You've got some nerve, missy.
+11|Maybe a simple "Shut up" is easier to understand?
+12|Kneel before me.
+13|Negative...
+14|Hollow!
+15|Negative! Negative!
+16|Negative! Negative!
+17|I'm sorry that I'm more cowardly than a water flea...
+18|I wanna give up piracy and live out my days in prison...
+19|Alright, we're set!
+20|Let's go, guys.
+21|Not very lively around here...
+22|Hey! You!
+23|Huh?
+24|Ouch. Ow, ow, ow...
+25|Hey, you.
+26|Huh?
+27|You're...
+28|Are you the one they call Koby the Hero?!
+29|I'll free you, so you're going to free Master Moria from his cell.
+30|Moria?
+31|Gecko Moria is here?
+32|Yes, he is!
+33|Master Moria's life is at risk!
+34|Free him...?
+35|Big news!
+36|Captain Koby has escaped!
+37|Seriously?!
+38|He escaped, so he's not the commodore's prize anymore, right?!
+39|How much will we get if we capture him?!
+40|Well, we don't need to put a bounty on him!
+41|Cross Guild will pay it for us!
+42|I bought odds on him with a win ticket!
+43|The payout's gonna be big!
+44|How much will we get if we kill him?!
+45|Wait till you hear this!
+46|He's a five-star bounty!
+47|That means five treasure chests! A total of 500 million berries!
+48|A five-star bounty?!
+49|Captains are usually only worth one!
+50|Alright! Let's hit the jackpot!
+51|Let the hunt begin!
+52|I'm feeline a tickle on the left side of my chest.
+53|That's where the slaves are held before they're sold...
+54|Are they breaking out?!
+55|The slaves escaped?!
+56|Can we hunt them, Pizarro?!
+57|Don't be stupid!
+58|You guys are so greedy!
+59|Bring them all back!
+60|Don't even kill Koby...
+61|or I'll tell Teach!
+62|Why is that mountain talking...?
+63|He knows that we're here!
+64|Let's hurry!
+65|What?
+66|This is it for us...
+67|Just run away before we slow you down.
+68|Don't give up hope.
+69|I'll lure them all away...
+70|so make sure everyone escapes!
+71|Well then...
+72|We'll meet again!
+73|Thanks!
+74|Thank you, Captain Koby...
+75|You're a saint!
+76|You should have captured them yourself, Pizarro.
+77|Like I said, Teach would be pissed.
+78|I just break things whenever I meowve.
+79|Huh?
+80|Mind if I take a shot?
+81|Vasco Shot... What are mew gonna do?
+82|They can't run if I burn down the town.
+83|Hey, don't do that! That would be a meowssive fire!
+84|Teach would be furrious!
+85|It's fine. Leave it to me.
+86|Furget it! We just finished fixing up Rocky Port!
+87|Would you rather leave it to Wolf?
+88|Wolf?
+89|That's meowt of the question!
+90|Mew might as well just destroy the whole town!
+91|I found him!
+92|Damn! I guess I can't outrun them!
+93|Somehow...
+94|I have to keep them busy until everyone can escape to the sea!
+95|Koby the Hero!
+96|Koby the Hero, I want to turn this island...
+97|this Pirate Island...
+98|into a full-fledged nation!
+99|A World Government-affiliated nation!
+100|It'll be the Blackbeard Kingdom...
+101|with me as its king!
+102|How's that?
+103|Stop this nonsense.
+104|There's no way it would work!
+105|It'd be a country of criminals!
+106|Hey, don't step on a man's dream!
+107|I'll negotiate with them using you as a bargaining chip.
+108|If the government or the Marines give in to terrorists, we're all doomed!
+109|Anyway, you're wasting your time.
+110|Because...
+111|I'm a member of SWORD!
+112|SWORD?
+113|What the hell is that?
+114|Oh, I see...
+115|Huh?
+116|This isn't gonna go well.
+117|Give up on the trade, Teach.
+118|What he means...
+119|is that he's a Marine but also not.
+120|He gave up his Marine code.
+121|SWORD is a group of Marines that have already submitted their resignations.
+122|Which means they could even fight the Four Emperors without permission.
+123|They can operate however they choose and disregard any and all orders.
+124|They're free agents.
+125|In exchange...
+126|the Marines are in no way responsible for their actions...
+127|and can fire them anytime.
+128|I see!
+129|So there's the normal idiots who sit around waiting for permission,
+130|and you guys, who charge in without thinking twice!
+131|Now that I get it, I like your style!
+132|But...
+133|I'm not gonna change the plan!
+134|I'll do it anyway!
+135|Even if you're in SWORD,
+136|the people still call you a hero.
+137|I wonder if the Marines can really afford to just abandon you.
+138|Let's ask the public, shall we?!
+139|That way the government can't just wash their hands of this!
+140|Until then, lock him up!
+141|I can't wait!
+142|Don't let him escape!
+143|Get back here, Koby!
+144|Hey!
+145|I'll free you, so you're going to free Master Moria from his cell.
+146|I may have cooperated with a pirate...
+147|but you gotta do what you gotta do!
+148|What's that?
+149|Three Marines spotted at the port!
+150|What? Marines?! No way!
+151|Hurry up!
+152|They're strong! Be careful!
+153|Did someone come to rescue me?
+154|No, no!
+155|How arrogant of me!
+156|I'm ashamed!
+157|Who are they?!
+158|Why are they so strong?!
+159|They're heading toward the center of the town!
+160|What do they want?!
+161|Who cares?! Stop them!
+162|What?
+163|Guns don't work on them!
+164|That's as far as you go!
+165|He cut his head off!
+166|I took one down!
+167|That'll teach you!
+168|That hurt...
+169|What?!
+170|A logia?!
+171|What's with this guy?!
+172|It's like he's made of clay!
+173|Where are you, Koby?!
+174|H-Hey...
+175|Are those buildings moving?!
+176|No, stupid! Of course not!
+177|You drink too much!
+178|Go on! Be a good little boy!
+179|Get a move on!
+180|What a weird lady. Who is that?
+181|Come on, straighten up!
+182|You look pathetic!
+183|Come on! Come on! Come on!
+184|She's whipping a building...
+185|What is it? Staring, are we?
+186|What? No, I...
+187|S-She's a Marine?!
+188|Is it that rare for a pirate to set eyes on a Marine?
+189|Come to me.
+190|You're so cute.
+191|I'll whip you into shape.
+192|You're cornered, Koby!
+193|Oh no! I'm surrounded!
+194|Take aim!
+195|Is this it for me?
+196|On my mark!
+197|Fire!
+198|What?!
+199|What?
+200|What?
+201|What? What?
+202|What?!
+203|It's beautiful!
+204|Wait, no!
+205|Why did a flower come out of the muzzle?!
+206|No, wait...
+207|This is...
+208|one of Dr. Vegapunk's inventions!
+209|It earned him the Mobel Peace Prize!
+210|That's not what I'm asking!
+211|Who did this?!
+212|Koby!
+213|Get over here!
+214|Wait, no!
+215|I didn't mean anythin' weird!
+216|Hibari! What are you doing here?!
+217|Don't tell me...
+218|Yes!
+219|I shot them with flower rounds, which cause gunpowder to bloom!
+220|They can't use their weapons!
+221|Run while you can!
+222|A-And...
+223|if you're hungry, I...
+224|made...
+225|lunch for you!
+226|Huh?
+227|No, I mean...
+228|Prince! Any progress?
+229|Yeah, we just finished up here.
+230|Koby is safe, too!
+231|H-Hey... Has this square always been shaped like this?
+232|What?
+233|Isn't that building moving?
+234|H-Hey, wait!
+235|O-Oh no...
+236|We can't get out of here!
+237|Now, whenever you're ready!
+238|Head to the very center!
+239|I was able to contact Prince!
+240|It's all ready!
+241|Vice Admiral Garp!
+242|Everyone, hang onto something!
+243|Charge!
+244|C'mon! Hurry up!
+245|Let's get out of here!
+246|Look up!
+247|Whaaat?!
+248|– Whaaat?! – Whaaat?!
+249|A Marine ship is flying through the sky!
+250|Why?! How is that possible?!
+251|Who's on it?!
+252|Isn't it... falling toward us?
+253|R-Run!
+254|Look!
+255|On the ship!
+256|No way! I thought he retired!
+257|The legendary...
+258|Hero!
+259|Vice Admiral Garp!
+260|Koby!
+261|I'm here to save you!
+262|Run! Just run!
+263|We can't...
+264|There's no way out!
+265|Hey, you damn pirates!
+266|He's coming! Run!
+267|Vice Admiral Garp...
+268|Why? I'm not even worth saving...
+269|You idiots!
+270|Do you have any idea who the hell you've kidnapped?!
+271|Koby is the future of the Marines!
+272|Not to mention...
+273|my precious protégé!
+274|Galaxy...
+275|Impact!
+276|Cumulo-glorpus!
+277|Damn you, Garp!
+278|He's insane!
+279|I'll make that geezer pay!
+280|Don't move, pirates!
+281|Resistance will only result in further damage!
+282|Absolutely pathetic...
+283|I've really gotten rusty.
+284|Screw you!
+285|As if there's anything left to damage!
+286|Vice Admiral Garp!
+287|Oh, Koby!
+288|You're okay!
+289|Thank goodness!
+290|They didn't kill him!
+291|Really now...
+292|He overdid it.
+293|You're such a naughty boy, Garp!
+294|Garp said Koby's the future of the Marines. I won't stand for it!
+295|I'm gonna sabotage him!
+296|That's something you're supposed to keep to yourself, you spoiled brat.
+297|It's cuter that way.
+298|Koby!
+299|Captain Koby!
+300|Koby!
+301|Tashigi!
+302|Even non-SWORD members came...
+303|Hey, Koby! Why are you lugging that thing around?
+304|Vice Admiral Garp!
+305|We've tried everything, but we can't get the shackle off!!
+306|Please...
+307|do...
+308|some...
+309|thing...
+310|Hibari...!
+311|Hibari!
+312|Hibari!
+313|Kuzan.
+314|Kuzan!
+315|Please thaw her out right now!
+316|It's Aokiji!
+317|Captain Kuzan!
+318|Kuzan!
+319|Don't get me in trouble, Koby.
+320|I can't have you running off...
+321|while Teach is away.
+322|Two years ago, Admiral Akainu and Admiral Aokiji...
+323|fought for the position of the next fleet admiral of Marine Headquarters.
+324|The deadly struggle went on for ten days before a victor emerged:
+325|Akainu.
+326|However, Aokiji refused to serve under him.
+327|And so, he left the Marines.
+328|What the...?!
+329|Blackbeard's here!
+330|Run! Get out of the town!
+331|Hey!
+332|What happened here?
+333|Wait! Who did this?!
+334|No, I don't need to ask...
+335|There's only one person in the world who could've done this!
+336|It's you!
+337|Aokiji!
+338|My crew is frozen solid outside!
+339|Undo it!
+340|You're annoying me.
+341|And don't even think about using your power.
+342|Your crew will shatter and die.
+343|You're their captain, so I think you know.
+344|Do you really think I started it?
+345|Besides, you already know, don't you?
+346|I'm not just heartbroken, I'm furious.
+347|Take a guess who actually started this.
+348|Another round over here!
+349|You can really knock 'em back, Ice Pop!
+350|You're not bad yourself, you son of a bitch!
+351|So what did Akainu say next?
+352|"Two men who enlisted the same year in a fight to the death...
+353|My eyes are burning with tears."
+354|And I said, "Yeah, that's 'cause...
+355|your magma's flowing!"
+356|And now look at me!
+357|I'm down to one leg!
+358|So that's what happens when two admirals fight!
+359|What about Akainu?
+360|Did you at least rip one of his arms off?!
+361|No...
+362|But I'm sure he's scarred to all hell.
+363|Speaking of scars, he might know Burn Scar, Commodore.
+364|Huh? Burn Scar?
+365|There are four important red lode poneglyphs in the world.
+366|Big Mom and Kaido have two of them...
+367|But we can't find the other two!
+368|Once more fate rears its head...
+369|Yeah...
+370|And they say that the Man with the Burn Scar has one of them.
+371|Is it me?
+372|You just got that scar, you idiot!
+373|Rumor has it...
+374|that he sails a pitch-black ship.
+375|And when you get close, he creates a giant whirlpool to swallow you up.
+376|He may have eaten a devil fruit...
+377|I believe he works for the government.
+378|The World Government has dark secrets, after all.
+379|If they hold on to even one of the stones,
+380|it means that no pirate will ever reach the One Piece, the single greatest hidden treasure.
+381|The poneglyphs... I only have bitter memories involving them.
+382|If I saw a red stone like that in Ohara, I'd remember it.
+383|All I can remember...
+384|is a good friend who rebelled against the government...
+385|and a girl with eyes full of despair...
+386|whose fate was in my hands.
+387|What kind of boring story is that?!
+388|Commodore, what should we do?
+389|Huh?
+390|If we take his power for ourselves, it'll be a considerable asset to us...
+391|I heard that, you slimy bastards!
+392|How about I send you to an icy hell?!
+393|Stop, stop, stop!
+394|That's right, I've already heard about you guys hunting devil fruit powers.
+395|Bring it on!
+396|Wait!
+397|I'm sorry!
+398|What my crew member said was ridiculous.
+399|I wouldn't dream of doing that.
+400|What I really wanted to ask you was...
+401|Do you wanna sail with us?
+402|What?! Captain, are you off your rocker?!
+403|You lost your position, didn't you?
+404|Do you have a place to go?
+405|What are you gonna do now?
+406|The guardians of justice have abandoned you!
+407|Man, this must be rock bottom.
+408|A pirate worrying about my prospects.
+409|Wherever you go, whatever you do,
+410|trouble will always find you!
+411|So what flag are you gonna fight under?
+412|Huh?!
+413|I'm different from the Marines!
+414|I have my own brand of justice!
+415|Don't be stupid!
+416|Just because we shared a few drinks doesn't mean I trust scum like you!
+417|Whoa, whoa!
+418|I think you have the wrong idea about pirates.
+419|It's not like we're all buddies here!
+420|The only thing a pirate crew needs...
+421|is to have mutual interests!
+422|You're free now...
+423|so what do you wanna do?
+424|Hey, Kuzan!
+425|Thaw out Hibari!
+426|Let Koby escape!
+427|Come back to the Marines!
+428|You haven't changed at all. Always saying what's on your mind.
+429|But I can't let any of that happen, Garp!
+430|I've always loved...
+431|how straightforward you are...
+432|which is why I'm living the way I want to now!
+433|Bonehead...
+434|Ice...
+435|Ball!
+436|Vice Admiral Garp!
+437|Vice Admiral Garp!
+438|In order to save your beloved protégé,
+439|can you kill your former star pupil?!
+440|Don't live in the past, you moron!
+441|I taught you to live in the moment!
+442|It didn't work!
+443|Listen, Kuzan!
+444|Wavering is a sign...
+445|of weakness!
+446|Blue Hole!
+447|Meanwhile, at Winner Island...
+448|You can hardly call yourself a pirate crew without a ship!
+449|There's no way for you to escape!
+450|The hundred pirates whose hearts you stole at Rocky Port...
+451|are still living in fear on the Pirate Island!
+452|But if I bring them your heart, they're sure to raise a toast!
+453|You really made it for me!
+454|But I can't guarantee it'll work.
+455|Now...
+456|I'm having a hard time deciding whether to sell or use the Op-Op Fruit.
+457|It can even grant me eternal youth, can't it?!
+458|Get your hands...
+459|off my captain!
+460|Bepo...
+461|What?! Sulong?!
+462|No way! The moon isn't even out!
+463|Wait, wait, wait, wait!
+464|Captain!
+465|Dammit! They fled to sea!
+466|Don't let him get away!
+467|Go back, Bepo...
+468|I can't... leave the crew... behind...
+469|I won't go back!
+470|Trust them, Captain!
+471|From that frigid northern port all the way until now...
+472|we've always survived!
+473|So...
+474|none of us will die here!
+475|We've overcome so much together!
+476|So, Captain!
+477|Don't die!
+478|Please...
+479|don't die!
+480|At Winner Island in the New World...
+481|the Heart Pirates' submarine, the Polar Tang,
+482|was sunk.
+483|The Heart Pirates led by Trafalgar Law...
+484|were defeated.
+485|"Ghost Princess" Perona Hollow-Hollow Fruit
+486|"Ghost Princess" Perona Hollow-Hollow Fruit
+487|Captain Koby Marine Headquarters (SWORD)
+488|Captain Koby Marine Headquarters (SWORD)
+489|Beehive, the Pirate Island New World
+490|Beehive, the Pirate Island New World
+491|Shiryu of the Rain Clear-Clear Fruit Invisible Man
+492|Shiryu of the Rain Clear-Clear Fruit Invisible Man
+493|"Corrupt King" Avalo Pizarro Isle-Isle Fruit Island Man
+494|"Corrupt King" Avalo Pizarro Isle-Isle Fruit Island Man
+495|"Heavy Drinker" Vasco Shot Glug-Glug Fruit Booze Man
+496|"Heavy Drinker" Vasco Shot Glug-Glug Fruit Booze Man
+497|"Colossal Battleship" Sanjuan Wolf Huge-Huge Fruit Gigantification Man
+498|"Colossal Battleship" Sanjuan Wolf Huge-Huge Fruit Gigantification Man
+499|Rear Admiral Kujaku Marine Headquarters (SWORD) Granddaughter of "Master Tactician" Tsuru Whip-Whip Fruit Discipline Woman
+500|Rear Admiral Kujaku Marine Headquarters (SWORD) Granddaughter of "Master Tactician" Tsuru Whip-Whip Fruit Discipline Woman
+501|Glorp-Glorp Fruit
+502|Glorp-Glorp Fruit
+503|Glorp-Glorp Fruit
+504|Clay Man
+505|Clay Man
+506|Clay Man
+507|Mud Puppet (Golem)
+508|Mud Puppet (Golem)
+509|Mud Puppet (Golem)
+510|Some Island, New World
+511|Some Island, New World
+512|Some Island, New World
+513|Kuzan Captain of the Tenth Ship Blackbeard Pirates
+514|Kuzan Captain of the Tenth Ship Blackbeard Pirates
+515|Winner Island New World
+516|Winner Island New World

@@ -1,0 +1,377 @@
+1|Tất cả mọi người phải rời khỏi hòn đảo này!
+2|Ý anh là sao, Sentomaru?!
+3|Chuyện gì đang xảy ra trên đảo này?!
+4|Sao anh lại triển khai Pacifista khắp đảo?!
+5|Ngày xưa, một hòn đảo tên Ohara bỗng biến mất khỏi bản đồ thế giới.
+6|Chỉ vì họ chống lại Chính phủ Thế giới.
+7|Vụ Ohara...
+8|Trên đảo Ohara, nơi có thư viện lịch sử lớn nhất thế giới...
+9|các học giả đã giải mã Poneglyph, hành vi bị chính phủ cấm.
+10|Để đáp trả, cư dân của đảo...
+11|bị xóa sổ trong một cuộc pháo kích của Hải Quân.
+12|Người sống sót duy nhất của vụ đó...
+13|là Nico Robin.
+14|Nếu họ định giết ông Punk, người thông minh nhất thế giới...
+15|nghĩa là họ đã cân nhắc cái giá phải trả...
+16|mà vẫn cho rằng cái đầu ông ấy đáng giá.
+17|Nếu đúng vậy, thì một điều còn tệ hơn Ohara...
+18|có thể đang chờ hòn đảo này!
+19|Nhanh lên, Mũ Rơm!
+20|Trên đó đang xảy ra chuyện quái gì vậy...?!
+21|Shave!
+22|Hand Pistol...
+23|Gomu Gomu...
+24|...Yellow Lotus!
+25|...Kong Organ!
+26|Cước Phong Bão...
+27|Tumult!
+28|Sấm Trắng!
+29|Nhất Đao Lưu Rút Kiếm...
+30|Khúc Ca Sư Tử Chí Mạng!
+31|Hả?!
+32|Tha cho tao đi, lũ khốn!
+33|Đừng đứng dậy nữa!
+34|Chúng mày là Kaido chắc?!
+35|Sao đòn của bọn tao không có tác dụng với chúng?!
+36|À phải...
+37|Chúng hơi giống gã King tôi đánh ở Wano.
+38|Băng của Kaido có một Lunarian sao?
+39|Tôi không nghe rõ tên chủng tộc đó...
+40|Ra vậy...
+41|Người đó rất có thể là vật thí nghiệm đã trốn khỏi Punk Hazard cùng Kaido hồi trước...
+42|tên là Alber.
+43|Các Seraphim quả thật...
+44|được cường hóa bằng máu Lunarian của anh ta.
+45|Thì ra là vậy...?
+46|Vậy thì các cậu hãy để mắt đến ngọn lửa đó!
+47|Đòn của chúng ta chỉ có tác dụng khi lửa tắt.
+48|Khi lửa còn cháy, chúng gần như bất khả chiến bại.
+49|Xin lỗi, chắc tôi đã phí khá nhiều sức của mọi người.
+50|Lẽ ra tôi phải nhận ra sớm hơn.
+51|Muộn còn hơn không. Giờ ta biết cách đánh chúng rồi.
+52|Đặc điểm nổi bật của King là...
+53|tóc trắng...
+54|da ngăm...
+55|đôi cánh đen...
+56|và ngọn lửa sau lưng.
+57|Hả?!
+58|Hả?!
+59|Hả?!
+60|Cái gì?!
+61|Cái gì?!
+62|Hả?!
+63|– Lẽ ra cậu phải nhận ra sớm hơn! – Lẽ ra cậu phải nhận ra sớm hơn!
+64|Này! Cậu đi đâu vậy, Mũ Sắt?
+65|Tôi nghĩ mình biết Stella có thể ở đâu.
+66|Đi đi!
+67|Xin lỗi vì làm phiền.
+68|Tránh ra!
+69|Bọn tôi đang vội!
+70|Đi thôi, Zeus!
+71|Ừ!
+72|Nó không phải trẻ con!
+73|Nó đang làm đau bạn tôi!
+74|Nó suýt phá hủy Edison!
+75|Nó là cỗ máy giết người!
+76|Nó không dễ thương!
+77|Nó không phải trẻ con!
+78|Đúng vậy, Nami!
+79|Đừng do dự!
+80|Nhắm mắt lại nếu cần!
+81|Cứ đưa tôi vào đó!
+82|Phần còn lại tôi lo!
+83|Thunderbolt!
+84|Chưa đủ!
+85|Bắt được ngươi rồi!
+86|Trúng phóc!
+87|Xin lỗi, Jinbe...
+88|Nó lại lao xuống rồi!
+89|Chạy đi!
+90|Nami, nó sắp tấn công từ bên dưới!
+91|Cái gì?!
+92|Không có tác dụng!
+93|Điều 1 Hiến pháp Sanji:
+94|Hình phạt cho kẻ dám làm Nami sợ...
+95|là tử hình!
+96|Aubad–
+97|Điều 9 Hiến pháp Sanji:
+98|Hình phạt cho kẻ dám làm Nami hét lên là...
+99|Raw Heat Strike!
+100|Sanji!
+101|Nami, nó làm cậu bị thương không?
+102|Cậu ổn chứ?
+103|Tôi ổn, cảm ơn!
+104|Nghe vậy tôi mừng rồi.
+105|Giờ để tôi xử nó.
+106|Tao đã cảnh cáo mày rồi, nhóc khốn kiếp!
+107|Tao không quan tâm mày là trẻ con hay thậm chí là Jinbe...
+108|kiểu gì cũng bị tử hình.
+109|Jinbe Junior!
+110|Sao mày dám hóa đá York?!
+111|Giờ làm sao đây?!
+112|Nếm thử bong bóng của khẩu súng này đi!
+113|Này!
+114|Chẳng có tác dụng gì cả!
+115|Cái gì?!
+116|Cậu sơ ý rồi!
+117|Bong bóng từ cái máy này chứa đầy năng lượng của biển!
+118|Còn dòng máu xanh đó khiến cô ta yếu y như người ăn Trái Ác Quỷ!
+119|Nghĩa là bong bóng sẽ làm cô ta kiệt sức!
+120|Tuyệt quá, Lilith!
+121|Đúng thế đấy!
+122|Được rồi!
+123|Giờ là cơ hội để khống chế cô ta!
+124|Cứ để tôi!
+125|Buông ta ra!
+126|Đồ thô lỗ hỗn xược!
+127|Biết thân biết phận đi!
+128|Đã hết tác dụng rồi!
+129|Vì nó chỉ sượt qua tay cô ta.
+130|Lẽ ra nó phải dính vào người cô ta chứ!
+131|Đồ xấu xa! Đồ khốn!
+132|Đồ ngốc ngu ngốc!
+133|Cô ta đang nổi cơn tam bành!
+134|Là laser! Chuồn thôi!
+135|V-Vâng!
+136|Chạy đi!
+137|S-Snake! Dừng lại!
+138|Cậu chỉ là Seraphim thôi! Đừng có hỗn!
+139|Sơ hở rồi!
+140|Thấy sao hả, nhóc con?!
+141|Hay lắm, Franky!
+142|Súng bong bóng đúng là tiện thật!
+143|Bỏ cuộc đi, nhóc con!
+144|Cậu... cậu làm tôi đau...
+145|Xin lỗi!
+146|Perfume Femur!
+147|Chết rồi! Tôi đang hóa đá!
+148|Chết tiệt!
+149|Franky bị hóa đá rồi!
+150|Tệ rồi!
+151|Cậu ấy sắp chết!
+152|Cô ta tới rồi!
+153|Dừng lại!
+154|Love-Love Mellow!
+155|Usopp! Lilith!
+156|Nơi duy nhất Stella có thể ở...
+157|là trong căn phòng này...
+158|Cái gì?
+159|Các người là ai?
+160|Các người là kẻ đã làm chuyện này với bọn tôi sao?
+161|Không thể nào...
+162|Các người là đặc vụ Cipher Pol lúc nãy!
+163|Sao các người ở đây?!
+164|Cứu bọn tôi với...
+165|Làm ơn!
+166|Đưa bọn tôi ra khỏi đây...
+167|Tôi không muốn chết...
+168|Stella!
+169|Thì ra cậu ở đây!
+170|Ai đã làm chuyện này với cậu?!
+171|Shaka!
+172|Tôi mừng vì cậu không sao!
+173|Tôi sẽ mở khóa cửa!
+174|Này...
+175|Shaka...
+176|Người đi cùng cậu là ai vậy?
+177|Cái gì?
+178|Shaka!
+179|Cậu ấy bị bắn rồi!
+180|Nhưng tại sao?!
+181|Cảnh giác lên, các cậu.
+182|Cái gì?! Chú Kizaru?!
+183|Phải...
+184|Ông ta đang trên đường tới đây cùng hạm đội hơn một trăm tàu lớn nhỏ.
+185|Hơn một trăm?!
+186|Nhiệm vụ của CP0 là tiêu diệt tiến sĩ và chờ Kizaru đến.
+187|Vậy là họ cử cả một Đô đốc Hải Quân...
+188|Họ coi chuyện này rất nghiêm trọng...
+189|Chắc họ xem đây còn tệ hơn cả Ohara.
+190|Lý do thứ nhất:
+191|Tiến sĩ đang tiếp tục nghiên cứu bị cấm của Ohara.
+192|Hơn nữa, ông ấy còn tiến bộ rất nhiều.
+193|Và lý do thứ hai:
+194|Khác với Ohara, Egghead có sức mạnh để chống trả.
+195|Ý anh là các Seraphim và đội quân Pacifista?
+196|Nói vậy thì việc huy động toàn lực cũng hợp lý.
+197|Có gì xảy ra thì báo tôi!
+198|Hệ thống liên lạc của Labophase đều đã sập.
+199|Rõ.
+200|Mọi người nghe hết chưa?!
+201|Lịch sử đã cho ta biết Hải Quân sẽ làm gì ở đây!
+202|Ý anh là cả bọn tôi lẫn cơ sở này sẽ có kết cục như Ohara sao?!
+203|Chính xác!
+204|Giờ không phải lúc do dự!
+205|Mau sơ tán khỏi Egghead!
+206|Đi!
+207|Chuẩn bị tàu!
+208|Phải rời khỏi đảo thôi!
+209|Trước khi Hải Quân tới!
+210|Nghe lời Sentomaru đi!
+211|Usopp! Lilith!
+212|Nhóc con đáng ghét!
+213|Biến tôi trở lại bình thường đi!
+214|Tôi sơ ý bên phải...
+215|nhưng bên trái tôi vẫn mạnh như thường!
+216|Muốn nếm thử Weapons Left của tôi không?!
+217|Nếu cậu bỏ cuộc ngay, có thể tôi sẽ tha...
+218|Ừm, tôi chỉ...
+219|Này, quay lại đây!
+220|Đứng lại không tôi bắn!
+221|Tại sao, S-Snake?!
+222|Ai... ai đang ra lệnh cho cậu làm tất cả những chuyện này?!
+223|Làm ơn, đợi đã!
+224|Dừng lại!
+225|Pythagoras!
+226|Đợi đã! Này!
+227|Đợi đã, chết tiệt!
+228|Mong là mọi người không sao...
+229|Tôi cứ nghe thấy nhiều tiếng la hét và tiếng nổ.
+230|Thì ta biết các Seraphim đang nổi điên mà.
+231|Tôi không hiểu nổi!
+232|Tôi cứ tưởng các Seraphim đứng về phía mình...
+233|Có lẽ ai đó lại ghi đè mệnh lệnh của chúng.
+234|Tôi lo cho Nami và mọi người...
+235|Họ sẽ ổn thôi.
+236|Nếu Nami hét lên, một người nào đó sẽ lao tới bên cô ấy ngay.
+237|Ồ, đúng rồi!
+238|Ai đang đánh nhau sẽ bị kẹt lại tại chỗ.
+239|Trong lúc đó Vegapunk có thể gặp chuyện.
+240|Có lý! Mau tìm ông ấy thôi!
+241|Nghĩ lại thì còn phòng thí nghiệm cũ mà bọn tôi đã phong tỏa...
+242|– Cái gì? – Cái gì?
+243|Nhưng tôi không hiểu sao có ai lại đến đó...
+244|Đi kiểm tra thôi.
+245|Biết đâu tìm được manh mối.
+246|Dẫn đường đi, Atlas!
+247|Được thôi!
+248|Edison, ở lại với tôi!
+249|Edison!
+250|Nami! Tôi sẽ giảm cân rồi đi tìm Vegapunk!
+251|Được!
+252|Ôi không!
+253|Sanji, anh tuyệt quá!
+254|Jinbe Junior...
+255|Mày có biết...
+256|sức mạnh của tình yêu không?!
+257|Gomu Gomu...
+258|Red Hawk!
+259|Chết tiệt! Lửa sau lưng chúng cứ không tắt!
+260|Này! Gã trông giống Mắt Diều Hâu chạy mất rồi!
+261|Nó đi đâu rồi?!
+262|Chắc nó đã đổi thứ tự mục tiêu.
+263|Hả?
+264|Nó để dành những kẻ mạnh cho sau và nhắm vào những kẻ yếu trước.
+265|Việc thấy đồng đội chết cũng làm nhụt chí những đối thủ mạnh hơn.
+266|Luffy, để tôi lo!
+267|Tôi sẽ đuổi theo nó!
+268|Giao cho cậu, Zoro!
+269|Ôi, chết rồi!
+270|Này, Usopp!
+271|Đi với cậu ấy đi!
+272|Cậu ấy sẽ lạc mất!
+273|Mấy người bắt tôi làm việc quần quật quá!
+274|Từ từ đã, Roronoa!
+275|Khoan, ai mà gọi tôi là "Usopp"?!
+276|Mày đang đánh với tao đấy!
+277|Gomu Gomu...
+278|Hawk Gatling!
+279|Tắt đi, lửa!
+280|Đồ ngốc! Dừng lại, Mũ Rơm!
+281|Dùng đầu óc đi!
+282|Đánh kiểu đó cậu không thắng nổi nó đâu!
+283|Đó là toàn bộ câu chuyện của ngày trước Biến cố Egghead khét tiếng...
+284|Tuy nhiên, câu chuyện thật sự bắt đầu từ ba tháng trước.
+285|Thánh địa Mary Geoise.
+286|...là...
+287|...g... ...d...
+288|Đây là E... ...d...
+289|Tôi không nghe rõ!
+290|Đây là Egghe... ...d...
+291|Tôi cần nói chuyện với... ...cấp cao.
+292|Anh có việc gì?
+293|...cần nói chuyện với cấp cao...
+294|Tôi bảo hãy nêu rõ việc của anh!
+295|Tiến sĩ Vegapunk đang...
+296|nghiên cứu Thế Kỷ Trống.
+297|Sau khi nhận tin đó, CP5 được cử đến Egghead để xác minh sự thật...
+298|nhưng trở về tay trắng.
+299|Điều tra xong, họ ra khơi...
+300|nhưng tàu của họ biến mất không dấu vết.
+301|Để điều tra vụ mất tích,
+302|thêm đặc vụ CP7, rồi CP8, được cử đến Egghead...
+303|nhưng không ai trở về chính phủ.
+304|Đây là Egghead.
+305|Nối máy cho tôi với cấp cao.
+306|Sau cuộc họp giữa Ngũ Lão Tinh và nhân vật bí ẩn này...
+307|việc nhà khoa học thiên tài phản bội khi nghiên cứu Thế Kỷ Trống...
+308|đã được làm rõ hoàn toàn.
+309|Ngũ Lão Tinh quyết định ám sát Vegapunk.
+310|Cipher Pol Aigis 0 được giao thực hiện nhiệm vụ và lên đường.
+311|Tuy nhiên, Ngũ Lão Tinh dự đoán Vegapunk sẽ kháng cự,
+312|nên quyết định đích thân giám sát.
+313|Đô đốc Kizaru được chọn làm người hộ tống.
+314|Ngoài ra, yêu cầu chi viện cũng được gửi tới nhiều chi nhánh Hải Quân.
+315|Cuộc triển khai như thể họ đang chuẩn bị cho chiến tranh.
+316|Tuy nhiên, một vị khách bất ngờ đã đến...
+317|con tàu của Tứ Hoàng Mũ Rơm Luffy.
+318|Chính phủ bực bội trước sự xuất hiện ngoài dự tính của những kẻ xâm nhập.
+319|Thấy chưa?!
+320|Lại là bọn chúng sao?!
+321|Dù sao đi nữa...
+322|vụ việc này sẽ kết thúc vào ngày mai...
+323|và kết cục của nó sẽ làm thế giới chấn động chưa từng có.
+324|Này!
+325|Cậu là người gây ra tất cả chuyện này sao?!
+326|Trả lời tôi đi!
+327|Sao cậu lại làm vậy...
+328|York?!
+329|Đoán xem, Stella!
+330|Tôi sẽ trở thành Thiên Long Nhân!
+331|Cậu nói gì vậy, York?!
+332|Cậu từng đến Mary Geoise rồi mà, đúng không?!
+333|Cậu thật sự muốn trở thành một trong những kẻ đê tiện đó sao?!
+334|Đó là điều Shaka sẽ nói.
+335|Nhưng giờ cậu ta chết rồi!
+336|Phức tạp quá.
+337|Tất cả chúng ta đều là Vegapunk.
+338|Thế giới có thật sự cần...
+339|nhiều hơn một Vegapunk không?
+340|Fabrio Egghead
+341|Fabrio Egghead
+342|Tòa C
+343|Tòa B
+344|Tòa A
+345|Tòa C
+346|Tòa B
+347|Tòa B
+348|Tòa A
+349|Tòa C
+350|Tòa B
+351|Tòa A
+352|Phòng nghiên cứu Trái Ác Quỷ cũ Dưới lòng đất
+353|Phòng nghiên cứu Trái Ác Quỷ cũ Dưới lòng đất
+354|Ngài Jaygarcia Saturn Ngũ Lão Tinh
+355|Ngài Jaygarcia Saturn Ngũ Lão Tinh
+356|Đảo Tương Lai Phòng thí nghiệm, Egghead
+357|Đảo Tương Lai Phòng thí nghiệm, Egghead
+358|Tòa C
+359|Tòa B
+360|Tòa A
+361|Phòng thí nghiệm Tầng hai, Tòa B
+362|Phòng thí nghiệm Tầng hai, Tòa B
+363|Nhà máy Fabriophase
+364|Nhà máy Fabriophase
+365|Phòng thí nghiệm Tầng ba, Tòa C
+366|Phòng thí nghiệm Tầng ba, Tòa C
+367|Tòa C
+368|Tòa B
+369|Tòa A
+370|Phòng thí nghiệm Tầng hai, Tòa A
+371|Phòng thí nghiệm Tầng hai, Tòa A
+372|Phòng thí nghiệm Tầng ba, Tòa A
+373|Phòng thí nghiệm Tầng ba, Tòa A
+374|Thánh địa Mary Geoise Ba tháng trước
+375|Thánh địa Mary Geoise Ba tháng trước
+376|Phòng nghiên cứu Trái Ác Quỷ cũ Dưới lòng đất
+377|Phòng nghiên cứu Trái Ác Quỷ cũ Dưới lòng đất

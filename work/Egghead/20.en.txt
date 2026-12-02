@@ -1,0 +1,386 @@
+1|Admiral Kizaru has made landfall!
+2|The enemy has mobilized!
+3|Don't let them fire those lasers!
+4|Attack!
+5|– It's a weaponized sea beast! – It's a weaponized sea beast!
+6|The weaponized sea beasts are attacking!
+7|We're in trouble!
+8|We've gotta take them down before they sink us!
+9|Leave it to me!
+10|Steam Knuckle!
+11|Forget the ships!
+12|You're dealing with me!
+13|The vice admirals have landed, too!
+14|Which lab are they holding the Cipher Pol agents in?!
+15|The one up there.
+16|The Marines and the robot sea beasts...
+17|just started fighting at the shore!
+18|As long as Sentomaru is commanding the pacifista,
+19|the island's defenses are impenetrable!
+20|Isn't that why he showed up?! To take out Sentomaru?!
+21|Kizaru?!
+22|He's here already?!
+23|No way!
+24|He's fighting right below us as we speak!
+25|Kizaru, huh?
+26|This brings back some unpleasant memories from Sabaody Archipelago...
+27|Too bad. You guys are toast.
+28|No way! Fighting Kizaru, of all people...
+29|I'm sorry, Sentomaru!
+30|What a heartbreaking battle!
+31|If you want to run, I understand!
+32|Keep your chin up, Stella!
+33|For now, just focus on cracking the passcode!
+34|Edison is right!
+35|We have to hurry!
+36|Okay!
+37|Just surrender!
+38|Sentomaru!
+39|Sacred Yasakani Jewel.
+40|I'm sorry, Unc!
+41|Straw Hat Luffy and I made a promise!
+42|Straw Hat?
+43|Since when do you side with pirates?
+44|I'll work with anyone...
+45|who helps the man that saved my life escape this island!
+46|How odd.
+47|They asked us to hunt bears, but...
+48|Did that child beat us to it?
+49|I hate the weaklings that live in the village!
+50|I'm never going back!
+51|They kicked you out, huh?
+52|I'm so tough, I don't even get hungry!
+53|But I wanna work!
+54|I want money!
+55|Oh, you have something you'd like to buy?
+56|Rice balls!
+57|You were such a cute kid...
+58|Work?
+59|You seem pretty confident in your physical strength.
+60|Say, kid, how would you like to be my bodyguard?
+61|Are you gonna hire me?!
+62|I'll do it!
+63|Unc! Unc!
+64|You mean me?
+65|Unc!
+66|How should I protect Old Man Punk?
+67|Unc?
+68|Do I look old enough to be an uncle?
+69|I want you to teach me, Unc!
+70|I did my best to teach you, Sentomaru.
+71|Ashigara Dokkoi!
+72|But...
+73|my defense...
+74|is as strong as yours.
+75|Pacifista.
+76|Your commander is unconscious, so there will be a change of plans.
+77|Assist the Marine ships against the weaponized sea beasts.
+78|The pacifista's directive...
+79|has been overwritten.
+80|Such a waste to sink them,
+81|but if we can keep only one, we choose the pacifista.
+82|Give me a full damage report...
+83|of the last few minutes.
+84|Sentomaru is down!
+85|What?!
+86|Let's hurry and deactivate the defense system!
+87|Yeah!
+88|We can't let Sentomaru's sacrifice be in vain!
+89|Forget it. I'm Vegapunk, too!
+90|Kizaru is light itself!
+91|He can pass through the laser barrier!
+92|What?!
+93|You mean he can just come right in?!
+94|Yes!
+95|He totally wiped the floor with us once already!
+96|It's been a while...
+97|Straw Hat crew.
+98|Hurry up, hurry up!
+99|As soon as the barrier is down, we're outta here!
+100|So far, so good!
+101|I'll just take the ship around back!
+102|Sounds good!
+103|Let's eat while we can.
+104|Yeah.
+105|You can't fight on an empty stomach.
+106|You're eating now, of all times?
+107|We're gonna escape soon, guys!
+108|Lilith! What's up with that?!
+109|An emergency alarm?!
+110|Why?! I thought this place...
+111|was impenetrable!
+112|At any cost, protect:
+113|The power plant.
+114|Punk Records.
+115|York.
+116|And ideally...
+117|an old friend...
+118|but alas...
+119|At any cost, eliminate:
+120|Dr. Vegapunk.
+121|Kizaru made it inside the dome!
+122|Luffy and the others are out there!
+123|That can't be good. Luffy!
+124|Tell them through the snail!
+125|Luffy! Run!
+126|Until the ship is in place,
+127|I won't deactivate the barrier!
+128|Stussy!
+129|Stussy?!
+130|Nami, I'm borrowing this!
+131|What?
+132|Sheesh! What gives?!
+133|A bubble gun?!
+134|Looks like he forgot about you!
+135|Huh?!
+136|So you got backup and thought you could make your move?!
+137|Between Kizaru and me,
+138|all of you are dead!
+139|Don't underestimate us!
+140|No wonder their ship wasn't at the shore.
+141|It was here all along!
+142|Hurry up!
+143|Kizaru?! He's a Marine admiral!
+144|What's the plan, Luffy?!
+145|Where'd he go?!
+146|Hey, Luffy!
+147|Hey, long time no–
+148|That's just bad manners.
+149|Kizaru!
+150|Compared to two years ago...
+151|we're a hundred times stronger!
+152|He's finally reached the top!
+153|Invincible Slave Kuma has returned!
+154|Soldiers, stop him!
+155|What's he doing here?!
+156|Oh no!
+157|We can't stop him!
+158|Ursus Shock!
+159|Such an insolent slave...
+160|What do you think you're doing?
+161|The other day it was the Revolutionary Army, and now this...
+162|This destruction is unprecedented, Kuma!
+163|F-Fleet Admiral Sakazuki...
+164|Worthless scum!
+165|You soldiers are completely useless!
+166|Hey, Akainu!
+167|I ordered lobster for dinner last night, but they said they were all out!
+168|That's never happened before!
+169|What's happening to Mary Geoise's food supply?!
+170|Hey, that's not important right now!
+171|I've just been injured!
+172|Kuma the Tyrant is a mere slave!
+173|Execute him already!
+174|The thing is, Kuma...
+175|if we can't control you,
+176|then we can't afford to have you on the loose.
+177|Your sense of self should have been erased.
+178|You're as good as dead already.
+179|So where do you think you're going?!
+180|Hellhound!
+181|I didn't know you still bled like a man.
+182|Hold it, Kuma!
+183|Bark all you want, but Kuma will never regain his sense of self.
+184|He volunteered to be reborn as a weapon.
+185|That's a lie!
+186|There's no way...
+187|There's no way he chose that!
+188|He would never leave me behind!
+189|Hey! Where is Kuma?!
+190|Don't tell me you let him get away!
+191|You're the fleet admiral!
+192|You're just a puppet...
+193|without a mind or free will...
+194|Pacifista and all Marines, keep shooting!
+195|Destroy the weaponized sea beasts!
+196|Enter the Fabriophase! Occupy the island!
+197|Admiral Kizaru has entered the Labophase above the clouds!
+198|Gum-Gum...
+199|Black Mamba!
+200|Now I see how you were able to defeat Kaido.
+201|You're quite the powerhouse.
+202|However...
+203|what would make a pirate like you want to protect Vegapunk?
+204|You tell me!
+205|Why do you guys wanna kill Apple Gramps?!
+206|It's not that I want to...
+207|How far is he going?!
+208|I don't want to kill him.
+209|I've known Vegapunk for a long time...
+210|so I'd appreciate it if you'd stay out of this.
+211|Acceleration is power!
+212|It's complete!
+213|Its name is Vegaforce-01!
+214|The dream of man!
+215|A giant robot!
+216|Luffy!
+217|What's going on?!
+218|I thought I was a goner!
+219|Oh... Oh no!
+220|Franky! Bonney!
+221|Huh?
+222|Lilith?!
+223|Run!
+224|The Vegaforce-01 is gonna...
+225|Just run!
+226|Damn it all!
+227|The robot of our dreams, the Vegaforce-01...
+228|That jackass is gonna pay!
+229|Is the Sunny alright?!
+230|Hey! Straw Hat flew right through us!
+231|Kizaru, you bastard!
+232|Look how big you've gotten, Bonney...
+233|Kids these days grow up so fast.
+234|Are you still carrying a grudge?
+235|An order was issued to assassinate the man you hate, Dr. Vegapunk.
+236|Shut up.
+237|I have a new target in my crosshairs!
+238|Age Skewer!
+239|Whoa.
+240|I'd prefer...
+241|not to hurt any acquaintances outside the scope of my mission.
+242|No! Not that way...!
+243|Bonney!
+244|That's it, Kizaru!
+245|Radical...
+246|Be–
+247|Huh?!
+248|Where'd he go?!
+249|He just vanished?!
+250|Stella's in danger!
+251|Franky! Call them!
+252|Huh?
+253|Come in, control room!
+254|Franky, are you okay?!
+255|We heard a big explosion over there!
+256|That you, Usopp? Is everyone alright?!
+257|What? Y-Yeah...
+258|Good to hear! So he's not there yet.
+259|What do you mean?
+260|Eureka!
+261|The deactivation code for the defense system...
+262|– ...is cracked! – ...is cracked!
+263|Really?!
+264|In your face, York!
+265|For real?!
+266|Dammit! You smart-asses!
+267|Franky, we can bring down the barrier at any time!
+268|Did you move the Vegaforce-01 and the ship to the back?!
+269|No, because...
+270|What a pity.
+271|Your escape plan has failed.
+272|Vegapunk.
+273|K-K-Kizaru!
+274|When did you get here?!
+275|Wh... Wh-Wh-Wh-Why?!
+276|What happened to Luffy?!
+277|We're done for...
+278|So it was you who caused that explosion?
+279|Yeah...
+280|Unfortunately...
+281|your giant dream robot...
+282|was blown to smithereens.
+283|Huh?!
+284|What?!
+285|Hogwash!
+286|I hope you understand...
+287|This is very difficult for me, and I'd rather not draw it out.
+288|Whoa...
+289|What is it?!
+290|What?! What?!
+291|What?!
+292|What?!
+293|What?!
+294|What?!
+295|What?!
+296|What?!
+297|Phew, that was spicy!
+298|There you are.
+299|So this must be...
+300|Nice try knocking me all the way down!
+301|I thought going through the barrier twice was gonna kill me for sure!
+302|In the Labophase...
+303|In the Labophase...
+304|Pacifista Authority Hierarchy
+305|Five Elders
+306|Vegapunk (Stella + Satellites)
+307|Sentomaru
+308|Authority Chip
+309|The Previous Day Mary Geoise
+310|The Previous Day Mary Geoise
+311|Hellhound
+312|Hellhound
+313|Hellhound
+314|Hellhound
+315|Hellhound
+316|Hellhound
+317|Hellhound
+318|Hellhound
+319|Hellhound
+320|Hellhound
+321|Hellhound
+322|Hellhound
+323|Hellhound
+324|Hellhound
+325|Hellhound
+326|Hellhound
+327|Hellhound
+328|Hellhound
+329|Hellhound
+330|Hellhound
+331|Hellhound
+332|Hellhound
+333|Hellhound
+334|Hellhound
+335|Hellhound
+336|Hellhound
+337|Hellhound
+338|Hellhound
+339|Hellhound
+340|Hellhound
+341|Hellhound
+342|Hellhound
+343|Hellhound
+344|Hellhound
+345|Hellhound
+346|Hellhound
+347|Hellhound
+348|Hellhound
+349|Hellhound
+350|Hellhound
+351|Hellhound
+352|Hellhound
+353|Hellhound
+354|Hellhound
+355|Hellhound
+356|Hellhound
+357|Hellhound
+358|Hellhound
+359|Hellhound
+360|Hellhound
+361|Hellhound
+362|Hellhound
+363|Hellhound
+364|Hellhound
+365|Hellhound
+366|Hellhound
+367|Hellhound
+368|Hellhound
+369|Hellhound
+370|Hellhound
+371|Hellhound
+372|Hellhound
+373|Hellhound
+374|Hellhound
+375|Hellhound
+376|Hellhound
+377|Hellhound
+378|Hellhound
+379|Hellhound
+380|Hellhound
+381|Hellhound
+382|Hellhound
+383|Present Day Egghead New World
+384|Present Day Egghead New World
+385|Control Room Labophase
+386|Control Room Labophase
