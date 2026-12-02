@@ -1,0 +1,297 @@
+1|Cái quái gì thế kia?
+2|Haki khủng khiếp quá!
+3|Tốt nhất là mau rời khỏi đây!
+4|Zoro! Trận này xong rồi, đi thôi!
+5|Hắn vẫn chưa ngã...
+6|Jinbe!
+7|Sanji?!
+8|Cậu bắt được tên ngốc đó chưa?
+9|Đang lo đây!
+10|Đi thôi, Zoro! Coi như cậu thắng đi!
+11|Xin lỗi, Rob Lucci...
+12|Karate Người Cá:
+13|Năm Nghìn Viên Gạch...
+14|...Chặt!
+15|Cipher Pol "Aigis" Zero...
+16|Rob Lucci.
+17|York đâu?
+18|Phải nhanh lên!
+19|Này...
+20|Cái quái gì thế kia?!
+21|York vẫn đang bị giam trong phòng điều khiển tầng bốn Tòa A.
+22|Hai người vừa chạy khỏi đây...
+23|...là Roronoa Zoro và "Con Trai Đầu Của Biển" Jinbe.
+24|Và năm người băng Mũ Rơm
+25|cùng hai Vegapunk,
+26|...đang chuẩn bị trốn thoát ở cửa sau của Labophase.
+27|Còn có 85 đặc vụ Cipher Pol
+28|và bốn Seraphim ở tầng hầm của phòng thí nghiệm.
+29|Buổi phát sóng của Vegapunk sẽ tiếp tục sau sáu phút.
+30|Làm tốt lắm.
+31|Ta không còn gì để hỏi ngươi nữa.
+32|Còn một việc nữa...!
+33|Đồng đội của tôi bị thương nặng, chắc vẫn còn ở phòng điều khiển...
+34|Xin hãy tha cho cậu ấy!
+35|Chuyện đó sẽ khó đấy...
+36|Người ta đâu có cố giẫm chết côn trùng... Chỉ là tự nhiên xảy ra thôi.
+37|Cậu vẫn...
+38|...mạnh như xưa!
+39|đúng là mấy lão Người Khổng Lồ!
+40|Mũ Rơm!
+41|Suýt nữa bọn ta không nhận ra cậu!
+42|Sao các ông biết dáng vẻ của vị thần huyền thoại của Elbaph?!
+43|Bộ đồ của cậu khiến bọn ta rất hài lòng!
+44|Tôi không hiểu ông nói gì, nhưng để lát nữa tán gẫu nhé!
+45|Người Khổng Lồ!
+46|Một sự kết hợp khó chịu nhất!
+47|Mấy con thú khổng lồ kia!
+48|Y như những con thú hoang trong rừng Elbaph!
+49|Này, ông bạn to xác!
+50|Bọn tôi không muốn đánh chúng! Phải rời khỏi đây thôi!
+51|Ồ, bọn ta biết!
+52|Bọn ta vừa gặp Sanji!
+53|Hả?!
+54|Cậu ấy bảo: "Nếu gặp Luffy, bảo nó chạy vòng ra sau đảo"!
+55|Dorry, Brogy! Nhờ hai ông nhé!
+56|Cứ để đó cho tôi!
+57|Hẹn gặp lại!
+58|Bọn ta đọc báo về cậu nên đến giúp mọi người trốn!
+59|Báo nói các cậu bị Hải Quân bao vây!
+60|Egghead, bị Hải Quân bao vây.
+61|Hiện giờ băng Mũ Rơm đang tản mát như thế này.
+62|Vậy quay về tàu thôi!
+63|Phải báo cho mọi người!
+64|Có vẻ các Ông Chủ đã gặp được Mũ Rơm!
+65|Về tàu! Chuẩn bị rút lui!
+66|Aye?
+67|Cứ cùng họ quay về thôi!
+68|Ta có thể cướp chiến hạm của chúng, nhưng trên đó chẳng có kho báu!
+69|Không sai!
+70|Chết tiệt!
+71|Đó là tín hiệu chạy trốn của chúng sao?
+72|Vậy thì phiền đây.
+73|Vậy ta phải tự phát một cảnh báo...
+74|Cảnh báo đừng bỏ trốn!
+75|Hòn đảo lại đang đập mạch!
+76|Này!
+77|Trời, làm tôi hết hồn... Suýt mất chúng!
+78|Đây.
+79|Cậu ổn chứ, Mũ Rơm?!
+80|Đã lấy lại đủ các bộ phận chưa?
+81|Ừ, cảm ơn.
+82|Giờ cơ thể cậu buồn cười thật đấy!
+83|Mà trông cậu còn mạnh hơn trước nữa!
+84|Cậu nghĩ vậy à?
+85|Mà này...
+86|Ừ!
+87|Tiếng gầm Bá Vương đó...
+88|Hắn là ai thế?
+89|Một tên tự cao của Chính phủ Thế giới!
+90|Brogy!
+91|Ừ!
+92|Svalinn Sun-Shield!
+93|Bọn ta còn nhiều chuyện phải tính với loài các ngươi...
+94|Các ngươi không hiểu hắn là hạng người nào sao?!
+95|Ừ!
+96|Dĩ nhiên là bọn ta hiểu!
+97|Cậu ấy là bạn của bọn ta!
+98|Skilja Split!
+99|Bạn của các ngươi?
+100|Nhảm nhí.
+101|Ta không quan tâm quan hệ của lũ côn trùng tụ lại với nhau...
+102|Và trước khi các ngươi gọi hắn bằng tên khác,
+103|hắn phải bị nghiền nát!
+104|Bị xóa khỏi lịch sử...
+105|...vĩnh viễn!
+106|Chúng độc chết người đấy! Đừng chạm vào!
+107|Xung phong!
+108|Xung phong!
+109|Nếm thử độc của chính mày xem sao?!
+110|Cái gì?! Chúng nổ rồi!
+111|Các Ông Chủ! Lửa sắp chặn cả khu rừng!
+112|Phải rồi, đi thôi!
+113|Mày nổ tung chúng rồi!
+114|Nhanh lên, nhanh lên!
+115|Dù sao chúng cũng không thể giết nổi!
+116|"Không thể giết" nghĩa là sao?
+117|Sao ta biết được?! Làm gì chúng cũng cứ sống lại!
+118|Ta chưa từng nghe sức mạnh nào như vậy, hay chủng tộc nào có nó!
+119|Vậy tốt nhất là chạy!
+120|Chạy!
+121|Được rồi, sắp xong rồi!
+122|Có giúp thì tới nhanh hơn rồi, chết tiệt!
+123|Nhanh lên, Jinbe! Zoro!
+124|Nghe rồi, bọn tôi tới ngay!
+125|Chạy bộ còn nhanh hơn!
+126|Này, nhìn kìa!
+127|Trước mặt con tàu!
+128|Cô sẽ không lên được con tàu này đâu, Jewelry Bonney!
+129|Lại có cảm giác tệ thật sự...
+130|Thả... tôi... raaa!
+131|Hả?
+132|Có quáááái vật!
+133|Căn phòng trên màn hình ở đâu?
+134|Nó nói được!
+135|Mày là ai?! Biến điii!
+136|Ngài Kizaru! Xin hãy để chúng tôi chữa trị!
+137|Cho chúng tôi xem vết thương!
+138|Quả thật ta có vết thương...
+139|Mà nó sâu lắm...
+140|Vậy phải nhanh lên! Ngài bị đau chỗ nào?!
+141|Cứ để ta nghỉ...
+142|Joyboy.
+143|Bờ tây bắc Egghead báo cáo!
+144|Một thứ lớn hơn Người Khổng Lồ rất nhiều đã xuất hiện trên đảo!
+145|Lửa chẳng ảnh hưởng gì đến nó!
+146|Sinh vật khổng lồ đứng giữa lửa...
+147|...dường như đang rên rỉ điều gì đó...
+148|Xin lỗi...
+149|Xin lỗi, Joyboy...
+150|Toàn bộ Pacifista Mk. III đã bị vô hiệu hóa!
+151|Ta muốn tăng áp lực lên Egghead! Thêm đạn pháo!
+152|Không được để băng Tứ Hoàng Mũ Rơm trốn thoát!
+153|Không được để Jewelry Bonney thoát!
+154|Chỉ là một bé gái mười hai tuổi...
+155|...mà ngươi trao cho nó sức mạnh phá hủy cả một đất nước?
+156|Một cách phản quốc thật ngu xuẩn, Vegapunk!
+157|Mau quay về tàu!
+158|Vừa có mấy gã cực kỳ cứng cựa lên bờ!
+159|Đừng để chúng ra khơi!
+160|Đánh chìm tàu Elbaph!
+161|Hướng về bờ đông bắc!
+162|Bọn tội phạm các ngươi chỉ đi được đến đây!
+163|Hết công suất!
+164|Đồ chắn đường chết tiệt!
+165|Ngươi không qua được đâu!
+166|Tránh ra!
+167|Mạnh thật...
+168|Steam...
+169|Ừ.
+170|...Knuc—ặc!
+171|Jewelry Bonney?!
+172|Chuẩn bị tinh thần!
+173|Trông chừng bố tôi giúp, Người Khổng Lồ!
+174|Được! Ông ấy an toàn trong tay bọn ta!
+175|Jewelry Bonney, con nhóc ranh mũi chưa sạch!
+176|Ta không để ngươi giữ những vũ khí đó đâu!
+177|Đừng gọi bố tôi là vũ khí!
+178|Cra—
+179|Đ-Đừng...
+180|Bố tôi là một anh hùng,
+181|đồ ông già cằm to!
+182|Rút lại lời đó đi!
+183|Dừng lại! Nhìn kỳ cục lắm!
+184|Tôi để ý cậu không uống Vega Coffee.
+185|Nóng quá! Cậu biết tôi lưỡi nhạy cảm mà!
+186|Shaka ác quá. Cậu biết anh ấy không chịu được đồ nóng...
+187|Còn bốn phút, Stella.
+188|À, đúng rồi.
+189|Ối nóng!
+190|Cậu chắc là phòng này chứ?
+191|Tôi khá chắc đây là nơi họ thu hình...
+192|Hả?
+193|Hả?! Khoan đã!
+194|Khoan, khoan! Đừng làm gì điên rồ!
+195|Stella, không còn nhiều thời gian đâu...
+196|Thấy chưa? Cậu có ngăn được gì đâu!
+197|Dùng bộ phận nhiệt điện,
+198|nếu ta làm nguội cà phê bằng cách chuyển hóa nhiệt năng...
+199|Nếu là Stella thì ngay cả tôi cũng sẽ giấu ốc sên phát tín hiệu ở chỗ khác!
+200|Vậy ta chỉ cần phá hủy cả phòng thí nghiệm.
+201|Không được!
+202|Tầng hai Tòa B là khu phát triển vũ khí.
+203|Còn tầng một là nhà máy điện.
+204|Tầng ba Tòa C là...
+205|...nơi để từng dãy bình khí áp suất cao.
+206|Nếu bình nào bị phá, mọi thứ trong phòng thí nghiệm sẽ phát nổ,
+207|và phòng thí nghiệm sẽ nổ tung cùng Punk Records!
+208|Nếu vậy thì hãy suy nghĩ đi!
+209|Ngươi cũng nên chung đường thần kinh với hắn!
+210|Dĩ nhiên tôi sẽ chặn cái buổi phát sóng to đùng ngu ngốc này.
+211|Nếu họ cứ phạm tội, tôi càng khó nhập hội với các cậu hơn.
+212|Sao vậy?
+213|Tôi cảm nhận được tiếng của một sinh vật nhỏ.
+214|Trong Punk Records?
+215|Ồ! Có thể là một ốc sên truyền tin không?
+216|Ốc sên phát tín hiệu mới được chế ra gần đây.
+217|Nó có vỏ xoắn hình nón như thế này.
+218|Ngươi sẽ dẫn ta đến lối vào.
+219|May cho cô. Có vẻ cô không đáng để hắn để mắt.
+220|Cả hai chúng ta.
+221|Nhưng quái vật đó là gì vậy?
+222|Theo cuộc trò chuyện, tôi đoán là một trong Ngũ Lão Tinh.
+223|Tôi cũng nghĩ vậy. Cách biến hình của lão khá khó chịu.
+224|Họ bỏ rơi cô à, Stussy?
+225|Sau khi cô đã công phu đâm sau lưng chúng tôi, tội nghiệp...
+226|Tôi rất tiếc làm cô thất vọng,
+227|nhưng tôi chọn ở lại đây.
+228|Phải có người thực hiện nhiệm vụ cuối cùng.
+229|Gì cơ?!
+230|Vậy chúng ta bỏ Stussy lại sao?!
+231|Hổng còn cách nào hết! Rào chắn phải hạ liền khi tàu thoát được!
+232|Frontier Dome chỉ tắt được từ phòng điều khiển.
+233|Cô ấy tình nguyện!
+234|Mình cảm ơn cô ấy rồi thoát ra là cách đền đáp tốt nhất, đúng không?
+235|Chắc chắn tôi sẽ dốc hết sức để chạy trốn, nhưng...
+236|Robin!
+237|Nhờ cô ấy mà chúng ta có thể hạ rào chắn,
+238|nhưng chúng ta không thể bay xa như Vegaforce-01 lẽ ra chở chúng ta được...
+239|Đúng vậy, Nico Robin.
+240|Tui tính rồi. Theo vật lý cơ bản,
+241|con tàu này chắc chắn sẽ rơi xuống đất!
+242|Cái gìììì?!
+243|Này, Coup De Burst dùng được rồi!
+244|Khi Zoro và Jinbe tới, chúng ta sẽ nhảy siêu xa ra biển!
+245|Chúng ta có vấn đề lớn!
+246|Chỉ Coup De Burst thôi không đủ để tới biển!
+247|Nếu có vẻ không tới được biển, tôi biết sức mạnh của cậu sẽ đưa chúng ta qua!
+248|Làm tàu của cậu chắc mệt lắm!
+249|Nhưng tui thích cái tinh thần dám làm đó!
+250|Luôn là thứ sức mạnh đó tạo nên phép màu!
+251|Mà lại do một nhà khoa học nói ra!
+252|Tui sẽ đảm bảo tàu của mấy người hạ xuống nước an toàn!
+253|Tin tui đi!
+254|Edison
+255|Đừnggg!
+256|Các cậu nhất định phải thoát khỏi đây, Mũ Rơm!
+257|Thiệt hại ngoại lực mô phỏng: 78 phần trăm.
+258|Chưa đủ giết tui! Đi thôi!
+259|Edison!
+260|Có gió thổi vào trong...
+261|kéo chúng ta về phía đảo!
+262|Sức hút điên rồ quá!
+263|Không tiến lên được!
+264|Đồ khốn to xác!
+265|Nếu đói thế,
+266|thì nhai mấy tòa nhà đi!
+267|Chuẩn rồi!
+268|Ôi, hỏng bét...
+269|Kiệt... sức... rồi...
+270|Hay đấy!
+271|Mệt rã rời...
+272|Mũ Rơm bị sao vậy?! Cậu hóa thành ông già lạ hoắc rồi!
+273|Hết... sạch... sức ăn...
+274|Đồ ăn à? Cậu muốn ăn Hákarl không?
+275|Hákarl?
+276|Cái này!
+277|Mùi gì vậy?
+278|Là cá mập lên men. Lương khô khẩn cấp của Elbaph!
+279|Ăn đi!
+280|Quen rồi thì ngon đấy.
+281|À đúng rồi!
+282|Mùi kinh khủng nhưng sức tôi quay lại rồi!
+283|Cơ thể cậu hoạt động đơn giản thật!
+284|Giờ cậu trở lại như cũ rồi!
+285|Coi chừng! Con lợn rừng tới rồi!
+286|Nhai cái này đi!
+287|Gear 3:
+288|...Red...
+289|...Roc!
+290|Áááá! Người cậu cứng cỡ nào vậy?!
+291|Ôi, này, gì thế, gì thế?!
+292|Có thứ gì dưới đó!
+293|Hả?! Cua á?!
+294|Stella, còn một phút.
+295|Không cần cậu nhắc!
+296|Chắc là đây rồi...
+297|Vận may của ngươi hết rồi, Vegapunk.

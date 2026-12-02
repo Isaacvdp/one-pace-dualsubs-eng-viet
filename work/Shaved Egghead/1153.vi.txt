@@ -1,0 +1,421 @@
+1|Thế giới của chúng ta sẽ nằm trong tay hải tặc sao?!
+2|Khoan đã... Ông đang nói gì với chúng tôi vậy, Vegapunk?!
+3|Không! Đất nước chúng ta cũng sẽ chìm xuống biển sao?!
+4|Làm gì đi, Hải Quân!
+5|Thiên tài vĩ đại nhất thế giới đã xác nhận rồi!
+6|Đi lấy nó thôi!
+7|One Piece là có thật!
+8|Hải tặc sắp cai trị thế giới rồi!
+9|Thế giới chìm xuống biển là vì chuyện đó, đúng không?!
+10|Chuẩn bị tinh thần đi, Chính phủ Thế giới!
+11|Sao chúng ta lại để buổi phát sóng này tiếp diễn?!
+12|Ốc sên truyền tin quanh nhà tù đang phát sóng nó!
+13|Chúng ta không có cách nào ngăn họ lại!
+14|Sao ông ta có thể nói vậy?!
+15|Vegapunk!
+16|Luffy!
+17|Tôi...
+18|Tôi sẽ...
+19|sẽ trở thành Vua Hải Tặc!
+20|Hảảả?!
+21|V-V-Vua Hải Tặc là người...
+22|có được mọi thứ thế giới này có thể ban tặng!
+23|Nghĩa là...
+24|ngươi đang nói về việc tìm One Piece!
+25|i
+26|phải ngăn cậu thực hiện ước mơ!
+27|Chủ tịch Buggy!
+28|Cho chúng tôi xem đi...
+29|...thế giới mà ngài sẽ tạo ra!
+30|Buggy...
+31|Thế giới của tôi, ông nói sao?
+32|Đồ ngu hết thuốc chữa...
+33|Tôi không nhắm tới thứ đó!
+34|Gì cơ? Chủ tịch Buggy...
+35|Là thế giới của chúng ta... Đúng không?
+36|Chủ tịch Buggy!
+37|Bọn tôi sẽ theo cậu, dù xuống tận địa ngục!
+38|Ngồi xuống.
+39|Rõ!
+40|Caribou?
+41|Ông muốn bọn tôi làm gì, Teach?
+42|Giết hắn cũng được, nếu ông muốn...
+43|C-Khoan đã!
+44|Thông tin tôi có chắc chắn sẽ làm ông hài lòng,
+45|Ngài Teach!
+46|Đưa hắn lại đây.
+47|Vâng.
+48|Và nếu những gì hắn nói không làm tao bất ngờ...
+49|thì bọn tao sẽ cho hắn nổ tung.
+50|Đó là sự thật.
+51|Joyboy là...
+52|...của...
+53|Người Khổng Lồ Sắt!
+54|Lại là lão ngựa đó!
+55|Khôngg! Làm gì đi, Zoro!
+56|Xin lỗi, Joyboy...
+57|Cậu không sao chứ?! Robo khổng lồ!
+58|Tôi muốn xin lỗi!
+59|Trong thâm tâm, tôi đã biết...
+60|rằng cậu không thể còn sống...
+61|Ông nhầm tôi với ai khác sao?
+62|Nhưng...
+63|Cậu giống người đó quá...
+64|Nó gợi lại...
+65|cảm giác của tôi ngày hôm đó.
+66|Quái vật giun đất!
+67|Không thoát được rồi! Tàu sắp chìm!
+68|Xin lỗi...
+69|Joyboy...
+70|Rằng tôi đã không thể đưa cậu lên làm vua...
+71|Vua?
+72|Cô...
+73|Tên ngươi là gì?
+74|Tôi là...
+75|...Monkey D. Luffy!
+76|Người sẽ trở thành Vua Hải Tặc!
+77|"D"...
+78|Này, Luffy...
+79|Haki Bá Vương?
+80|Cảm ơn cậu...
+81|vì đã cho tôi nghe lại nhịp điệu xưa...
+82|mà tôi nhớ da diết.
+83|Đừng chết nhé, được không?
+84|Tôi sẽ không...
+85|...để cậu chết!
+86|Haki sao?!
+87|Và nó mạnh đến vô lý...!
+88|Của ai vậy?!
+89|Đại nhân Imu!
+90|JOYBOY
+91|Mọi người!
+92|Các cậu không sao chứ!
+93|Luffy.
+94|Mừng quá, bọn mình xuống an toàn rồi!
+95|Anh là nhất, Jinbe!
+96|Suýt soát thôi!
+97|Bọn mình còn sống!
+98|Tưởng chết rồi chứ!
+99|Tôi vẫn chưa tin là mình an toàn...
+100|Luffy! Lũ quái vật đó đâu rồi?!
+101|Ừm, không biết nữa...
+102|Chúng biến mất rồi.
+103|Chuyện gì vậy?
+104|Một con robot dùng Haki sao?!
+105|Haki làm sao khiến người ta biến mất được?!
+106|Nami!
+107|Cô không sao chứ?!
+108|Bọn tôi ổn!
+109|Nhưng Atlas và Edison...
+110|Nghe này, Emet...
+111|Thời điểm thích hợp sao?
+112|Tôi đã thắt một nút Haki mạnh nhất của mình
+113|và phong ấn nó bên trong cậu!
+114|Cậu sẽ còn sống rất lâu sau khi tôi đi.
+115|Sẽ có ngày tôi không thể giúp cậu nữa.
+116|Hả?! Không thể nào!
+117|Khi tính mạng cậu gặp nguy...
+118|Khi người cậu muốn bảo vệ gặp nguy hiểm...
+119|Đó chính là lúc thích hợp!
+120|Vậy hãy gỡ nút ra!
+121|Khi thời điểm thích hợp...
+122|cậu sẽ cứu tôi...
+123|Đúng vậy!
+124|Tôi sẽ vươn tay giúp cậu từ quá khứ!
+125|Giống như tôi vẫn luôn làm!
+126|Mừng quá!
+127|Cảm ơn cậu.
+128|Vậy thì dù sau khi cậu chết, cứ như cậu vẫn ở đây với tôi!
+129|Này! Đó là chuyện của tương lai rất xa, hiểu chưa?
+130|Tôi sẽ không bao giờ...
+131|...bao giờ...
+132|...cô đơn.
+133|Egghead. Trả lời đi.
+134|Chuyện quái gì đang xảy ra vậy?!
+135|Các thuyền trưởng!
+136|Này! Tìm xem họ bị sao!
+137|Rõ, thuyền trưởng!
+138|Tuyệt quá!
+139|Đó là Haki Bá Vương, đúng không?!
+140|Cậu hạ cả quái vật lẫn Hải Quân!
+141|Cậu ngầu thật đấy, Robo!
+142|Các thuyền trưởng!
+143|Tất cả họ thật sự bất tỉnh rồi!
+144|Thật sao? Tôi không tin nổi!
+145|Tôi không cảm nhận được chút thù địch nào! Có khi nào còn hơn cả Tóc Đỏ?
+146|Các ngươi định ngủ đến bao giờ?! Dậy đi!
+147|Các ngươi sẽ đưa Chúng Ta rời khỏi đây!
+148|Dậy đi, lũ ngu!
+149|Mũ Rơm đang trốn thoát!
+150|Bọn tôi nợ các cậu vì đã cứu bọn tôi!
+151|Cảm ơn nhiều,
+152|Robo khổng lồ!
+153|Hẹn gặp lại!
+154|Được rồi! Trong lúc họ đang ngủ...
+155|bọn mình chuồn thôi!
+156|Cứ để đó cho tôi!
+157|Các thuyền trưởng!
+158|Đi thôi, các chàng trai!
+159|Tới Elbaph!
+160|Ra khơi!
+161|Bọn mình tới Elbaph!
+162|Mừng cậu về, Luffy!
+163|Luffy!
+164|Luffy.
+165|Tôi kiệt sức rồi...
+166|Hả?! Trông cậu tệ quá!
+167|Này, Mũ Rơm! Cậu ổn không?!
+168|Bọn tôi còn Hákarl nếu cậu muốn!
+169|Cảm ơn mọi người rất nhiều vì đã đến!
+170|Tôi nhớ các cậu lắm!
+171|Cảm ơn tất cả!
+172|Theo bọn tôi nào, mọi người! Đừng có chậm chạp nhé!
+173|Ồ, đúng rồi! Cuối cùng mình cũng được tới Elbaph!
+174|Jinbe!
+175|Rõ! Tốc độ tối đa!
+176|Nào, làm cho sàn nhảy khắp thế giới sôi lên nào, mọi người!
+177|Chúng ta có danh sách bài mới toanh!
+178|Gieo rắc nỗi sợ!
+179|Vẽ ra tương lai tồi tệ nhất có thể!
+180|Làm cho họ chăm chú nghe từng lời của chúng ta!
+181|Họ chỉ còn biết chờ WEJ tiếp theo!
+182|Đúng là đồ cặn bã.
+183|Vegapunk cũng đã cho chúng ta hy vọng mà!
+184|Tránh khỏi sân khấu của ta, nhóc con!
+185|Không thì ta sẽ tiết lộ chỗ ẩn náu của ngươi!
+186|Ồ, tôi làm ông phật lòng sao, ngài Chim Ngu Rải Lời Nói Dối?
+187|Người khôn sẽ không nhảy theo điệu nhạc dối trá của ông!
+188|Trước hết, ông...
+189|Nào, nào, Vivi thân mến... Bình tĩnh đi...
+190|Làm ông ta giận là ông ta đuổi bọn mình ra đường đấy!
+191|Cậu nói đúng. Sự thật đôi khi cũng thú vị...
+192|Thế giới chìm xuống biển thì sao chứ?
+193|Bầu trời là nhà của tôi!
+194|Theo nghĩa đó, đây là buổi bình minh của kỷ nguyên của ta!
+195|Này, thưa Công chúa điện hạ...
+196|Có lẽ cô nên nghĩ lại cách đối xử với tôi nhỉ?
+197|Tôi quan tâm sao? Nếu thế giới tận thế, tôi sẽ không đặt mạng mình lên trên ai cả!
+198|Này, Vivi, cô thật sự phải...
+199|Xem này! Lại có một núi tin sốc nữa!
+200|Tứ Hoàng Râu Đen đối đầu Trafalgar Law!
+201|Tứ Hoàng Tóc Đỏ đối đầu Eustass "Thuyền trưởng" Kid!
+202|Tứ Hoàng Mũ Rơm Luffy giết Vegapunk!
+203|Ông nói dối!
+204|Trả lời đi!
+205|Chuyện quái gì đang xảy ra vậy?!
+206|Tôi muốn biết buổi phát sóng đó là cái quái gì!
+207|Tôi cần báo cáo tình hình ngay lập tức!
+208|Trả lời đi, chết tiệt!
+209|Họ chết hết rồi sao?
+210|Chuyện quái gì đã xảy ra, Egghead?!
+211|Ông ồn ào thật đấy.
+212|Sao lại là ngươi trả lời?
+213|Borsalino! Các thủy thủ khác đâu rồi?!
+214|Tất cả đều đang ngủ.
+215|Tôi không nghĩ họ sẽ sớm tỉnh lại.
+216|Vậy chuyện quái gì đang xảy ra?!
+217|Ngài Saturn mà không an toàn thì liệu hồn!
+218|Còn Power Plant thì sao?!
+219|Và những kẻ đào tẩu?!
+220|Tôi sẽ gửi báo cáo khi mấy đứa nhỏ tỉnh lại.
+221|Ông tốt nhất đừng làm việc qua loa,
+222|Borsalino.
+223|Cho tôi hỏi, Sakazuki... Ông đã bao giờ...
+224|giết một người bạn thân của mình chưa?
+225|Đầu ông to thật.
+226|Rất vui được gặp. Tôi là Borsalino, một người của Hải Quân.
+227|Các ông cung cấp được bao nhiêu?
+228|Hửm?
+229|Vụ bắt giữ của tôi chỉ là cái cớ.
+230|Các người chỉ muốn bộ não của tôi.
+231|Các ông chi được bao nhiêu cho kinh phí nghiên cứu?
+232|Ông là người thú vị đấy!
+233|Vậy đây là kế hoạch của ông cho hòn đảo à?
+234|Tôi sẽ đặt tên nó là Egghead!
+235|Chúng tôi đang xây dựng tương lai 500 năm sau!
+236|Ông giúp tôi một tay nhé, Borsalino?
+237|Tôi không thể, giờ tôi là Đô đốc rồi.
+238|Đừng làm rơi, Bác! Bác đứng không thẳng kìa!
+239|Trông cậy vào cậu, Borsalino!
+240|Hòn đảo này, Egghead,
+241|chứa đầy thành quả nghiên cứu tiên tiến nhất từ mọi lĩnh vực!
+242|Phá hủy nó, các ông sẽ làm lùi tiến bộ khoa học một trăm năm!
+243|Hủy bỏ Buster Call!
+244|Làm ơn, Kizaru!
+245|Ông buộc tội tôi làm việc "qua loa", Sakazuki...
+246|Nếu rảnh ngồi đó nghi ngờ tôi,
+247|thì tự đến xem bằng mắt của ông đi, đồ nhóc vô ơn!
+248|Xin lỗi anh.
+249|Đừng có bắt đầu...
+250|Tôi không thật sự hiểu, Vegapunk...
+251|Ý tôi là những gì ông nói lúc đó.
+252|Đây có phải kết quả ông nhắm tới không?
+253|Thôi nào. Tôi không thể hỏi ông thật sự có ý gì,
+254|nhưng ông đã nói những điều khá ngông cuồng.
+255|Chúng ta sẽ xuống cứu Bonney,
+256|còn tôi sẽ ở lại dưới đó!
+257|Hả?! Nhưng ông sẽ chết!
+258|Đừng cố cứu tôi!
+259|Cứ để tôi chết ngay lúc đó!
+260|Cái gì...?
+261|Đây là...
+262|Stella! Pythagoras!
+263|Các chỉ số từ Power Plant có bất thường sao?!
+264|Không thể nhầm được...
+265|Hãy xem sự thay đổi của mật độ hạt và thông lượng neutron.
+266|Năng lượng tiêu hao của các Seraphim đã tăng dần theo thời gian.
+267|Nếu là sai sót trong tính toán của chúng ta, thì đó là sai sót nghiêm trọng.
+268|Ồ, ồ? Những giá trị này không khớp với những gì chúng ta đã xác minh!
+269|Tốc độ phản ứng đang tăng.
+270|vậy mà Power Plant vẫn ổn định!
+271|Đúng vậy...
+272|Nghĩa là dữ liệu này là bằng chứng có ai đó đã đánh cắp một phần Mother Flame.
+273|Tất cả chỉ số của Power Plant đã bị can thiệp cẩn thận.
+274|Người duy nhất làm được việc này...
+275|là một Vegapunk!
+276|Là Lilith sao?!
+277|Nào, nào, chúng ta chưa có xác nhận mà!
+278|Đáng tiếc, chỉ ba chúng tôi có bằng chứng ngoại phạm chắc chắn.
+279|Một lượng năng lượng khổng lồ đã bị đánh cắp.
+280|Vậy ý cậu là một trong bốn người còn lại, phải không?
+281|Nhiều khả năng là Lilith!
+282|Vì vậy cậu mới bảo chúng ta đưa bộ não vào chế độ ẩn!
+283|Đúng, nếu trải nghiệm này được chia sẻ với Punk Records, Lili...
+284|thủ phạm sẽ nhận ra chúng ta đã nhận ra.
+285|Chúng ta nhất định sẽ tìm ra ai làm chuyện này!
+286|Ừm-hừm!
+287|Chết tiệt! Không có manh mối nào!
+288|Lilith trong sạch!
+289|Cả bốn người đều có bằng chứng ngoại phạm.
+290|Sao chúng ta không tìm ra gì hết?!
+291|Ôi trời! Ôi trời! Tôi đã xác định được thủ phạm!
+292|Là York!
+293|Gì cơ?! York sao?!
+294|Thông tin cô ấy đồng bộ với Punk Records là ký ức giả!
+295|Video từ các Camsnail dọc tuyến đường cô ấy đi cũng bị làm giả!
+296|Cho tôi vài giây...
+297|Nhưng để làm gì chứ?!
+298|Và xin lỗi nhé, Lilith!
+299|Có dấu hiệu Vũ khí Hải Thú bị can thiệp.
+300|Tìm thấy bằng chứng sử dụng Ốc Sên Truyền Tin Trắng để chặn nghe lén!
+301|Tìm thấy rồi!
+302|Đã khôi phục thành công dữ liệu từ ốc sên truyền tin tầm xa!
+303|Tiến sĩ Vegapunk đang nghiên cứu Thế Kỷ Trống.
+304|Đây là bản truyền tin tới Mary Geoise sao?!
+305|Điều này giải thích vì sao Cipher Pol cứ quay lại điều tra!
+306|Nghe nói Vương quốc Lulusia đã biến mất.
+307|Chúng ta chưa có đủ chi tiết, nhưng tôi có linh cảm chẳng lành!
+308|Pythagoras! Theo dõi sát tín hiệu radio và mực nước ngầm!
+309|Tôi muốn!
+310|Chuyện này có liên quan đến Mother Flame bị đánh cắp không?
+311|Đúng vậy.
+312|Cô ấy hẳn đã chuyển Mother Flame qua Vũ khí Hải Thú rồi giao cho Chính phủ.
+313|Nếu cho phép tôi suy đoán,
+314|tôi cho rằng Chính phủ đang sở hữu các Vũ khí Cổ đại!
+315|Và chúng nhiều khả năng đã được kích hoạt bằng Mother Flame mà York đưa cho họ.
+316|Chúng ta sẽ sớm thấy kết quả.
+317|Đây là kịch bản nhiều khả năng nhất...
+318|Nhưng tôi không thể công bố nó.
+319|Tất cả là lỗi của tôi!
+320|Stella?
+321|Lẽ ra tôi không bao giờ nên tách lòng tham ra khỏi tâm trí con người!
+322|Nếu bắt được cô ấy, chúng ta còn làm được gì nữa không?
+323|Không, chúng ta đã quá muộn.
+324|Bất kể mục đích của cô ấy là gì,
+325|những ai nghiên cứu Thế Kỷ Trống đều bị xóa sổ khỏi thế giới!
+326|Cô ấy đã chứng tỏ giá trị với họ bằng cách đưa Mother Flame một cách bất cẩn.
+327|Nếu là chúng ta, chúng ta đã xem xét kỹ mục đích và mọi khía cạnh an toàn của họ!
+328|Stella, chúng ta vẫn có thể trốn...
+329|Vậy thì tôi xin-quasar cho chuẩn bị một con tàu!
+330|Để cư dân Egghead có thể thoát đi!
+331|Còn chúng ta thì không thể thoát.
+332|Lệnh bí mật chắc chắn đã được ban cho tất cả các chi nhánh Hải Quân.
+333|Chúng ta sẽ bị truy đuổi đến tận cùng thế giới.
+334|Nếu chết trong lúc chạy trốn, cái chết của chúng ta sẽ vô ích.
+335|Nhưng Egghead có những nguồn lực mà Ohara không có, 22 năm trước!
+336|Nó có phương tiện để mở rộng tối đa tầm vang của giọng nói tôi!
+337|Dù sao... càng tới gần nó, nó càng tối tăm và mờ mịt!
+338|Chính phủ Thế giới thật sự là gì?!
+339|Tôi sẽ chết, nhưng không phải là vô ích!
+340|Xin lỗi vì đã kéo hai người vào.
+341|Đừng. Chúng tôi cũng là Vegapunk mà.
+342|Chúng tôi cũng đang nghĩ như vậy!
+343|Nhưng Stella, nhớ rằng định nghĩa "cái chết" của chúng ta rất đặc biệt.
+344|Đúng vậy. Còn một điều khác chúng ta phải bảo vệ...
+345|Cloud Plant, máy tạo Mây Đảo!
+346|Mây Đảo có thể đóng vai trò quan trọng trong việc cứu nhân loại sau này.
+347|Hả?
+348|Stella! Cô đang làm gì ở đây vậy?
+349|Ồ, là cậu à, York...
+350|Việc tôi vẫn luôn làm!
+351|Một thí nghiệm vận hành dùng Mother Flame.
+352|Nếu chạy được thứ này bằng nó, đó sẽ là nguồn năng lượng lý tưởng.
+353|Đúng rồi! Mong cô sớm hoàn thành thí nghiệm!
+354|Ừ!
+355|Trạng thái chưa hoàn chỉnh của nó là hy vọng duy nhất của chúng ta.
+356|Cứ nói đi. Tôi bắt đầu ghi âm rồi.
+357|Ừm... Xin chào?
+358|Thử, thử.
+359|Xin chào thế giới! Trả lời đi, thế giới!
+360|Tôi là Tiến sĩ Vegapunk!
+361|Một nhà khoa học thiên tài khiêm tốn!
+362|Tôi chắc điều này sẽ gây sốc...
+363|Nhưng đó là sự thật, và mọi người đều có quyền được biết!
+364|Sẽ không ai ngờ ốc sên truyền tin được giấu trong này!
+365|Cái chết của tôi sẽ là tín hiệu kích hoạt buổi phát sóng.
+366|Và để cô ấy không phát hiện ra điều chúng ta bố trí, dù chỉ là khả năng nhỏ nhất,
+367|chúng ta sẽ xóa nó khỏi ký ức của mình.
+368|Nhưng đổi lại, những ký ức khác cũng sẽ mất.
+369|Chúng ta sẽ phải tìm ra lần nữa việc York đánh cắp Mother Flame và bán đứng chúng ta.
+370|Chúng ta cũng sẽ nhận ra mình đang bị nhắm tới
+371|và chúng ta sẽ lại ngạc nhiên.
+372|Rất nhiều.
+373|Chúng ta sẽ trải nghiệm nỗi kinh hoàng như lần đầu tiên.
+374|Nhưng chúng ta đã có biện pháp rồi!
+375|Và thảm họa khủng khiếp đang chờ ngay góc đường...
+376|chính là chiến thắng tối thượng của chúng ta!
+377|Shaka, chúng ta đang làm gì vậy?
+378|Tôi không biết!
+379|Sao chúng ta ở đây?
+380|Đây là phòng thí nghiệm kiểm tra khối ký ức của chúng ta...
+381|Có lẽ chúng ta đang tiến hành một cuộc thử nghiệm?
+382|Đây là chữ viết của tôi.
+383|"Chào buổi sáng mọi người.
+384|"Giờ trong ký ức của các bạn có một khoảng trống hai tuần,"
+385|"nhưng đó là lựa chọn của chính các bạn."
+386|"Còn nhiều bất ngờ đang chờ các bạn,"
+387|LOL."
+388|"Tôi chỉ chia sẻ với các bạn điều này:"
+389|"Chính phủ Thế giới đã phát hiện nghiên cứu của chúng ta về Thế Kỷ Trống,"
+390|nhưng tôi đã có biện pháp tốt nhất có thể.
+391|"Cứ tin vào chính mình,"
+392|và chết đi."
+393|Cái gì?! Họ phát hiện rồi sao?!
+394|Mà ông còn bảo bọn tôi "đi chết"?! Không đời nào!
+395|"Và một điều nữa..."
+396|Mấy thứ này là gì vậy?!
+397|Stella! Băng của Tứ Hoàng Mũ Rơm đã đến, cùng với Bonney!
+398|Gì?
+399|CP-0 đã đáp xuống!
+400|Gì?
+401|Chúng ta bị tàu Hải Quân bao vây!
+402|Gì?
+403|Là Đô đốc Kizaru và Ngài Saturn của Ngũ Lão Tinh!
+404|Gì?
+405|Chúng ta sẽ xuống cứu Bonney,
+406|còn tôi sẽ ở lại dưới đó!
+407|Hả?! Nhưng ông sẽ chết!
+408|Đừng cố cứu tôi!
+409|Cứ để tôi chết ngay lúc đó!
+410|Gì?! Ông muốn chết sao?!
+411|Không, nhưng tôi có linh cảm cái chết của tôi sẽ gây ra điều gì đó quan trọng!
+412|Đừng đùa kiểu đó! Tôi đang bảo vệ ông mà!
+413|Ừ, sẽ gây bạo loạn lớn đấy! Không thể để ông chết!
+414|Làm ơn mà?!
+415|Chúc mừng cuộc hội ngộ với bạn cũ!
+416|Cạn ly!
+417|Tiến tới Elbaph! Tiến tới ước mơ của tôi!
+418|Và nói thật, về One Piece...
+419|Các người đang làm gì...?!
+420|Tôi muốn băng của cậu là người giành được nó!
+421|Không, khoan... Không phải bây giờ, để sau...

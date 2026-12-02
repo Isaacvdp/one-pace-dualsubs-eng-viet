@@ -1,0 +1,408 @@
+1|Này, nghe chưa?
+2|Nếu thế giới đã chìm xuống biển từ lâu, thì chẳng phải...
+3|có kho báu rải rác dưới đáy biển khắp nơi sao?!
+4|Đồ ngu! Đâu có nghĩa cả thế giới là Thành phố Vàng!
+5|Dù sao thì! Chắc chắn dưới đó có kho báu!
+6|Động não đi! Có thì cũng nằm sâu 200 mét dưới nước!
+7|Làm sao mà lặn sâu thế được?!
+8|Bọn mình sẽ bị Hải Thú nuốt chửng mất.
+9|Nghe nói có loại tàu lặn sâu xuống đại dương được đấy.
+10|Ừ, mày nghĩ bọn mình đủ tiền mua một chiếc à?! Không đời nào!
+11|Ừ, chắc làm bạn với một Tiên Cá còn dễ hơn!
+12|Tiên Cá! Tôi muốn gặp một cô quá!
+13|Từ rất lâu trước thời Noland,
+14|một vương quốc có nền văn minh tiên tiến...
+15|...đã chìm xuống biển sao?
+16|Câu chuyện hay quá!
+17|Masira, Shojo!
+18|Muốn lặn nữa không?
+19|Đây mới là thứ làm nên giấc mơ!
+20|Bọn con đi theo cha đến bất cứ đâu!
+21|Reng, reng, reng...
+22|Cạch.
+23|Tashigi.
+24|Smoker.
+25|Giờ cô đang ở đâu?
+26|Tôi đang ở Bệnh viện Đa khoa GS.
+27|Koby!
+28|Vậy nghĩa là One Piece là...
+29|Ừ, nhiều thông tin quá...
+30|Tôi thấy choáng váng.
+31|Lát nữa mình phải viết ra để sắp xếp lại...
+32|Đầu óc tôi không theo kịp.
+33|Lo hồi phục trước đã.
+34|Giờ mà nhúng tay vào thì chỉ làm vướng chân mọi người thôi.
+35|Thế nào rồi?
+36|Thuyền trưởng cũng đang hồi phục tốt.
+37|Nghe vậy thì tốt.
+38|Nhưng ông ấy muốn ở một mình.
+39|Tôi hiểu.
+40|Prince!
+41|Nếu những gì Vegapunk nói là thật,
+42|chẳng phải sẽ dẫn đến một kết luận nghiêm trọng sao?
+43|Đúng vậy.
+44|Có vẻ sẽ dẫn đến những câu trả lời thật kinh khủng.
+45|Trong trường hợp đó...
+46|...đã đến lúc SWORD chúng ta ra tay!
+47|Tôi biết thông tin của mình chỉ là mảnh vụn,
+48|nhưng để kể đầy đủ thì tôi phải thêm suy đoán.
+49|Nói cho bọn tôi đi!
+50|Vậy Roger đã để lại gì sau khi biết hết về Thế Kỷ Trống?!
+51|Nhìn kìa! Rào chắn đã tắt rồi!
+52|Ồ! Giờ bọn mình cút khỏi đây được rồi!
+53|Mà tiếng động lúc nãy là gì vậy? Làm tôi hết hồn!
+54|Có vẻ mây đã ngừng giãn ra.
+55|Giờ đủ dài rồi. Tôi nghĩ ta ra được biển.
+56|Nhưng...
+57|có vẻ rất nhiều tàu đã tập trung quanh điểm rơi của chúng ta.
+58|Thùng cola vào vị trí!
+59|Phóng lúc nào cũng được!
+60|Được rồi!
+61|Jinbe vẫn chưa đến sao?!
+62|Sắp đến rồi, nhưng...
+63|...ngay lúc này...
+64|chúng ta đang bám theo một con quái vật bí ẩn nào đó!
+65|Hả?!
+66|Này, sao lại đi đường vòng?! Đến thẳng đây đi--
+67|Đây không phải đường vòng!
+68|Con quái vật đang tiến về phía cậu đó! Coi chừng!
+69|Hử?
+70|Sự hiện diện thật sự quá áp đảo!
+71|Ngũ Lão Tinh
+72|Hả?!
+73|Jinbe!
+74|Bắt được rồi!
+75|Nhu Thuật Người Cá:
+76|Piggyback!
+77|Nhị Đao Lưu!
+78|Restful Paradise...
+79|Rashomon!
+80|– Kitetsu?! – Kitetsu?!
+81|Whoa!
+82|Zoro!
+83|Cho tàu chạy đi!
+84|Bọn tôi sẽ nhảy lên!
+85|Làm ngay đi, khi còn cơ hội!
+86|Mũ Rơm! Cậu vẫn chưa tới sao?!
+87|Mau lên! Ngay cả con tàu này cũng không chống nổi thứ này!
+88|Chỉ có một chiếc tàu thôi mà!
+89|Quên truyền thuyết đi!
+90|Đánh chìm con tàu Elbaph cổ đó xuống đáy biển!
+91|Cậu còn bắt bọn tôi chờ đến bao giờ nữa, Luffy?!
+92|Cậu ấy ngoài vùng sóng của chúng ta rồi, đúng không?
+93|Luffy!
+94|Sắp đến rồi! Cho tàu chạy đi!
+95|Không ngờ hét lên lại có tác dụng...
+96|Qua đây mau đi!
+97|Ừ! Sắp đến rồi!
+98|Đó là tàu của chúng ta!
+99|Hoan hô! Không thể chờ được để lên tàu!
+100|Oimo, Kashi!
+101|Đó là...
+102|Các thuyền trưởng!
+103|Cho tàu chạy đi!
+104|Rõ, thuyền trưởng!
+105|Ra khơi!
+106|Quay tàu lại!
+107|Đừng để chúng thoát!
+108|Đừng lùi bước!
+109|Chúng chỉ là mấy hải tặc cổ lỗ từ một trăm năm trước!
+110|Cắt đuôi chúng đi...
+111|các chàng trai!
+112|Này! Đừng bỏ cuộc! Tiếp tục chiến đấu!
+113|Chúng ta không đối phó nổi chúng!
+114|Bỏ vị trí! Tất cả tàu tập hợp theo tôi!
+115|Tôi muốn tấn công toàn lực!
+116|Thảm hại quá!
+117|Các người không định đứng lên vì công lý sao?!
+118|Hãy hành động như những anh hùng, đừng như một lũ vô dụng!
+119|Phó Đô đốc Bluegrass!
+120|Whoa! Nó làm thủng tàu rồi!
+121|Tao cũng sẽ khoét cho mày một lỗ!
+122|Rock-n-Roll...
+123|...Blaster!
+124|Whoa! Phó Đô đốc Doll!
+125|Tôi thích dân đánh nhau!
+126|Kashi!
+127|Cố lên! Là người khổng lồ thì sao chứ?!
+128|Hả?!
+129|Con lợn rừng đó không đuổi bọn mình nữa!
+130|Nó đi đâu rồi?
+131|Thế là tốt! Giờ bọn mình chỉ cần nhảy lên tàu rồi...
+132|Ừ! Và ra khơi!
+133|Để kết thúc,
+134|tôi muốn gửi một thông điệp duy nhất:
+135|Nhìn kìa! Đó hẳn là...
+136|Phải... Chính là Người Khổng Lồ Sắt đó...
+137|...đã tấn công Mary Geoise 200 năm trước.
+138|Không thể nhầm được!
+139|Gửi những người rải rác khắp thế giới...
+140|...mang cái tên "D"!
+141|Ace... Luffy...
+142|Luffy... Phó Đô đốc Garp!
+143|Thuyền trưởng!
+144|Chết tiệt!
+145|Trong mỗi người trong các bạn...
+146|đều ẩn chứa--
+147|Ngươi nói thế là đủ rồi...
+148|Vegapunk!
+149|Nó bị cắt rồi!
+150|Ông ta định nói gì?!
+151|Ông ta nói chữ "D" là sao?!
+152|Gây nhiễu tín hiệu sao? Lại ngay lúc quan trọng nữa chứ!
+153|Chết tiệt!
+154|Nó ngừng rồi!
+155|Bỏ tàu!
+156|Con quái vật sắt đó là cái quái gì vậy?!
+157|Tàu sắp chìm rồi!
+158|...cái tên đó...
+159|Các cậu ở đâu?!
+160|JOYBOY
+161|Em đã đi đâu rồi?
+162|Anh muốn gặp em...
+163|Lúc nãy cô vẫn ở đây mà, đúng không?
+164|Joyboy.
+165|Lạ thật...
+166|Kỳ lạ quá...
+167|Sự cố kỹ thuật sao?
+168|Ông ấy vẫn đang nói mà!
+169|Điều gì khiến buổi truyền tin bị ngừng?
+170|Mà sao Vegapunk lại chết ngay từ đầu?
+171|Có khi ông ấy bị ám sát?
+172|Ông ấy nói mình đã phạm tội...
+173|Có lẽ ông ấy bị Chính phủ Thế giới thủ tiêu.
+174|Dù sao thì Mũ Rơm Luffy đã bắt ông ấy làm con tin từ đầu rồi!
+175|Hắn là hải tặc! Chắc chắn hắn là kẻ có tội!
+176|Dù hắn đã phạm tội gì đi nữa,
+177|Chính phủ không đời nào giết thiên tài vĩ đại nhất thế giới!
+178|Vậy chắc là do Luffyland rồi...
+179|Không đời nào.
+180|Một con lợn rừng?! Hay là voi ma mút?!
+181|Hả?!
+182|Chuyện gì đang xảy ra ở Egghead vậy?!
+183|York!
+184|Hả? Sao vậy?
+185|Còn bao nhiêu Vegapunk còn sống?
+186|Các Vegapunk... Tôi và...
+187|Số người đang truy cập Punk Records lúc này...
+188|...là hai!
+189|Lilith ở tầng này!
+190|Còn Atlas ở bờ biển đông bắc!
+191|Làm tốt lắm!
+192|Có xóa hết bọn họ không?
+193|Chắc.
+194|Dù Stella đã chết,
+195|Punk Records vẫn được thiết kế để tiếp tục phát triển.
+196|Sự phát triển của York có lợi cho chúng ta,
+197|nhưng chúng ta không cần thiên tài nào khác!
+198|Đi đi, Stussy.
+199|Cô "biết rõ tôi sẽ làm gì tiếp theo", đúng không?
+200|Chúng ta từng là bạn sao?
+201|Đừng làm tôi cười.
+202|Nếu có thì tôi chỉ tôn trọng cô như một đồng nghiệp tàn nhẫn thôi.
+203|Nhưng khi Lucci tới đây, tôi sẽ không cản được anh ta!
+204|Này, Kaku. Tôi...
+205|Đi đi!
+206|Ra khơi!
+207|Bọn mình cút khỏi đây thôi!
+208|Được rồi! Lên tàu!
+209|Yeaaah!
+210|Là các thuyền trưởng!
+211|Anh ấy đến rồi.
+212|Luffy.
+213|Các cậu không sao chứ!
+214|Tất nhiên rồi!
+215|Là tàu của người khổng lồ!
+216|Lớn quá!
+217|Usopp vẫn chưa xuống sao? Còn Chopper nữa?
+218|Chưa, họ vẫn ở trên đó.
+219|Cảm ơn đã đưa Luffy về!
+220|Bị đánh cho tơi bời rồi hả, Kashi?
+221|Oimo, Kashi!
+222|Mũ Rơm.
+223|Mừng được gặp cậu!
+224|Ừ! Này, có gì ăn không?
+225|Chết tiệt... Đuổi theo chúng!
+226|Đừng để chúng thoát!
+227|Chúng ta còn nhiều chiến hạm lắm!
+228|Người khổng lồ mạnh quá...
+229|Cậu có sao không?
+230|Phó Đô đốc Doll!
+231|PHÓ ĐÔ ĐỐC BLUEGRASS
+232|Tôi ghét cảm giác bất lực thế này...
+233|Năng lực hay thật!
+234|Đồ khốn Bonney!
+235|Các người sẽ gặp rắc rối to nếu để tôi thoát, đúng không, Hải Quân?
+236|Bắn!
+237|Sanji đây, bọn tôi vừa ra khơi.
+238|Nami, trên đó thế nào rồi?
+239|Bọn tôi cũng sắp rời đi!
+240|Nhờ Edison, chắc chúng ta ra được biển,
+241|nhưng nếu có vẻ không tới được mặt nước thì làm ơn giúp bọn tôi!
+242|Khôngg!
+243|Nami, Robin, Lilith...
+244|Anh sẽ cứu các em, dù cho mấy gã khác có chết đuối hết!
+245|Cứu tất cả mọi người!
+246|Tôi sẽ giữ con tàu an toàn!
+247|Hãy dùng nó để cứu chúng tôi!
+248|Có thứ gì đang tới từ giữa đảo!
+249|Biết ngay họ chưa bỏ cuộc mà...
+250|...Ngũ Lão Tinh!
+251|Ồ! Chà... Cậu hẳn là Mũ Rơm Luffy nhỉ?
+252|Các thuyền trưởng bảo tôi chuẩn bị thật nhiều đồ ăn vì cậu ăn khỏe lắm.
+253|Lát nữa tôi định dọn món này cho mấy cậu.
+254|Xin lỗi...
+255|Tôi cần cái này ngay. Làm thêm cho tôi một cái nữa được không?
+256|Cậu ăn khỏe thật đấy!
+257|Chết tiệt, hắn sắp đuổi kịp rồi!
+258|Phải đánh thôi!
+259|Bảo vệ lũ người nhỏ bé!
+260|Nóng quá!
+261|Hai người không sao chứ, Bjørn, Sig?!
+262|Cậu cứu bọn tôi rồi! Bọn tôi nợ cậu một lần!
+263|Dập lửa đi!
+264|Đừng để lửa lan tới buồm!
+265|Tôi muốn đưa Bố và Vegapunk đi nơi khác! Ở đây bọn mình sẽ bị nướng sống mất!
+266|Để tôi...!
+267|Xem ra thật sự không thể mặc kệ mấy con quái vật đó.
+268|Nhất là khi có con biết bay! Nó sẽ theo bọn mình đến bất cứ đâu!
+269|Lại một con nữa tới!
+270|Lại có tiếng đó nữa...
+271|Được rồi! No rồi!
+272|Trông cậy vào cậu, Luffy!
+273|Hả?! Đây là điều ông ấy vừa nói sao?
+274|Mực nước biển đã dâng rồi sao?!
+275|Trời ơi!
+276|Bắt đầu nào.
+277|Hãy để nhịp điệu dẫn lối!
+278|Này! Là nhịp điệu lễ hội!
+279|Đồ ngốc, đừng nhảy nữa mà dập lửa đi!
+280|Cậu cũng vậy!
+281|Bonney!
+282|Bonney...
+283|Nika!
+284|Tôi hỏi hoài rồi, người đó là ai?
+285|Đi thôi. Cậu muốn đánh bọn họ mà, đúng không?
+286|Tôi không làm được!
+287|Vì tôi không giống cậu...
+288|Các em làm được mà!
+289|Dù tôi chẳng biết năng lực của cậu hoạt động thế nào!
+290|Đó chỉ là dáng vẻ của tôi khi được tự do thôi!
+291|Cái gì kia?!
+292|Tương lai mà...
+293|...tôi Tự Do Nhất!
+294|Giờ cậu hiểu rồi đó, Bonney!
+295|Đừng lo, Ginny.
+296|Tôi sẽ nuôi con gái anh.
+297|Tôi làm được rồi...
+298|Ừ!
+299|Có hai Nika!
+300|Họ là ai vậy?
+301|Người khổng lồ trắng?!
+302|Ta cảm nhận được một khí tức kỳ lạ.
+303|Mau lên!
+304|Đi thôi.
+305|Thế à?
+306|Xong rồi.
+307|Giờ mới vui đây!
+308|Đó là khuôn mặt trên lệnh truy nã của Mũ Rơm Luffy!
+309|Hai Nika!
+310|Chỉ là ảo ảnh do Trái Tuổi Tác tạo ra!
+311|Đừng thách thức số phận!
+312|Luffy! Chặn Lão Tinh đó lại!
+313|Để tôi!
+314|Nghe đây, các cậu!
+315|Xé hay nghiền chúng cũng chẳng làm gì được đâu!
+316|Hả?! Vậy cậu định làm gì?!
+317|Vậy nên...
+318|...tôi muốn mọi người đánh tôi thật mạnh!
+319|Ý cậu là cách duy nhất là đánh chúng bay đi sao?!
+320|Hiểu rồi! Đánh thật mạnh, đúng không?!
+321|Gì?! Bọn mình sẽ đánh Luffy sao?!
+322|Tại sao?
+323|Trông cậy vào mọi người! Lo con chim đi!
+324|Dập lửa rồi cho tàu chạy tiếp! Và đừng nhảy nữa, lũ ngốc!
+325|Hả...?
+326|Nhưng cậu cũng nhảy mà!
+327|Cậu làm gì vậy?! Thả tôi ra!
+328|Nhanh lên!
+329|Hả?!
+330|Thật sự định đánh anh ấy sao?!
+331|Lệnh của thuyền trưởng, Bonney!
+332|Ifrit Jambe!
+333|Strong Impact!
+334|Đừng lưỡng lự nữa, Bonney!
+335|Đánh tôi thật mạnh đi!
+336|Được rồi...
+337|Siêu To Khổng Lồ...
+338|Hell Memories!
+339|Ừ.
+340|Nika Punch!
+341|Đau quá!
+342|Cái gì?! Bọn tôi làm cậu đau sao?!
+343|Tất nhiên rồi...
+344|vì các cậu đang dùng Haki!
+345|Đừng buông tay, Bonney!
+346|Đẩy mạnh vào, như đang bóp chết hắn vậy!
+347|Các cậu bị sao vậy?!
+348|Dawn...
+349|...Balloon!
+350|Được rồi, bay đi!
+351|Và không bao giờ quay lại nữa!
+352|Bọn tôi làm được rồi!
+353|Đi thôi, mọi người!
+354|Vậy Usopp và những người khác đâu rồi?
+355|Lẽ ra giờ họ phải xuống rồi chứ...
+356|Họ lâu quá...
+357|Có thể trên đó đã xảy ra chuyện gì.
+358|Hả? Atlas...
+359|Tôi sẽ đi xem!
+360|Khoan, Atlas!
+361|York đang theo dõi cả hai chúng ta...
+362|Lilith, chúng ta...
+363|...không có gì...
+364|...không có gì...
+365|Có lại rồi!
+366|Gì vậy?! Bật lại rồi!
+367|...được truyền qua nhiều thế hệ...
+368|...có thể gọi là một ý chí...
+369|Ông ta đang nói gì vậy?
+370|Có lại rồi! Hay chỉ do sóng yếu?
+371|Vậy là các ông chỉ cắt Sóng Tinh Thần tạm thời thôi!
+372|Bộ nhớ của ốc sên truyền phát và Sóng Tinh Thần nằm trên các mạch riêng biệt!
+373|Các ông phải phá hủy chính con ốc sên đó, các Lão Tinh!
+374|Tôi cầu nguyện thông điệp này chắc chắn sẽ đến được...
+375|...những người đang bị lý lẽ này thao túng.
+376|Hả?! Sao lại thế?!
+377|Mưa sao? Một trận bắn phá sao?!
+378|Không.
+379|Toàn là đống đổ nát và đặc vụ Cipher Pol!
+380|Sao họ lại rơi từ trên trời xuống?!
+381|Đỡ họ đi! Không thì họ chết mất!
+382|Seraphim cũng ở cùng họ!
+383|Này, lão già! Con quái vật đó đang nhả chúng ra!
+384|Trông như một đài phun nước!
+385|Nó sắp lao về phía này! Mau tránh xa nó ra!
+386|Hả, lại nữa sao?!
+387|Nó tới rồi!
+388|Nó đang hút bọn mình! Đưa bọn tôi ra khỏi đây!
+389|Bọn mình bị kéo ngược lại!
+390|Tôi không chịu nổi nữa...
+391|Tự do mệt mỏi quá...
+392|Bonney.
+393|Cuộn buồm lại! Dùng mái chèo!
+394|Đồ khốn...!
+395|Ngủ một giấc đi, anh bạn!
+396|Hạ hắn đi, Nika!
+397|Người khổng lồ trắng! Quái vật!
+398|Cipher Pol rơi từ trên trời xuống! Hay mình mơ suốt nãy giờ?!
+399|Ôi trời!
+400|Con lợn rừng đang lao về phía các cậu! Coi chừng!
+401|Thứ đó cứng kinh khủng!
+402|Không phải con đó!
+403|Nó sẽ đập nát con tàu! Phải chạy thôi!
+404|Joyboy...
+405|Nghe rõ chưa, Emet?
+406|Chỉ khi thời điểm thích hợp.
+407|Thời điểm thích hợp sao?
+408|Robooo!

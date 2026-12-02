@@ -1,0 +1,300 @@
+1|Bonney...
+2|Cậu đã thấy hết chưa?
+3|Rồi.
+4|Trời...
+5|Tôi đã thất hứa với Kuma.
+6|Ôi...
+7|Xin lỗi, Vegapunk!
+8|Đưa tay đây nào.
+9|Để làm gì?
+10|Kuma đã giao thứ này cho tôi.
+11|Đó là quà sinh nhật lần thứ mười của cháu.
+12|Của bố hả?! Yay!
+13|Xong rồi.
+14|Viên sapphire đẹp quá!
+15|Sợi dây chuyền này trông như mặt trời! Tôi sẽ trân trọng nó!
+16|Mặt trời?
+17|Ừ!
+18|Thần Mặt Trời!
+19|Kuma nói đó chỉ là bùa may mắn,
+20|nhưng quả thật,
+21|hai năm trước ai mà ngờ...
+22|...thằng nhóc đó lại trở thành người như vậy?
+23|Nói mới nhớ, Mũ Rơm là con của bạn thân nhất của bố đúng không?
+24|Đúng. Tôi đã ngạc nhiên khi hai người cùng đến đây!
+25|Số phận thật kỳ diệu.
+26|Sau khi cháu vào căn phòng đó,
+27|ở Egghead đã xảy ra rất nhiều chuyện...
+28|Tôi vừa được Mũ Rơm Luffy và băng của cậu ấy cứu.
+29|Tôi sẽ kể hết cho cháu. Khi cháu bình tĩnh lại, hãy cùng gặp họ.
+30|Xin lỗi, Bonney.
+31|Xin lỗi vì tôi chỉ là một nhà khoa học làm thuê hèn mọn.
+32|Không!
+33|Không.
+34|Tất cả là...
+35|...lỗi của hắn!
+36|HIỆN TẠI
+37|Hiện tại
+38|EGGHEAD, TÂN THẾ GIỚI
+39|Egghead Tân Thế Giới
+40|Chết tiệt! Sao tôi không cử động được?!
+41|Bonney!
+42|Cái quái gì thế này?!
+43|Tôi không biết! Có thể là năng lực của hắn!
+44|Đồ ăn...
+45|Đồ ăn...
+46|Thịt...
+47|Ai đó... làm ơn...
+48|Thịt...
+49|Tôi muốn lấy cho cậu lắm, nhưng tôi không cử động được...
+50|Báo cáo!
+51|chúng ta đã bắt được vệ sĩ của Vegapunk, Sentomaru!
+52|Sentomaru...
+53|Bonney.
+54|Hải tặc Jewelry Bonney.
+55|Cha của cô, Kuma...
+56|...đã chết rồi!
+57|Tình hình thế nào?
+58|Dưới cấp chuẩn tướng không được vào, nên chúng ta chẳng biết gì...
+59|Anh tin nổi không?
+60|Tứ Hoàng mới tuyên bố này giờ đang bắt con tin.
+61|Ừ.
+62|Có lẽ không thể nào kết thúc mà không đổ máu.
+63|Nghe nói hòn đảo bị bao vây dày đặc hơn cả Ohara!
+64|Ông ấy ổn chứ?
+65|Tiến sĩ Vegapunk?
+66|Không...
+67|Em làm chưa đúng. Giơ tay lên thế này rồi...
+68|...như thế này!
+69|Hiểu chưa?
+70|Ngầu quá!
+71|Thêm lần nữa! Em muốn xem lại!
+72|Thôi được, đành chịu vậy!
+73|Mấy đứa tham lam này! Cái này chắc làm các em thỏa mãn!
+74|Ồ, sao vậy, Dragon?
+75|Nếu Kuma bị thúc đẩy bởi một mảnh bản năng tự nhiên,
+76|anh nghĩ ông ấy sẽ đi đâu, Iva?
+77|Nếu là tôi, tôi sẽ lao vào Mary Geoise không do dự,
+78|nhưng Kuma thì không.
+79|Tôi nghĩ ông ấy sẽ...
+80|Giờ thì sao ngươi không...
+81|...xuống gặp cha ngươi ở thế giới bên kia đi?
+82|Dù sao cũng bị giết,
+83|tao sẽ kéo mày theo!
+84|Distorted Future!
+85|Nika-Like...
+86|Nika!
+87|...Future!
+88|Lại nữa...
+89|Tôi lại yếu đi!
+90|Tại sao?!
+91|Đương nhiên...
+92|Ngươi là con gái của hắn.
+93|Vậy ngươi biết cái tên đó.
+94|Nhưng...
+95|...ngươi không biết...
+96|...nó là gì.
+97|Ông đang nói cái quái gì vậy?
+98|Có vẻ cô ta vẫn chưa...
+99|...liên kết Nika với hình dạng trắng của Mũ Rơm.
+100|Thật là...
+101|...đáng tiếc!
+102|Này, ai cho hắn ăn vậy?!
+103|Cái gì?
+104|K-Không phải bọn tôi!
+105|Bọn tôi không cho hắn gì cả!
+106|Còng Hải Lâu Thạch cho hắn ngay lập tức!
+107|Rõ ngay, thưa ngài!
+108|Đang làm đây!
+109|Bắt hắn!
+110|Dừng lại!
+111|Lão già này...
+112|Ta thậm chí không điều khiển được tuổi của hắn...
+113|Tại sao?
+114|Có vẻ ngươi đang thắc mắc vì sao sức mạnh của mình suy yếu.
+115|Bonney?!
+116|Năng lực đó của ngươi...
+117|...là thứ ta đã trao cho ngươi.
+118|Gì vậy?
+119|Đó là một thí nghiệm.
+120|Để xem liệu có thể...
+121|trao sức mạnh cho một đứa trẻ sơ sinh không ăn nổi trái cứng bằng chiết xuất từ trái.
+122|Nó thành công, nhưng bản thân trái đó vô giá trị.
+123|Sức mạnh của nó có thể cho ngươi biến thành bất kỳ tương lai nào...
+124|Nhưng càng biết nhiều về hiện thực, tiềm năng của ngươi càng thu hẹp.
+125|Ngươi muốn tin Nika là có thật, đúng không?
+126|Anh ấy có thật!
+127|Từ khi cha tôi bị biến thành người máy để phục vụ các người,
+128|tôi vẫn tìm anh ấy, hy vọng anh ấy sẽ giải thoát cho cha!
+129|Việc ngươi yếu đi là bằng chứng cho thấy ngươi bắt đầu tin Nika không có thật.
+130|Cha ngươi cũng tin vào truyền thuyết Buccaneer lố bịch này,
+131|và nói với ta rằng...
+132|"Tôi muốn cứu mọi người giống như Nika!"
+133|Cũng chính ta đã làm thí nghiệm thuốc trên mẹ ngươi,
+134|vốn là người vợ thứ tám của một gã ở Thánh Địa.
+135|Nhưng những vết xanh đó lại xuất hiện, nên là thất bại.
+136|Chẳng suôn sẻ chút nào, nhưng thú vị ở chỗ tác dụng phụ lại di truyền sang con của bà ta.
+137|C-Có thứ gì đó rơi từ trên trời xuống!
+138|Vậy ra tất cả là do ông...
+139|Thí nghiệm của ông?
+140|Là thí nghiệm của ông sao?!
+141|Gia đình Kuma...
+142|...đã bị Vảy Sapphire hành hạ!
+143|Ông ấy đã hy sinh bản thân vì chuyện đó!
+144|Sao ông có thể đưa ra thỏa thuận như thể đang ban ơn cho ông ấy?!
+145|Thôi nào.
+146|Đặt mình vào vị trí của ta đi.
+147|Ngươi có bận tâm đến cảm xúc của lũ côn trùng không?
+148|Không thể tin nổi!
+149|Cái gì?!
+150|Là Pacifista sao?!
+151|K-Không!
+152|Hắn có đệm thịt ở bàn tay!
+153|Đừng nói là...
+154|...hắn là bản thật...
+155|Xin báo cáo.
+156|Ở bờ tây nam Egghead,
+157|cựu Thất Vũ Hải Bartholomew Kuma đã xuất hiện!
+158|Hắn đang tiến vào trung tâm đảo! Chip Quyền Hạn không có tác dụng với hắn!
+159|Chúng ta không ngăn được!
+160|Kuma đến rồi sao?! Tại sao?!
+161|Ồn ào chuyện gì vậy?
+162|Kuma không thể nào ở đây được.
+163|Tôi không...
+164|Tôi sợ quá...
+165|...không dám nói gì.
+166|Ngăn hắn lại! Cho phép khai hỏa!
+167|Rõ!
+168|Này, bố...
+169|Con thấy mình sắp tan ra...
+170|Có thể.
+171|Có lẽ sẽ...
+172|...nhẹ nhõm hơn...
+173|...nếu con chết luôn bây giờ...
+174|Con xin lỗi, bố.
+175|Ôi, bực mình thật.
+176|Con nhóc đáng ghét.
+177|Bắn vào đầu nó.
+178|– Dừng lại! – Dừng lại!
+179|Xin lỗi mà...
+180|Bố ơi!
+181|Sau tất cả công sức bố đã bỏ ra để cứu mạng con...
+182|Bố ơi!
+183|B...
+184|Bartholomew Kuma!
+185|Không thể nào!
+186|Tại sao chuyện này xảy ra, Vegapunk?!
+187|Hắn lẽ ra phải... Hắn lẽ ra phải chết rồi!
+188|Cậu nhóc Buccaneer?!
+189|Số phận của ngươi là làm nô lệ và chết.
+190|Tôi nghĩ như vậy lại tốt hơn cho con bé.
+191|Kumachi...!
+192|Con vui quá.
+193|Hắn lẽ ra phải chết rồi!
+194|Vì vài ngày sau khi Quân Cách Mạng bắt hắn,
+195|ta đã bấm...
+196|...công tắc tự hủy của hắn!
+197|Ngài Saturn...
+198|Đồ khốn...
+199|Thị trấn...!
+200|Này! Cái gì?! Chuyện gì đang xảy ra?!
+201|Kuma làm chuyện này sao?!
+202|H-H-H...
+203|Hắn đã đấm...
+204|...một trong Ngũ Lão Tinh!
+205|N-Ngài ấy là một trong những người có quyền lực cao nhất thế giới!
+206|Một tên nô lệ hèn mọn đánh người đứng trên đỉnh thế giới!
+207|Đây là tội ác chưa từng có!
+208|Cứu ngài Saturn! Ngài ấy bị chôn dưới đống nhà sập!
+209|Tôi cử động được rồi!
+210|Đúng vậy! Nhờ Kuma!
+211|Bonney! Cô có bị thương không?!
+212|Đây là cơ hội! Đưa Bonney theo và chúng ta lên đường!
+213|Mục tiêu duy nhất là thoát ra!
+214|Tôi sẽ đưa Kuma đi!
+215|Khoan!
+216|Có chuyện gì vậy?!
+217|Tôi đã không cài công tắc tự hủy vào anh.
+218|Vì nếu biến anh thành bom,
+219|họ có thể dùng anh làm vũ khí tự sát.
+220|Nhưng tôi đã làm theo chỉ thị của họ...
+221|...bằng cách cài vào anh một công tắc tắt toàn bộ thay thế.
+222|Giờ nó đã được bấm, anh lẽ ra phải ở trạng thái thực vật,
+223|không có ý chí và không thể nghe nổi mệnh lệnh.
+224|Anh không có lý do để hành động,
+225|và việc anh đến hòn đảo có Bonney này thật vô lý...
+226|...về mặt khoa học!
+227|Vậy ra là thật sao?
+228|Không phải sức mạnh thể chất khiến người Buccaneer đặc biệt.
+229|Họ từng...
+230|Hết rồi...
+231|Kuma ư?!
+232|Mũ Rơm đâu?!
+233|Không bắt được hắn mà giờ hắn mất tích rồi! Tôi báo cáo thế nào đây?!
+234|Cảm ơn bố!
+235|Con đã thấy tất cả ký ức của bố.
+236|Con vui lắm, bố.
+237|Mẹ thật là người tuyệt vời!
+238|Và bố đã viết cho con rất nhiều thư.
+239|Bố ơi. Con thật sự rất vui.
+240|Dù mọi người gọi bố là bạo chúa,
+241|con biết bố là người tốt bụng nhất
+242|và ngầu nhất trên đời!
+243|Và con sẽ không bao giờ quên điều đó!
+244|Ngài Saturn!
+245|Lão Nhện?!
+246|Hắn chưa chết sao?!
+247|Này, Vegapunk!
+248|Ông giải thích thế nào đây?
+249|Là do ông làm sao?
+250|Tôi cho rằng trông có vẻ như vậy.
+251|Tôi có thể nói đó là sức mạnh của tình yêu, nếu các vị tin.
+252|Ra vậy...
+253|Vậy đó là ảo tưởng của loài người
+254|và một lỗi của cơ thể con người.
+255|Này! Sao cơ thể hắn đang tái tạo?!
+256|Tạm biệt. Ta không còn cần các ngươi nữa.
+257|Tránh ra đi, bố!
+258|Làm ơn tránh đi!
+259|Đừng làm Bonney buồn!
+260|Lão Nhện!
+261|Kuma cũng đã giúp chúng ta!
+262|Đỉnh...
+263|Quả thật, các ngươi đã trưởng thành đáng kể.
+264|Tia sáng!
+265|Đi chết đi!
+266|Cho ta thấy...
+267|Franky!
+268|...sự trưởng thành của các ngươi!
+269|Vegapunk!
+270|Bố không cử động!
+271|Kuma!
+272|Làm sao đây?
+273|Atlas, cậu có thể mang ông ấy đến Labophase không?!
+274|Cứ để tôi!
+275|Atlas, nhanh lên!
+276|Tôi sẽ lo chỗ này!
+277|Chăm sóc Bonney và Kuma nhé!
+278|Đi đi!
+279|Ngài định để chúng đi sao?
+280|Ta không quan tâm.
+281|Trời ạ...
+282|Có cả Kuma ở đây, quá nhiều nhân vật quan trọng rồi.
+283|Làm cho xong thôi.
+284|Ngươi không chịu nổi sao? Ngươi thật đáng thương, Kizaru.
+285|Ý ta là Borsalino!
+286|Trông tôi thảm hại lắm nhỉ?
+287|Lẽ ra tôi nên đeo cặp kính đậm hơn.
+288|Đây là mệnh lệnh.
+289|Trừng phạt những kẻ chống lại Chính phủ Thế giới.
+290|Buster Call đã được kích hoạt!
+291|Hòn đảo này bị xác định là mối đe dọa đối với Chính phủ Thế giới.
+292|Toàn bộ tàu, chuẩn bị khai hỏa!
+293|Chúng ta sẽ thiêu rụi tất cả nhân danh công lý!
+294|Tập trung hỏa lực, phá hủy toàn bộ Egghead!
+295|B-Buster Call sao?!
+296|Những kẻ nghiên cứu bí mật của thế giới.
+297|Những kẻ mang dòng máu của một chủng tộc đã mất.
+298|Những kẻ đã đánh thức một vị thần cổ đại.
+299|Hòn đảo này...
+300|...đầy những điều bất tiện!

@@ -24,6 +24,7 @@ Vietnamese is added above every spoken line.
 | End of Wano | 4 (Final Curtain) |
 | Egghead (One Pace, Extended Cut where there is one) | 1–22 |
 | Egghead (regular anime episodes) | 1086–1155 |
+| Kuma Cut + Shaved Egghead (fan edits, as "Shaved Egghead") | 1131–1155 |
 
 The Vietnamese is translated by AI (Claude), following a shared
 [glossary](glossary.md) so names, terms and pronouns stay consistent.
@@ -127,6 +128,11 @@ The anime's English is shown in One Pace's font and size, like the other arcs
 ```
 python dualsub.py mux --video-dir "D:\Anime\Egghead" --keep-songs
 ```
+
+Fan edits of anime episodes (Kuma Cut and Shaved Egghead, `One Piece - 1137+8 [Shaved Egghead].mkv`)
+are recognised by One Pace's font inside them: they are already cut and styled, so nothing is
+cut out and their English keeps its own look. They are the arc "Shaved Egghead" (put that in
+the folder name), named after the first anime episode in each file: `Shaved Egghead 1137.mkv`.
 
 ## Changing how it looks
 

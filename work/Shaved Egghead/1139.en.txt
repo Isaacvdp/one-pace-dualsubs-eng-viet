@@ -1,0 +1,244 @@
+1|All ships, prepare for bombardment!
+2|Retreat! Retreat!
+3|All soldiers, evacuate the island! Board your ships!
+4|"JUSTICE"
+5|What happened at the center of the island?!
+6|I don't know! We'll just follow the order!
+7|St. Saturn! Admiral Borsalino!
+8|It's dangerous. Please proceed to your ship promptly!
+9|Kizaru and I will stay here.
+10|As soon as preparations are complete,
+11|commence bombardment!
+12|What?! But...
+13|Go.
+14|Yes, sir!
+15|Won't this...
+16|Won't this all be over if you just kill me?!
+17|St. Saturn!
+18|Egghead...
+19|...houses the latest research findings from every field of study!
+20|If you destroy it, scientific progress will be set back by 100 years!
+21|Revoke the Buster Call!
+22|Please, Kizaru!
+23|Is there something more you are hiding from us?
+24|That is probably...
+25|...also troublesome for the World Government.
+26|We do not need progress!
+27|I'm begging you!
+28|For the sake of humanity!
+29|Oh...
+30|I forgot to tell you...
+31|It is about the ship that escaped the island yesterday.
+32|I have already issued an order to pursue and strike it.
+33|Because there might be someone aboard who learned something about the Void Century.
+34|To make sure none of them survive...
+35|I sent a warship.
+36|How could you do that?!
+37|They don't know anything!
+38|They're innocent people!
+39|You got them involved, Vegapunk!
+40|Just like the people of Ohara, you broke the law...
+41|...succumbed to the urge for discovery
+42|and delved into the past.
+43|Pacifistas, remain on the island!
+44|Other soldiers, get to your ships!
+45|As soon as preparations are complete, we’ll commence bombardment!
+46|Ship 54, prepared!
+47|Ship 21, prepared!
+48|We're ready to fire!
+49|Hurry! Get in the Vacuum Rocket!
+50|While Vegapunk is distracting them!
+51|The meeting point is the rear entrance of the Labophase!
+52|We'll leave Egghead once everyone has arrived!
+53|Okay!
+54|Sanji! What about Vegapunk?!
+55|Don't worry, Bonney-chan!
+56|I'll get him!
+57|We’ll leave it to you, Sanji!
+58|Count on me!
+59|Nami-san, it's me! What's your status?
+60|We're already at the rear entrance!
+61|What's all the noise down there?!
+62|What?!
+63|The Buster Call?!
+64|This island is finished!
+65|How many times are we gonna have to deal with a Buster Call?!
+66|I'm worried about Stella...
+67|Swiftly!
+68|We gotta run! Hurry up, everyone!
+69|Robin!
+70|Everything's fine, so you can keep resting.
+71|Sanji-kun? What is Luffy doing?
+72|He's there, right?
+73|Franky and Bonney went down there, too!
+74|He's not in my sight, but he's fine!
+75|Tell me the status on your end!
+76|Zoro is still being held up by Lucci...
+77|Jinbe is heading there to put a stop to that.
+78|If we leave Zoro, he'll get lost.
+79|And...
+80|...Brook went to help Lilith, who remained at the Sunny.
+81|But there is a problem.
+82|The escape plan to have the Vegaforce-01 carry us from here is no longer viable.
+83|Because it was destroyed by Kizaru!
+84|What?! Then how do we escape from here?!
+85|Well...
+86|Looks like Brook has an idea...
+87|Well, to me,
+88|moving a ship over land is a piece of cake!
+89|This is amazing, Bone!
+90|With this, we'll reach the rear entrance in no time!
+91|Freezing Island Clouds and letting the ship slide on them was a great idea!
+92|It's an honor to be praised by the world's greatest genius!
+93|This is fun!
+94|And how are we going to stop?
+95|Oh, I haven't thought about that.
+96|We're going to fall then!
+97|What are you going to do?!
+98|What should I do, Lilith-san?!
+99|Think of something already!
+100|The barrier is still up at the Labophase.
+101|All ships!
+102|The target is Egghead's urban area.
+103|Destroy the central factory and the future city!
+104|Start firing!
+105|Wait! We haven't boarded yet!
+106|W-Watch out for the Pacifistas!
+107|Egghead...
+108|Departing Fabiriophase, bound for Labophase. We are now departing.
+109|All right!
+110|Let's go, Vacuum Rocket!
+111|Launch!
+112|What the hell is this?! So fast!
+113|The transit duration is 32 seconds.
+114|Sacred Murakumo Sword.
+115|Damn Kizaru!
+116|Bonney-chan! I'm coming!
+117|Pacifistas.
+118|Shoot Bonney and Kuma...
+119|...dead!
+120|It is just exquisite!
+121|The daughter he sacrificed himself to save...
+122|...is now being slain by his own clone. What utter foolishness.
+123|A fitting end for the insect she is...
+124|It is the height of folly!
+125|Dad!
+126|Bonney...
+127|When I heard you became a pirate,
+128|the worst possible scenario flashed through my mind.
+129|It is, by the Navy's command, the Pacifistas in your father's likeness...
+130|...shooting you...
+131|...without recognizing you as their daughter!
+132|Bonney-chan!
+133|I can't eat anymore...
+134|Hey! He's Straw Hat, isn't he?!
+135|Oh no... I can't move, I'm too full...
+136|Capture him now! He's an Emperor of the Sea!
+137|Escape vessel destruction failed...
+138|C-Contact Kizaru-san...
+139|...and tell him they are heading for Egghead!
+140|Look at them goin’ at it!
+141|Just like the paper said!
+142|He digested all that food?!
+143|He might devour me if I get closer...
+144|So he's not human after all?
+145|That was close!
+146|Oh no! We're about to be engulfed in flames!
+147|We can't stay on this island any longer!
+148|Though he is an Emperor, we'll all do it together!
+149|On the count of three, we'll put Sea Prism Stone cuffs on him!
+150|One, two, three!
+151|Board your ship!
+152|Move! Move!
+153|Egghead is done for!
+154|Burn everything down starting from the shore! Shoot!
+155|Kuma! Bonney!
+156|Hey! Can you hear me, Atlas?!
+157|Shoot that foolish family, once and for all!
+158|Atlas! Tell Bonney!
+159|Bonney-chan!
+160|I got it, Stella!
+161|Bonney!
+162|Atlas!
+163|Don't shoot!
+164|Dad!
+165|Help us escape...
+166|...from this island!
+167|Hm? What's wrong?!
+168|I think I heard a voice...
+169|What?!
+170|How can you hear anything in this deafening noise?
+171|What?
+172|H-Hey, look at the Pacifistas!
+173|Why are they turning this way?!
+174|The Pacifistas have gone rogue!
+175|I had only one concern.
+176|Bonney.
+177|I was worried...
+178|...that you might be killed by your own beloved father.
+179|Kuma.
+180|I was worried...
+181|...that you would harm your beloved daughter with your own hands.
+182|That is a tragedy I couldn't allow to happen!
+183|That is why I...
+184|...programmed something into all the Kuma lookalike units.
+185|So...
+186|...even if he is given commands by the world's highest authority,
+187|even if he turns the whole world against him,
+188|Bonney,
+189|Kuma will always...
+190|...be on your side!
+191|This is just a selfish wish of mine!
+192|So...
+193|...I know well...
+194|...there are unavoidable consequences...
+195|...for doing such a thing!
+196|Vegapunk!
+197|Dammit! Vegapunk!
+198|Eliminate them, Kizaru.
+199|Immediately!
+200|Kizaru!
+201|Damn!
+202|I'll cut you both in half.
+203|This won't hurt, Bonney.
+204|Straw Hat?
+205|Where is he?
+206|Full belly, full power!
+207|This is getting fun!
+208|Bonney-chan, are you okay?!
+209|The island is wiggling!
+210|We have a bigger problem!
+211|Stop the Pacifistas!
+212|Vegapunk!
+213|Vegapunk!
+214|Vegapunk! Let's run!
+215|You'll be killed!
+216|This rhythm...
+217|Nika?
+218|Yes, he is my hero.
+219|He will come laughing, moving to this rhythm.
+220|Bonney...
+221|So you didn't realize it...
+222|I couldn't be certain either, until I saw it for myself.
+223|The very Straw Hat Luffy who Kuma had his eyes on,
+224|was Nika, the Sun God!
+225|What?
+226|Kuma was right...
+227|The Buster Call is futile.
+228|Because there are people all over the world who have been waiting for him...
+229|...for centuries!
+230|We're off the northeast coast! There is a humongous ship approaching us!
+231|That's definitely them!
+232|But I thought they disbanded over 100 years ago!
+233|Why are they here?!
+234|Should we stop?!
+235|No, we'll charge ahead!
+236|They're coming this way!
+237|Shoot!
+238|Damn! Why are the Giants here?!
+239|They keep asking "Why," Dorry!
+240|Don't they know that everything in this world happens for a reason, Brogy?!
+241|We're here for you, Straw Hat!
+242|Sun God!
+243|Emergency!
+244|The Giant Pirate Crew has appeared!

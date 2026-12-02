@@ -1,0 +1,276 @@
+1|Khiêng những người bị thương nặng vào nhà thờ!
+2|Ai đó giúp một tay với!
+3|Hắn quay lại rồi!
+4|Thảm quá... Nhà của chúng ta...
+5|Tại sao... Tại sao chúng lại làm thế này?!
+6|Ta sẽ không tha cho ngươi đâu, Bekori!
+7|Khoan, Kuma! Đủ rồi!
+8|Giờ cậu không cứu được ai nữa đâu!
+9|Mẹ ơi!
+10|Không! Không!
+11|Này, Kuma!
+12|Quay lại đi! Cậu sẽ chết đó!
+13|Ở một đất nước xa về phía đông, cách này đã thành công đến mức...
+14|...Thiên Long Nhân còn khen thị trấn của họ...
+15|...là đẹp đẽ và không có "rác rưởi".
+16|Tuyệt vời!
+17|Vì người dân, vì đất nước và vì hạnh phúc to lớn của dân chúng,
+18|đôi khi chúng ta phải tàn nhẫn và tiến hành cải cách...
+19|Bệ hạ Bekori!
+20|Những người biểu tình giận dữ đã tụ tập trước cổng lâu đài!
+21|Đồ sát nhân!
+22|Dừng lại ngay!
+23|Dập lửa ở phía nam đi!
+24|--Đừng tiến thêm nữa! --Lùi lại!
+25|Bắn bốn năm đứa. Vì đại cục thôi.
+26|Không!
+27|Sao các người làm được chuyện này?!
+28|Kẻ nào dám cãi lệnh nhà vua, bước ra đây!
+29|Hửm? Ai đó?
+30|Hành quyết hắn ngay tại đây!
+31|NHÀ THỜ CỦA KUMA
+32|Mau chữa trị cho người bị thương!
+33|Bonney-chan, ở trong nhà nhé. Con không nên để ánh trăng chiếu vào đâu.
+34|Được!
+35|Mong bố bình an... Bố lúc nào cũng nhát gan.
+36|C-Chờ đã!
+37|Ngươi muốn gì?!
+38|Ồ, ta biết rồi! Ta sẽ ban cho ngươi toàn bộ khu vực ta đã thiêu rụi!
+39|Ta đã dọn sạch rác rưởi của nhân loại!
+40|Mẹ ơi!
+41|Đứng lại, đồ khốn!
+42|Ngươi biết chuyện gì sẽ xảy ra nếu tấn công nhà vua mà!
+43|Ngươi sẽ phải trả giá đắt!
+44|Chính phủ Thế giới sẽ không dung thứ cho sự tàn bạo này!
+45|Đồ mục sư nhà quê!
+46|Sự kiện này sau đó được biết đến là Cuộc Cách mạng Đơn độc của Vương quốc Sorbet.
+47|THÁNH ĐỊA MARY GEOISE
+48|Có vẻ vua của Vương quốc Sorbet đã bị thay rồi.
+49|Lạ nhỉ. Do ai vậy?
+50|Kuma! Kuma!
+51|- Vua Kuma! - Kuma!
+52|Kuma! Kuma!
+53|Không thể từ chối mong muốn của người dân,
+54|Kuma trở thành vị vua vẫn sống trong nhà thờ cũ.
+55|Vua Kumachi!
+56|Lưng tôi đau quá!
+57|Tôi nghĩ mọi người có thể thôi trêu tôi được rồi.
+58|Người thực sự điều hành đất nước từ cung điện là ông Bulldog.
+59|Tôi chỉ là bù nhìn để mọi người yên tâm.
+60|Hồi Vua Bulldog, hai đời trước, chúng ta nghèo,
+61|nhưng tinh thần giàu có.
+62|Dù vậy nghèo vẫn tệ lắm.
+63|Ồ? Bonney-chan đâu rồi?
+64|À, con bé đang tập thể dục ở kia...
+65|Ồ? Con bé đi đâu rồi?
+66|Thể lực! Thể lực!
+67|Tôi từng gặp cô bé đó chưa nhỉ?
+68|Trông cô bé xinh y như Ginny vậy!
+69|Gì cơ?! Ginny á?!
+70|Sao mọi người lại sốc thế?
+71|Vào sinh nhật lần thứ mười, con sẽ ra khơi cùng bố
+72|và ngắm đường chân trời!
+73|Gì cơ?! "Bố" á?
+74|Nên con đang rèn thể lực...
+75|Cái gì?!
+76|Gì vậy?! Cô là Bonney sao?!
+77|Vừa rồi là biến hình kiểu gì vậy?!
+78|Có phải sức mạnh Trái Ác Quỷ không? Con bé ăn từ khi nào?
+79|Kumachi! Tỉnh lại đi!
+80|Có lẽ đây là... Trái Tuổi Tác.
+81|Nhưng con bé lấy nó ở đâu ra?
+82|Thử làm cho nó xảy ra xem.
+83|Già đi nào! Già đi nào!
+84|Khoan, Bonney! Tôi không chịu nổi nữa!
+85|Vua Kuma! Xin cho thần được yết kiến!
+86|Con bé thật sự thành bà già rồi!
+87|Chết tiệt! Toàn nếp nhăn!
+88|Nhìn này, Kumachi!
+89|Không được. Con không già đi được.
+90|Cô là công chúa Bonney, đúng không?
+91|Ông là ai vậy, ông già?
+92|Tôi là Bulldog. Tôi là trợ lý của cha cô.
+93|Tôi có chuyện quan trọng cần nói với cha cô.
+94|BULLDOG, CỰU VƯƠNG (HAI ĐỜI TRƯỚC) CỦA VƯƠNG QUỐC SORBET
+95|Mẹ tôi đã ở đây rồi.
+96|Conney, cựu thái hậu.
+97|CONNEY, CỰU THÁI HẬU
+98|--Thành thật xin lỗi! --Xin lỗi!
+99|Không sao.
+100|Nhìn đống rác rưởi kinh khủng này!
+101|ĐỘC TÀI ÁC QUỶ
+102|Trên này viết Kuma đốt một ngôi làng và chiếm ngai vàng bằng bạo lực!
+103|Rõ ràng Bekori đứng sau chuyện này.
+104|Tên khốn đó! Đang đi đày mà còn dùng mánh bẩn thỉu!
+105|Hắn có Chính phủ Thế giới chống lưng.
+106|Chắc chắn hắn sẽ quay lại giành ngai vàng.
+107|Có tin chiến hạm đang được chuẩn bị.
+108|Không!
+109|Tôi không muốn hắn quay lại!
+110|Lần này hắn sẽ giết chúng ta mất!
+111|Cuối cùng chúng ta mới được sống yên ổn.
+112|Tôi biết. Nếu hắn quay lại,
+113|tôi sẽ chống trả và tiêu diệt mọi lực lượng hắn tập hợp!
+114|Nhưng khi đó tôi sẽ bị coi là tội phạm. Tôi không thể ở lại đất nước này.
+115|Khi chuyện đó xảy ra, Bulldog-san, tôi muốn ông lên ngôi!
+116|Mình lớn lên rồi!
+117|Và tôi cần ông che chở cho Bonney.
+118|Nhà thờ này sẽ gặp nguy hiểm.
+119|--Được rồi! --Không thành vấn đề.
+120|Tôi sẽ tái tạo môi trường này cho con bé.
+121|Cảm ơn ông.
+122|Bonney, có dịp bố sẽ quay lại, nên con ngoan nhé.
+123|Đó là mẹ tôi.
+124|Bonney, hãy nghe lời Bulldog-san và Conney-san
+125|và ngoan nhé.
+126|Bố đi đâu sao? Con buồn lắm...
+127|Để bảo vệ con và mọi người trong đất nước này, bố phải đi.
+128|Ngươi còn dám quay lại đây!
+129|Hắn đây, Hải Quân!
+130|Giết hắn đi!
+131|Hắn đã cướp Vương quốc Sorbet khỏi tay ta!
+132|Hắn là bạo chúa làm đủ mọi điều tàn ác!
+133|Giết hắn đi!
+134|Ta là vua của đất nước này!
+135|Đương nhiên, sau khi đánh chìm hết tàu và trốn ra biển,
+136|Kuma bị đưa vào danh sách truy nã với tư cách hải tặc.
+137|Vô số hành vi tai tiếng và sức mạnh của anh...
+138|...đã đẩy tiền truy nã lên cao.
+139|Bonney-chan.
+140|Bánh pizza xong rồi.
+141|Con nhớ bố...
+142|Cô xin lỗi, Bonney-chan.
+143|Kuma-san đã cứu đất nước này, anh ấy là anh hùng.
+144|Con không quan tâm! Đó là bố con!
+145|Khi con tròn mười tuổi và khỏi bệnh, con cũng sẽ làm hải tặc!
+146|Con đừng có mà...
+147|Con còn có thể thành người lớn ngay bây giờ!
+148|Từ đó, Kuma đi khắp thế giới...
+149|...tìm cách chữa bệnh cho Bonney.
+150|Anh có biết bệnh này không?
+151|Con bé không thể tiếp xúc ánh sáng tự nhiên.
+152|Gì cơ?! Con bé không ra nắng được sao?!
+153|Thật bi thảm...
+154|Hắn kìa! Một gã có tiền truy nã cao!
+155|Anh là Bartholomew Kuma, đúng không?!
+156|Con gái anh...
+157|Nào!
+158|Này!
+159|Kuma-chan! Cậu làm gì ở đây vậy?!
+160|Iva và Inazuma đã bị bắt giam.
+161|Trong lúc xa nhau, cậu đã thành vua, bạo chúa rồi hải tặc.
+162|Cứ như cậu là một người hoàn toàn khác.
+163|Không ai trong Quân Cách Mạng tin mấy bài báo đó đâu.
+164|Này, Kuma!
+165|Tôi muốn làm đội trưởng Lực lượng Phương Đông. Cậu thấy sao?
+166|Sao lại hỏi tôi, Betty?
+167|Dragon-san nói cho đến khi Kuma cho phép,
+168|vị trí đó sẽ để trống để tưởng nhớ Ginny-sama.
+169|Lực lượng Phương Đông sẽ do một người phụ nữ sắc sảo dẫn dắt sao?
+170|Tôi không phiền.
+171|Yahoo! Hấp!
+172|Các cậu ơi, đội trưởng mới của Lực lượng Phương Đông tới rồi!
+173|Sabo, Koala và mọi người cũng muốn gặp cậu.
+174|Các nhà cách mạng trẻ đang dần mạnh lên.
+175|Giá mà tôi cho cô thấy được.
+176|Tôi mừng cho cậu!
+177|Tôi biết cậu mừng mà.
+178|Có đồng đội thật tuyệt...
+179|Tôi đã thấy chuyện đang diễn ra trên thế giới và thường tự hỏi cô ấy sẽ làm gì.
+180|Tôi muốn quay lại quân đội của cậu, nhưng...
+181|Tôi muốn nói chuyện với cậu về Bonney.
+182|Cậu biết Tiến sĩ Vegapunk, nhà khoa học của Hải Quân chứ?
+183|Ừ.
+184|Có vẻ sau vụ tai nạn hôm trước, ông ấy sẽ chuyển đến phòng thí nghiệm mới.
+185|Bình thường không dễ gặp ông ấy,
+186|nhưng hiện giờ an ninh có vẻ lỏng lẻo.
+187|Cậu nghĩ ông ấy chữa được cho Bonney sao?!
+188|Có thể...
+189|Ông ta là người kỳ quặc, nhưng bị dẫn dắt bởi ham muốn và đáng tin cậy.
+190|Cậu nên gặp ông ấy.
+191|--Bảo trọng nhé, Kuma-chan! --Tạm biệt, Kuma!
+192|Cảm ơn cậu, Dragon! Thật lòng thì tôi suýt bỏ cuộc rồi.
+193|Tôi sẽ đi gặp ông ấy!
+194|Nếu Bonney khỏe lại,
+195|tôi muốn lại chiến đấu cùng cậu!
+196|Hãy để gió số phận đưa chúng ta tới nơi nó muốn, bạn tôi.
+197|Dạ.
+198|--Thượng lộ bình an! --Bảo trọng!
+199|Hãy để gió số phận đưa chúng ta tới nơi nó muốn...
+200|Bonney! Bố về rồi!
+201|Bố!
+202|Bố mạnh quá!
+203|Chà, bố đã nhường con rồi...
+204|Con khỏe không?
+205|Khỏe lắm! Ngày nào con cũng rèn thể lực để có thể ra khơi bất cứ lúc nào!
+206|Tốt! Vậy mình ra khơi thôi!
+207|Thật sao?!
+208|Đây là đâu vậy?
+209|Mình đi khám bác sĩ để kiểm tra trước khi bệnh của con khỏi hẳn.
+210|NHÓM KHOA HỌC HẢI QUÂN, PHÒNG THÍ NGHIỆM 8 (SAU NÀY GỌI LÀ EGGHEAD)
+211|C-Cái gì?!
+212|T-Tôi chưa từng thấy ai như anh!
+213|Tôi cũng đang nghĩ vậy...
+214|Thân hình thật tuyệt vời!
+215|Cho tôi nghiên cứu cơ bắp của anh! Nhân danh khoa học!
+216|Này bố! Cho con xem với!
+217|Nhìn cái đầu kìa. Ghê quá...
+218|Con bé bị bệnh đó hả?
+219|Đúng là nhóc hỗn láo.
+220|Mà tôi không ghét đâu.
+221|Ồ, Vảy Sapphire hả?
+222|Cô bé đã giữ cho nó không lan thêm, giỏi lắm.
+223|Ông thấy sao?
+224|Chữa được!
+225|Ông chắc chứ?!
+226|Ừ.
+227|Yay! Yay! Yay!
+228|Tôi sẽ dùng công nghệ chưa được đưa vào y học lâm sàng!
+229|Cụ thể là tạo ra tế bào gốc rồi cấy ghép.
+230|Nhưng để làm vậy cần rất nhiều thời gian và tiền, như chế tạo một cyborg.
+231|Con bé sẽ thành cyborg sao?!
+232|Chi phí cũng ngang ngửa, tôi nói rồi!
+233|Anh là Buccaneer à?!
+234|Ừ...
+235|Này, tôi đứng về phía Chính phủ đấy!
+236|Tôi tin Dragon.
+237|Máu của tôi khác máu người khác ở chỗ nào?
+238|Tôi chưa đủ mẫu để giải thích chi tiết, nhưng...
+239|Bản sao của tôi sao?!
+240|Đúng vậy!
+241|Tôi đã tìm người phù hợp để làm nền tảng cho lính nhân bản của tôi!
+242|Nếu anh hiến máu và cho phép tôi tạo lính nhân bản,
+243|anh sẽ không phải trả khoản chi phí khổng lồ cho ca điều trị của Bonney.
+244|Anh không có tiền, đúng không?
+245|Dù thế nào tôi cũng không từ chối đề nghị này,
+246|nhưng cho tôi hỏi chúng sẽ làm gì?
+247|Sẽ có những người lính trông giống tôi,
+248|và chúng sẽ làm việc cho Hải Quân sao?
+249|Chính là ý đó!
+250|Anh có thích năng lượng điện từ không?
+251|Nếu một con người bắn ra tia laser,
+252|hải tặc sẽ sốc đến cứng họng!
+253|Chúng ta sẽ dùng sức mạnh khoa học áp đảo để đánh bại lũ ranh con!
+254|Cơ thể cứng cáp của binh lính tôi sẽ làm khiên chặn đạn và cứu người yếu!
+255|Họ sẽ trở thành anh hùng!
+256|Hơn nữa, những chiến binh hùng mạnh đến từ tương lai sẽ...
+257|Dragon nói gì cơ?!
+258|Cậu ấy nói ông là người kỳ quặc, nhưng bị dẫn dắt bởi ham muốn và đáng tin cậy.
+259|Cậu ta nói vậy sao? Đúng là thằng nhóc hỗn xược!
+260|Nếu một ngày nào đó một lính nhân bản giống tôi cứu được mạng ai đó,
+261|thì có lẽ việc tôi được sinh ra không vô ích.
+262|Dragon sẽ nổi điên với những điều khoản này.
+263|Tôi chỉ có lòng biết ơn với cả hai người.
+264|Thật lòng, nếu Bonney sống sót được,
+265|thì ông có là quỷ tôi cũng không quan tâm.
+266|Xin hãy cứu Bonney!
+267|Ông đúng là một vị thánh.
+268|Lính nhân bản là vũ khí.
+269|Và vũ khí được đánh giá bằng số người chúng giết được.
+270|Vegapunk sẽ để cơ hội vàng vuột khỏi tay.
+271|Nhưng tôi có kế hoạch.
+272|Rõ, thưa ngài! Tôi sẵn sàng nghe lệnh!
+273|Thánh nhân ư?
+274|Tôi chỉ là một Pacifist nhút nhát muốn hòa bình.
+275|Tôi thích đấy!
+276|Tôi sẽ dùng nó làm tên cho các chiến binh của tương lai!

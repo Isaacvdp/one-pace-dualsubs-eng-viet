@@ -230,3 +230,17 @@ Keep lines short like subtitles. Keep Japanese honorifics the English subs keep
 | tanuki (Queen and others calling Chopper) | tanuki |
 
 - Yamato to Kaido: con/cha; Kaido to Yamato: ta/con.
+
+## Kuma Cut + Shaved Egghead (fan edits of 1131-1155, arc "Shaved Egghead")
+Most lines reuse the Egghead anime translations; from 1143 on the edit rewords the English.
+
+| English | Vietnamese |
+|---|---|
+| Elbaf (the edit's spelling) | Elbaph |
+| Royal City / Elderly Village / Lawless Area (Sorbet Kingdom) | Thành phố Hoàng gia / Làng Người Già / Khu Vô Pháp |
+| Holy Land | Thánh Địa |
+| Sky Islands / Island Clouds | Đảo Trên Trời / Mây Đảo |
+| Fishman Karate / Fishman Jujutsu | Karate Người Cá / Nhu Thuật Người Cá |
+| Weatheria / Cloud Plant / Coup de Burst / Hákarl / Mother Flame | kept in English |
+
+- Edison speaks a light southern dialect ("tui", "hổng", "nghen").

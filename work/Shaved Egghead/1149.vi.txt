@@ -1,0 +1,226 @@
+1|Stussy...
+2|Là tôi...
+3|Edison!
+4|Tắt rào chắn đi rồi chạy...
+5|Hả?
+6|Không được! Tôi không muốn Mũ Rơm gặp chuyện gì trước khi họ rời đi.
+7|Thật tình... Rào chắn giờ chẳng giúp gì được nữa.
+8|Không chống nổi mấy kẻ có thể vượt qua nó dễ dàng thế này...
+9|Tôi đã cố hết sức để Mũ Rơm trốn thoát rồi.
+10|Phần còn lại họ sẽ tự lo được.
+11|Vậy thì tốt.
+12|Nếu họ không thoát được,
+13|Stella sẽ ghét tôi.
+14|Không, ông ta sẽ không làm vậy đâu.
+15|Nhưng cậu phải đi ngay đi!
+16|Nhưng...
+17|Tôi bối rối quá...
+18|Giờ không còn Stella,
+19|tôi không biết mình sống vì ai nữa...
+20|...nữa...
+21|Jinbe, sao anh vẫn chưa tới?!
+22|Xin lỗi! Sắp đến rồi.
+23|Anh không cần xin lỗi đâu, Jinbe. Bọn tôi đang chạy hết tốc lực rồi.
+24|Cậu vừa nói gì hả, Zoro?! Lát nữa tôi đá cho cậu một trận!
+25|Nhanh lên! Tàu đang bắt đầu tập trung ngoài bờ đông bắc.
+26|Tôi không muốn bị tấn công ngay khi vừa xuống nước!
+27|Vậy đi thôi!
+28|Lão già đó cái gì cũng chém được!
+29|Đừng để lão dùng kiếm!
+30|Concassé!
+31|Xuống địa ngục đi, lão già!
+32|Cái gì--
+33|Phát hiện sinh vật sống...
+34|Bonney!
+35|Bonney!
+36|Whoa!
+37|Hình dạng tương lai của tôi không trụ được lâu...
+38|Thôi nào... Đừng cố quá sức!
+39|Chúng ta không được lơ là!
+40|Lão già khốn kiếp...!
+41|Hả?!
+42|Lão đi đâu vậy?!
+43|Thế Kỷ Trống...
+44|...kết thúc với thất bại của Joyboy.
+45|Ông định lải nhải đến bao giờ nữa, Vegapunk?!
+46|Nó kết thúc, để lại...
+47|...những tàn phá chiến tranh không thể đo đếm, không thể cứu vãn...
+48|Sinh vật đáng ghét!
+49|Thế giới của chúng ta được tạo nên từ một chuỗi các hòn đảo.
+50|Vượt biển rất khó khăn,
+51|nên nhiều người sống cả đời mà không khám phá nền văn hóa nơi khác.
+52|Sao giờ ông ta lại nói điều hiển nhiên?!
+53|Biển đơn giản là quá nguy hiểm.
+54|Nhưng nhận thức chung này về thế giới...
+55|không nhất thiết đúng với thế giới của một nghìn năm trước.
+56|Một thảm họa trong Thế Kỷ Trống...
+57|...đã khiến thế giới...
+58|...chìm xuống biển một lần rồi.
+59|Giờ chúng ta đang sống trên những mảnh vỡ rải rác của các lục địa ngày xưa.
+60|Thế giới chìm xuống biển sao?! Trên những mảnh vỡ rải rác của lục địa sao?!
+61|Thế giới của một thiên niên kỷ trước giờ đã thành đống đổ nát nằm dưới đáy biển.
+62|Người ta tin rằng, thời cổ đại,
+63|thế giới có nhiều lục địa mà chúng ta không có ghi chép nào.
+64|Đây quả là một tiết lộ lớn.
+65|Này! Em đi đâu vậy, Nojiko?
+66|Thế giới đang gặp nguy...
+67|Lát nữa giải thích cho tôi sau.
+68|Em đi kiểm tra vườn quýt.
+69|Nojiko!
+70|Nếu thế giới không hề thay đổi so với quá khứ,
+71|thì không thể xóa sạch dấu vết của cả một thế kỷ khỏi các ghi chép,
+72|Tuy nhiên, mọi chuyện hợp lý hơn nhiều nếu...
+73|các bạn xét rằng chỉ trong một trăm năm, mực nước biển đã dâng lên đến mức đáng kinh ngạc...
+74|hai trăm mét!
+75|Hả?! H... H... Hai trăm mét?!
+76|Ngay cả chiến hạm khổng lồ này cũng chỉ dài sáu mươi mét!
+77|Thảo nào cả thế giới biến mất.
+78|Chết tiệt, các người! Đừng đứng đó nghe diễn thuyết nữa!
+79|Cipher Pol và Seraphim đang rơi từ trên trời xuống kìa!
+80|Cứu họ ngay!
+81|Mấy người nghe ông này nói chưa?! Ổng cứ nghĩ ra chuyện hoài!
+82|Lão già này đúng là buồn cười chết đi được!
+83|Sao có thể như vậy được?!
+84|Làm sao một chuyện như vậy xảy ra được?
+85|Thế giới của chúng ta vẫn còn quá nhiều điều kỳ diệu!
+86|Ngọn núi đó cao khoảng hai trăm mét.
+87|Mực nước biển dâng cao đến vậy sao?
+88|Nghe như địa ngục... Sẽ có bao nhiêu người chết vì chuyện đó?!
+89|Vậy sao mực nước biển lại dâng lên trong thế kỷ đó?
+90|Hợp lý nhất là nguyên nhân do một thiên tai bất ngờ.
+91|Nhưng tôi chắc chắn thảm họa này do con người gây ra.
+92|Làm gì có chuyện đó!
+93|Nếu một đại họa như vậy do các lực lượng tự nhiên gây ra,
+94|thì thảm họa ban đầu phải kéo dài hàng thế kỷ...
+95|và gây ra thiệt hại chậm nhưng liên tục cho thế giới.
+96|Không thể nào! Tôi không tin!
+97|Nhưng dù đo bằng cách nào, khí hậu học, địa chất, khoa học môi trường hay khí quyển,
+98|biến động dữ dội này cũng không thể xảy ra trong vòng một thế kỷ!
+99|Vì vậy, nguyên nhân phải là thứ khác.
+100|Khi tôi phát hiện mực nước biển toàn cầu dâng lên hôm nọ,
+101|tôi đã có câu trả lời.
+102|Tôi đã biết nguyên nhân, và xác nhận được sự tồn tại của nó!
+103|Những Vũ khí Cổ đại đã nhấn chìm thế giới tám trăm năm trước vẫn còn tồn tại,
+104|và chờ ngày được kích hoạt lần nữa!
+105|Nghĩa là, cuộc đại chiến bùng nổ trong Thế Kỷ Trống...
+106|vẫn chưa kết thúc!
+107|Đùa chắc!
+108|Những vũ khí đã nhấn chìm thế giới vẫn còn đâu đó sao?!
+109|Cuộc chiến tám trăm năm trước vẫn đang tiếp diễn sao?
+110|Ở đâu?!
+111|Người của thời đó không còn ai sống cả!
+112|Làm sao một cuộc chiến vẫn tiếp diễn khi chẳng ai biết đến nó, Vegapunk?!
+113|...phải xin lỗi sâu sắc.
+114|Nhưng tôi cần các bạn biết điều này!
+115|Tôi muốn tạo ra một nguồn năng lượng thiết yếu cho sự phát triển tương lai của các ngành công nghiệp thế giới này.
+116|Tuy nhiên, nó vẫn chưa hoàn thiện!
+117|Mother Flame, đỉnh cao nghiên cứu của tôi, vừa đạt đến giai đoạn thực dụng!
+118|Đó là nguồn năng lượng chắc chắn sẽ làm giàu cuộc sống của người dân mọi quốc gia một ngày nào đó!
+119|Tuy nhiên...
+120|...một mảnh của ngọn lửa đó đã bị đánh cắp vào một ngày.
+121|Tất cả là lỗi của tôi.
+122|Đặc vụ Cipher Pol đang ở giữa đảo sao?!
+123|Không thể cứu họ được! Cả hòn đảo đang chìm trong lửa!
+124|Rung dữ quá! Chuyện gì vậy, Edison?!
+125|Tôi cũng sợ lắm.
+126|Hỗn loạn quá...
+127|Phòng thí nghiệm dưới lòng đất của Labophase và đặc vụ Cipher Pol rơi xuống đất.
+128|Chúng ta thua rồi...
+129|Tôi không thể gửi thêm Mây Đảo cho Mũ Rơm nữa.
+130|Rơi xuống là sao?!
+131|Một trong mấy Lão Tinh điên đó đang tiến về phía cô đấy!
+132|Cô phải chạy đi, Stussy. Làm ơn.
+133|Vậy tôi thả Kaku ra được chứ, Edison?
+134|Hả?
+135|Anh ta và Lucci có thể bị trừng phạt vì chuyện này.
+136|Tôi sẽ không để anh ta đuổi theo Mũ Rơm,
+137|nhưng tôi biết rõ anh ta sẽ làm gì tiếp theo.
+138|Tôi hiểu rồi, Stussy.
+139|Tôi xin lỗi vì đã bắt cô trải qua tất cả những chuyện đó...
+140|Các cô cậu từng là bạn mà, đúng không?
+141|Tôi thấy có lỗi vì đã khiến cô phản bội họ.
+142|Nhưng dù sao cô cũng đã giúp chúng tôi.
+143|Cô thật sự quan tâm đến cả họ lẫn chúng tôi.
+144|Cảm thấy giằng xé chứng tỏ cô là con người, Stussy.
+145|Từ giờ hãy sống theo ý cô muốn,
+146|nhưng hứa với tôi là cô sẽ sống sót!
+147|Tôi muốn!
+148|Khoảng hai tuần sau khi ngọn lửa bị đánh cắp,
+149|chúng tôi nhận được tin về một tia chớp dữ dội trên bầu trời Lulusia...
+150|Lulusia...
+151|tiếp theo là thông tin cho biết vương quốc đã biến mất không dấu vết.
+152|Ai đó đã phá hủy Lulusia sao?!
+153|Hơn nữa, sau đó, chúng tôi quan sát được dấu hiệu một trận động đất toàn cầu sắp xảy ra.
+154|Là một nhà khoa học, và tự hào về thành quả của mình...
+155|Đó là do một trong các Vũ khí Cổ đại gây ra sao?!
+156|Chỉ có Mother Flame mới tạo ra được lượng năng lượng khổng lồ như vậy!
+157|Vương quốc Lulusia biến mất rồi sao?!
+158|Chúng ta chưa nhận được thông tin nào như vậy.
+159|Xác minh ngay lập tức!
+160|Rõ, thưa ngài!
+161|Ngọn lửa tôi tạo ra...
+162|...đã được dùng để kích hoạt một Vũ khí Cổ đại!
+163|Tôi hoàn toàn không biết ai đã làm việc đó,
+164|nhưng kết quả đã nói lên tất cả!
+165|Tôi đồng lõa trong việc cướp đi nhiều sinh mạng.
+166|Vì vậy, tôi cảm thấy mình có trách nhiệm cá nhân! Tôi thật sự xin lỗi!
+167|Thảm họa nhân tạo từng nhấn chìm thế giới này...
+168|...đã được chứng minh là có thể xảy ra.
+169|Vegapunk! Đó không phải lỗi của ông!
+170|Hả?!
+171|Vậy Pluton là...
+172|Momonosuke-sama!
+173|Ta yêu cầu ngươi chú ý lời nói!
+174|Đã rõ. Tôi xin lỗi.
+175|Trong quá khứ, từng có ba Vũ khí Cổ đại,
+176|và Joyboy muốn truyền chúng lại cho các thế hệ tương lai.
+177|Sao ông ta làm vậy? Ông ta muốn thế giới chìm thêm sao?
+178|Ai là ác, ai là thiện?!
+179|Sẽ có lúc mọi câu trả lời trở nên rõ ràng!
+180|Ông sẽ nghẹn đấy!
+181|Tôi đã bảo rồi mà, đồ ngốc...
+182|Và tôi cảnh báo, khoảnh khắc đó sẽ đến khi chúng ta tới sát bờ vực thế giới chìm xuống!
+183|Thế Kỷ Trống vẫn còn đầy bí ẩn.
+184|Nhưng có những người đã biết toàn bộ sự thật!
+185|Ông thật sự định tiết lộ hết sao,
+186|Vegapunk!
+187|băng của Vua Hải Tặc.
+188|Hải tặc ư?!
+189|Tại sao?!
+190|Tại sao bí mật của thế giới lại nằm trong tay hải tặc?!
+191|Quá nguy hiểm!
+192|Hả?
+193|Khoan đã.
+194|Lạ thật.
+195|Stella, sao cô biết tôi đã đánh cắp Mother Flame?
+196|Đã tắt đồng bộ rồi. Lẽ ra cô không phát hiện ra tôi được!
+197|Tôi biết cô là kẻ nói dối và diễn viên tệ hại!
+198|Lúc đó...
+199|York!
+200|Tất cả là do các người làm sao?!
+201|Cậu thật sự bị sốc!
+202|Cô nhận được tin về Lulusia và quan sát dữ liệu sao?
+203|Thế nghĩa là sao?
+204|Khi nào?
+205|Dòng thời gian không khớp!
+206|Cô biết Chính phủ sẽ làm gì sao?
+207|Nhưng nếu vậy thì tôi đã hiểu sai hết rồi!
+208|Ông ấy sẽ không làm chuyện nửa vời như chỉ giấu ốc sên truyền phát đâu!
+209|Ngũ Lão Tinh
+210|Tôi biết ốc sên truyền phát ở đâu!
+211|Cô chắc chứ?
+212|Chắc chắn!
+213|Ốc sên truyền phát đang ở trong Fabriophase,
+214|...được Người Khổng Lồ Sắt bảo vệ!
+215|Không xong! Không có gì hiệu quả cả!
+216|Tại sao những người biết sự thật lại lặng lẽ biến mất mà không nói với ai?
+217|Tại sao họ không hành động?
+218|Ray-san.
+219|Ông uống nhiều quá.
+220|Giờ tôi cũng chỉ là một ông già thôi.
+221|Chẳng giống cậu chút nào khi kiệt sức thế này...
+222|Mà cậu nói với họ nhiều quá, Vegapunk...
+223|Người già như chúng ta nên giữ kín bí mật...
+224|đừng phá hỏng niềm vui của bọn trẻ, đồ ngốc...
+225|Đúng không, Roger?
+226|Cứ để bọn trẻ vui chơi...

@@ -1,0 +1,277 @@
+1|Nika?
+2|Đúng vậy, ngài ấy là thần tượng của tôi.
+3|Ngài ấy xuất hiện giữa trời xanh cùng tiếng cười và nhịp điệu này.
+4|Này, Bonney!
+5|Bonney!
+6|Bonney!
+7|Trời ạ!
+8|Đừng gọi tôi là Bonney!
+9|Thuy-ền tr-ưởng!
+10|Rồi rồi, thuyền trưởng!
+11|Hòn đảo ngay trước mặt đây! Kumachi chắc chắn ở đó!
+12|Hả? Cô chắc chứ?!
+13|Tôi khá chắc đấy!
+14|Nhưng vấn đề là Hải Quân cũng ở đây...
+15|Bố!
+16|Đi thôi, các cậu!
+17|Xuống tàu!
+18|Là băng Bonney!
+19|Có lệnh bắt giữ chúng trên toàn hạm đội!
+20|Nghe nói chúng để lại người già bị thương và trẻ em nằm la liệt!
+21|Cái gì?!
+22|Chỉ nhắm vào kẻ yếu! Đúng là lũ cặn bã!
+23|Bắn!
+24|Tránh đường cho tôi!
+25|Age Skewer!
+26|Kumachi! Bố ở đâu?! Ra đây đi!
+27|Một người đàn ông khổng lồ? Có, tôi vừa thấy ở rìa thị trấn!
+28|--Thuyền trưởng Bonney! --Có người thấy Kumachi!
+29|Tôi đến ngay!
+30|--Ở đâu?! --Ông ấy nói là hướng kia!
+31|Được rồi!
+32|Chúng ta không được gặp nhau.
+33|Bonney, hãy hiểu cho bố.
+34|Đừng tìm bố.
+35|Sao bố không ở đó chứ?!
+36|Thôi nào, giờ chúng ta đều là hải tặc cả rồi, cứ thong thả tìm đi, thuyền trưởng.
+37|Nika à?
+38|Vậy tôi cũng muốn đi tìm Nika!
+39|Khi gặp bố,
+40|bố sẽ vui nếu tôi nói đã tìm thấy Nika ở một hòn đảo nào đó.
+41|Trong khi đó ở East Blue...
+42|Gomu Gomu...
+43|Rìu chiến!
+44|Sau khi đánh bại băng Arlong, một nhánh của băng Hải Tặc Người Cá,
+45|Mũ Rơm Luffy nổi lên như một hải tặc.
+46|Yay! Tôi có tiền truy nã rồi!
+47|MŨ RƠM LUFFY
+48|Tôi sẽ đến Loguetown.
+49|Loguetown? Để làm gì?
+50|À thì... Nhân tiện, ai quản vùng đó vậy?
+51|Đại tá Smoker.
+52|ĐÃ ĐÁNH BẠI BĂNG ARLONG
+53|Jinbe, Jinbe! Đoán xem cậu ta là em của ai nào!
+54|Đáp án là em trai tôi!
+55|Cái gì?! Thằng nhóc hạ băng Arlong là em của anh sao?!
+56|Buồn cười thật, Dragon...
+57|Con của hai ta đều thành hải tặc...
+58|Đây là những quy tắc sắt đá của hải tặc!
+59|Muốn cướp gì thì cướp!
+60|Cướp!
+61|Chỉ cướp của kẻ xấu!
+62|Đừng giúp người khác!
+63|Đừng!
+64|Trừ khi họ cần!
+65|Thế này à?
+66|Đúng rồi! Chắc là tô son như vậy!
+67|Ừ! Tôi lớn rồi!
+68|Nếu không tô gì lên má, bố có thể không nhận ra tôi.
+69|Và...
+70|...tôi nên nổi tiếng!
+71|Thế thì chắc chắn bố sẽ để ý đến tôi!
+72|Đúng không, bố?
+73|EGGHEAD, TÂN THẾ GIỚI
+74|Tôi thấy chuyện này rợn người.
+75|Tôi không ngạc nhiên.
+76|Việc sản xuất lính nhân bản đang suôn sẻ, giống như các cải tạo của anh.
+77|Mà này, anh có nghe về cậu bé đã tuyên chiến với Chính phủ Thế giới chưa?
+78|Bắn hạ lá cờ đó.
+79|Rõ.
+80|Cái gì?! Nó là con của Dragon?!
+81|Dù sao anh cũng sẽ thấy ký ức của tôi, nên giấu cũng vô ích.
+82|Dù trùng hợp hay không, nó cũng chống lại Chính phủ bằng sức mạnh cao su.
+83|Nó giống hệt Nika, người hùng của tôi.
+84|Anh nói đúng.
+85|Gomu Gomu...
+86|...Giant JET Shell!
+87|THRILLER BARK, GRAND LINE
+88|Nhiệm vụ của ta là tiêu diệt từng người các ngươi, nhưng...
+89|Hãy giao cho ta đầu của Mũ Rơm Luffy.
+90|Miễn là họ có hắn, Chính phủ sẽ không bận tâm.
+91|Phản bội đồng đội ư...?!
+92|Bọn tao từ chối!
+93|Tiếc thật.
+94|Ursa Shock!
+95|Vậy thì cứ lấy đi...
+96|Nhưng không phải đầu của cậu ấy!
+97|Tôi xin ngài, hãy lấy mạng tôi thay cho cậu ấy!
+98|Luffy là người sẽ trở thành Vua Hải Tặc!
+99|Nếu ngươi thật sự định thế chỗ cậu ta,
+100|thì ngươi phải chịu đựng nỗi đau của cậu ta theo đúng nghĩa đen.
+101|Thế này thì ngay cả ta cũng ngất mất.
+102|Cậu ta có những người bạn tốt.
+103|Quả không hổ là con trai anh,
+104|Dragon!
+105|Reng, reng, reng... Cạch.
+106|Thất Vũ Hải, triệu tập bắt buộc!
+107|Từ chối thì danh hiệu sẽ bị thu hồi!
+108|Đừng làm quá lên. Chuyện gì vậy?
+109|Người cầm cờ của thế hệ mới, Portgas D. Ace, đã có lịch hành quyết công khai.
+110|Nghĩa là sẽ có chiến tranh với băng Râu Trắng!
+111|Chiến tranh với Râu Trắng ư?
+112|Tôi nhất định sẽ kịp có mặt.
+113|QUẦN ĐẢO SABAODY
+114|Đồ ăn chưa ra à?!
+115|Sắp hết rồi!
+116|Mang thêm pizza cho tôi!
+117|Có vẻ họ đang nấu nhanh hết mức rồi, thuyền trưởng.
+118|Cứ thế này thì không kịp mất!
+119|Thuyền trưởng! Nếu cô làm ầm lên, Hải Quân sẽ...
+120|Đây sẽ là lần cuối ta thấy cô bé.
+121|Con bé đã trở thành một hải tặc khá cứng cáp...
+122|...Bonney
+123|Có hải tặc đánh Thiên Long Nhân!
+124|"Cửa hàng Nô lệ"?!
+125|Ai đã làm gì Thiên Long Nhân?!
+126|Đó là điều cấm kỵ toàn thế giới.
+127|Và gần Tổng bộ Hải Quân nữa.
+128|Đó là hành động tự sát!
+129|Lại là băng Mũ Rơm!
+130|Họ định bảo vệ một người cá và một nàng tiên cá sao?!
+131|Nhìn đi, Mũ Rơm Luffy.
+132|Đây có lẽ là một hành động phản nghịch...
+133|...mà chưa ai làm nổi...
+134|...suốt nhiều thế kỷ!
+135|Khoan, PX-1.
+136|Dragon.
+137|Iva-chan.
+138|Thứ lỗi vì tôi biến mất không một lời.
+139|Để làm dấu tích cho sự tồn tại của mình, tôi sẽ lặng lẽ để lại...
+140|Bonney...
+141|và tương lai của cậu bé này.
+142|Tôi thậm chí không thể...
+143|...cứu được một người bạn nào của mình!
+144|Không phải vậy đâu.
+145|Đây mới chỉ là trình độ của Tân Thế Giới.
+146|Băng của cậu vẫn còn quá sớm.
+147|Đừng đến đây vội.
+148|Một ngày nào đó trong tương lai...
+149|...cậu sẽ là người cứu thế giới.
+150|Một công tắc tự hủy?!
+151|Các người sợ Kuma đến mức nào chứ?!
+152|Các người biến ông ấy thành vũ khí người chết chóc.
+153|Các người đứng đầu hệ thống quyền hạn mà!
+154|Nhưng nếu ông ấy nổi điên khi ở ngoài tầm ra lệnh,
+155|ai sẽ ngăn ông ấy và bằng cách nào?
+156|Ừm...
+157|Dừng ngay sự hỗn xược đó. Ngươi chỉ là một nhà khoa học làm thuê hèn mọn.
+158|Vậy thì, đổi lại việc cài thứ đó vào ông ấy, hãy để ông ấy giữ lại một chút ý chí tự do!
+159|Tôi đã phát minh một mạch não có thể chuyển đổi giữa các nhân cách!
+160|Nếu các vị cho tôi thử...
+161|Ta đã ra lệnh cho ngươi, Vegapunk.
+162|Các ngươi sẽ không để lại cho hắn chút ý chí tự do nào!
+163|Ta cũng là nhà khoa học. Ngươi không lừa được ta đâu.
+164|Nhưng như vậy Kuma
+165|và Bonney sẽ không bao giờ gặp lại nhau được...!
+166|Cạch.
+167|Tôi cảm kích tấm lòng của anh, Vegapunk.
+168|Cái gì?! Không thể nào anh nghe được cuộc nói chuyện đó.
+169|Ai đã cho tôi thính giác siêu phàm vậy?
+170|CÔNG LÝ
+171|Được rồi! Hôm nay là ngày anh mất đi ý chí tự do.
+172|Tôi chỉ biết anh hai năm, nhưng chúng ta đã vui biết bao!
+173|Đúng vậy.
+174|Tôi nghĩ nhiệm vụ đầu tiên của anh sẽ là trận chiến với băng Râu Trắng.
+175|Họ đã ra lệnh triển khai hàng loạt lính nhân bản.
+176|Tôi muốn anh lập trình cho tôi một nhiệm vụ sau đó.
+177|Bảo vệ con tàu của băng Mũ Rơm?!
+178|Cho đến khi một người trong băng quay lại, tôi muốn bảo vệ mái nhà của họ.
+179|Tôi sẽ không còn ở đó để thấy sự trưởng thành của họ nữa, nhưng...
+180|Anh kỳ vọng gì ở thằng nhóc đó?
+181|Trong hành động của cậu bé có điều gì đó làm lay động tận gốc con người tôi.
+182|Nika chỉ là một huyền thoại.
+183|Nhưng tôi đã khắc vào Bonney...
+184|...những câu chuyện về một chiến binh cưỡi trên nhịp điệu giải phóng và mang nụ cười đến cho tất cả.
+185|Nếu có một người hùng sẽ thay đổi thế giới này một cách triệt để...
+186|Tôi tin đó sẽ là cậu ấy.
+187|Một nhà cách mạng đặt cược vào một hải tặc...
+188|Anh chọn khá là một con ngựa ô đấy.
+189|Mâu thuẫn đó là bằng chứng cho nhân tính của anh.
+190|Giờ thì, cung cấp vật liệu cho nghiên cứu khoa học của tôi đi.
+191|Chúng ta đã có thỏa thuận.
+192|Khi đẩy chúng ra khỏi người, anh có mất ký ức không?
+193|Không, nó giống như một bản sao.
+194|Nhưng nó sẽ biến mất khi bị chạm vào.
+195|Không sao. Tôi đã tạo ra một hệ thống cho phép tôi nghiên cứu nó từ xa.
+196|Đặt nó ngay đó.
+197|Nào, sẽ nhanh thôi.
+198|Đây chỉ là một quy trình lâm sàng. Tôi là nhà khoa học.
+199|Vậy đây là...
+200|...cuộc đời của mình...
+201|Mình đã làm phiền bao nhiêu người rồi?
+202|Làm phiền người khác!
+203|Đúng vậy, sống là làm phiền người khác!
+204|Kumachi, em bị bắt làm nô lệ từ khi nào?
+205|Hồi em bốn tuổi.
+206|Kumachi!
+207|Vì chị hơn em bốn tuổi nên chị phải cho em ăn!
+208|Kumachi!
+209|Kumachi!
+210|Kumachi!
+211|Kumachi! Kumachi!
+212|Em no rồi!
+213|Em no rồi...!
+214|Em... no rồi...
+215|Em vui quá.
+216|Bố ơi!
+217|Bố!
+218|Bố ơi!
+219|Bố!
+220|Lũ khốn đó...
+221|Lạ lắm sao?
+222|Chắc giờ mẹ đã ở trên thiên đàng.
+223|Này, Kuma. Cậu mạnh đấy.
+224|Hãy chịu đựng! Chịu đựng và sống sót!
+225|Tại sao ạ? Con nghĩ chết đi có khi còn tốt hơn...
+226|Chiến binh Giải phóng sẽ đến!
+227|Ngài sẽ đến cứu con!
+228|Ai vậy?
+229|Con không chịu nổi nữa...
+230|Tôi không chịu nổi!
+231|Tôi không muốn...
+232|...mất thêm ai nữa!
+233|Nika?
+234|Đúng vậy, ngài ấy là thần tượng của tôi.
+235|Liệu anh ấy có đến giải thoát cho tôi nữa không?!
+236|Đôi tay cậu đã giải phóng con người.
+237|Đó là Đôi Tay Giải Phóng!
+238|Tôi sẵn lòng chấp nhận...
+239|Bố!
+240|...mọi số phận!
+241|Nika, Thần Mặt Trời!
+242|Một ngày nào đó, ngài sẽ đến đưa con ra khỏi đây...
+243|...dưới ánh mặt trời, đến với tự do của biển cả!
+244|Cô chắc chứ?
+245|Tôi chắc chắn mà.
+246|Không thể chờ nổi! Và con muốn đi thật nhiều chuyến nữa!
+247|Từ hồi còn nhỏ,
+248|Tôi muốn trở thành người hùng cứu giúp những ai bị áp bức và đau khổ.
+249|Kuma!
+250|Kumachi!
+251|Kuma!
+252|Kuma!
+253|Kumachi!
+254|Bố ơi!
+255|Chữa được rồi!
+256|Bố!
+257|Con vui quá!
+258|Cảm ơn anh.
+259|Làm phiền người khác!
+260|Đúng vậy, sống là làm phiền người khác!
+261|Cái chết của anh sẽ làm phiền...
+262|...với tất cả những ai từng yêu thương anh!
+263|Nghe tôi nói đây, Kuma.
+264|Anh là người hùng...
+265|Của Bonney!
+266|Và của tất cả chúng ta!
+267|Cảm ơn nhé!
+268|Này, Vegapunk.
+269|Vâng, tôi biết rồi.
+270|Nika?
+271|Đúng vậy, ngài ấy là thần tượng của tôi.
+272|Liệu anh ấy có đến giải thoát cho tôi nữa không?!
+273|Cảm ơn anh...
+274|...vì đã cứu Bonney.
+275|Khi gặp con bé, anh nói giúp tôi điều này nhé?
+276|Tôi chúc con bé một...
+277|...sinh nhật lần thứ mười.

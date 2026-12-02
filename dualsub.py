@@ -152,7 +152,8 @@ def sung_lines(dialogue):
         starts.setdefault(round(seconds(f[1]) * 10), []).append(i)
     romaji, pairs = set(), set()
     for i, f in dialogue.items():
-        if f[3].strip().lower() != "on top" or not f[9].startswith(r"{\i1}"):
+        # Italics may come after other tags: "{\fad(100,100)\blur4}{\i1}" in fan edits.
+        if f[3].strip().lower() != "on top" or not re.match(r"(?:\{[^}]*\})*?\{[^}]*\\i1", f[9]):
             continue
         t = round(seconds(f[1]) * 10)
         partners = [j for k in (t - 1, t, t + 1) for j in starts.get(k, ())
@@ -584,10 +585,12 @@ def anime_english(arc, video_dir):
 
 def find_video(video_dir, arc, ep, src):
     """Match by chapter range ("Chapter 700-701", "[700-701]"), else by "Dressrosa 01"."""
+    videos = [v for v in sorted(video_dir.iterdir()) if v.suffix.lower() in (".mkv", ".mp4")]
+    if src.name.startswith("[Anime]"):  # "One Piece - 1145-6 ..." holds anime episodes 1145 and 1146
+        return next((v for v in videos if (m := ANIME_EPISODE.search(v.name)) and int(m.group(1)) == ep), None)
     m = re.search(r"\]\[(\d+(?:-\d+)?)\]", src.name)
     patterns = [re.compile(rf"(?<![\d-]){m.group(1)}(?![\d-])")] if m else []
     patterns.append(re.compile(rf"{re.escape(arc)} 0*{ep}\D", re.I))
-    videos = [v for v in sorted(video_dir.iterdir()) if v.suffix.lower() in (".mkv", ".mp4")]
     for pattern in patterns:
         for v in videos:
             if pattern.search(v.name):
@@ -1199,6 +1202,16 @@ def main():
         anime.parent.mkdir(parents=True, exist_ok=True)
         anime.write_text("This arc's videos are regular anime episodes, not One Pace: episodes keep the "
                          "anime's numbers and the English comes from the videos.\n", encoding="utf-8")
+    # Fan edits of anime episodes (Kuma Cut, Shaved Egghead) are cut already and bring One Pace's
+    # font: nothing is cut out of them and their English keeps its own look.
+    fan_edit = WORK / args.arc / "fan-edit"
+    if folder_is_anime and not fan_edit.exists():
+        videos = [v for v in sorted(args.video_dir.iterdir()) if v.suffix.lower() in (".mkv", ".mp4")]
+        if any("impress" in a["file_name"].lower() for a in video_info(videos[0]).get("attachments", [])):
+            fan_edit.write_text("This arc's videos are fan edits of anime episodes: already cut, with One "
+                                "Pace's font. Nothing is cut out and the English isn't restyled.\n", encoding="utf-8")
+    if fan_edit.exists():
+        args.keep_songs = args.anime_font = True
     episodes = parse_episodes(args.episodes, args.arc)
     # An arc can have both: regular anime episodes keep the anime's numbers (Egghead 1086-1155),
     # One Pace's own episodes are numbered from 1 (Egghead 01-22).

@@ -1,0 +1,274 @@
+1|Sorbet Kingdom, South Blue
+2|Going back 30 years ago.
+3|This is the Sorbet Kingdom in the South Blue.
+4|Eight years after the God Valley Incident.
+5|Heave ho...
+6|Help me, Kumachi.
+7|You got it.
+8|I feel much better.
+9|Thank you.
+10|Who's next?
+11|Me.
+12|My back hurts and I can't sleep well.
+13|Help me again.
+14|You've always been a great help, Kumachi.
+15|I've been attending this church since your father's time.
+16|So I was surprised when all of you suddenly disappeared...
+17|We were relieved when you came back.
+18|I'm sure your parents are happy somewhere,
+19|knowing that their son has become a great pastor.
+20|Bartholomew Kuma (Age 17), Pastor
+21|The pain is gone!
+22|Thank you so much.
+23|What a blessing.
+24|He'll remove any kind of pain...
+25|They're indeed Miracle Hands.
+26|Hey, Kumachi. Can't you do this on weekdays, too?
+27|No! Just Sundays!
+28|You don't even pay for this. You're so shameless, you old codgers!
+29|Here comes the mean Ginny!
+30|Oh, shut up!
+31|This is not a campground or a hospital!
+32|Go away!
+33|She has such a foul mouth, but since she's so pretty...
+34|Ginny (Age 21)
+35|Men from the town never stop asking her out!
+36|Don't change the subject!
+37|Well, she's already got Kumachi.
+38|What?
+39|Oh, I think we nailed it.
+40|You can't deceive us.
+41|We're not living longer for nothing.
+42|That's enough!
+43|If you're done here, go home already!
+44|Don't be so mean, Ginny.
+45|Seeing Kumachi's face helps us relax.
+46|Glad to hear that.
+47|You're being too sweet to them!
+48|I'd pay Kumachi as much as I could...
+49|But it's already hard enough to get by because of the Heavenly Tribute...
+50|And now we've got this new king.
+51|King Bekori is famously cold and heartless.
+52|If we fall ill, we can't pay the Heavenly Tribute...
+53|And then he'll lock us up!
+54|How terrible.
+55|I heard that an old man who was jailed the other day starved to death.
+56|Starved!
+57|The king won't even feed prisoners. What a skinflint.
+58|But he sucks up to the Celestial Dragons. He's really despicable.
+59|Old people who are poor can't survive.
+60|We have to be healthy, or we'll die.
+61|If it's a minor ailment or pain, I can take it away for you.
+62|Come every week.
+63|- Are you sure? - We appreciate it, Kumachi.
+64|This is all we can give you...
+65|Eat it with Ginny later.
+66|Thank you!
+67|Goodbye!
+68|Please help us again!
+69|Yeah, see you next week!
+70|How can you do this to yourself every week?
+71|They don't even know that you're suffering.
+72|There's no other choice...
+73|The mass of pain and suffering...
+74|...won't just disappear until someone accepts it.
+75|If left untouched, it'd return to the person it came from.
+76|Most importantly, I feel delighted...
+77|...to see everyone happy.
+78|I'm sorry for worrying you.
+79|I'll train harder and become stronger...
+80|That's not the issue.
+81|I'm okay now.
+82|You sure?
+83|They gave us some food, right? Let's eat.
+84|Yay! Mealtime!
+85|Let's eat!
+86|Let's eat.
+87|Yummy!
+88|Hey, Ginny.
+89|If it's sunny tomorrow, can we go somewhere?
+90|Sounds good! How about a barbecue?
+91|It's right around the time for the salmon run,
+92|so maybe by the river?
+93|Yeah. Let's do that.
+94|Ya-hoo! Can't wait!
+95|25 Years Ago
+96|Time rolled on, but when Kuma was 22...
+97|Thank you as always.
+98|Good morning, Kumachi.
+99|Good morning, Ginny.
+100|Do you want me to make some coffee?
+101|Yeah.
+102|I love the coffee you make!
+103|It'll be ready soon.
+104|I've got an idea!
+105|Let's get married, Kumachi!
+106|What?!
+107|No!
+108|What?!
+109|Why?! Let's just get married!
+110|I know you really love me!
+111|I promise I'll make you happy!
+112|I know I'll be happy, but...
+113|I'm the only one who has Buccaneer blood!
+114|My wife doesn't!
+115|Let her and my boy go!
+116|Your mother's dead...
+117|Please understand, Ginny.
+118|I don't want to bring you misery.
+119|Kumachi!
+120|L-Look!
+121|Another article about the Freedom Fighters.
+122|They've incited protests in various countries
+123|and have been placed on the wanted list!
+124|Dragon. He's so cool.
+125|I'm sure he's thought of as a hero.
+126|I want to go out to the sea someday and devote my life...
+127|...to saving others, too.
+128|Just like Nika, the Warrior of Liberation.
+129|Hey! Are you here?!
+130|Who is it? It's still early in the morning.
+131|Hi, Kuma!
+132|Sorry to bother you this early.
+133|What's up?
+134|It's the lovely Ginny!
+135|We caught a huge haul today. Please take some fish!
+136|Oh! Thanks, Gyogyo!
+137|Ouch!
+138|She's mad at you.
+139|Dummy.
+140|And then 22 years ago,
+141|a major incident took place in the Sorbet Kingdom.
+142|Royal City, Sorbet Kingdom
+143|Wait!
+144|What are you doing?!
+145|Kuma (Age 25)
+146|Release those you kidnapped!
+147|Who is this big loser?
+148|He's a pastor from the South.
+149|You're just a pastor, stay out of this!
+150|Are you trying to defy the Royal Army?!
+151|Kumachi, help!
+152|Don't move, old bag!
+153|Hey, Father!
+154|I'm sure you heard that the laws have changed.
+155|Now we're free to use people from the South however we want.
+156|You're turning them into slaves?!
+157|Stop it right now!
+158|K-Kumachi!
+159|It's His Majesty's policy.
+160|We'll drive them to work hard.
+161|Until they die.
+162|Stop!
+163|Damn you!
+164|You crossed the line!
+165|You rebels!
+166|Enslaving you isn't enough!
+167|I'm gonna kill you!
+168|What's that?!
+169|It's an unforgivable sin!
+170|Your Majesty.
+171|This policy is not well received among the people of the kingdom.
+172|Won't the people resist?
+173|Don't worry.
+174|People tend to be easily swayed by labels.
+175|Soon, they'll start looking down on the South.
+176|Right...
+177|Starting today, only the north part of the island is the Sorbet Kingdom.
+178|The amount of the Heavenly Tribute to be paid to the Government...
+179|...is determined by the number of citizens.
+180|Thus, the South, with its many old people who can't pay much Heavenly Tribute,
+181|Sorbet Kingdom
+182|Kuma's Church
+183|Castle and Royal City
+184|Elderly Village
+185|Lawless Area
+186|is dragging us down.
+187|Castle and Royal City
+188|Sorbet Kingdom
+189|If we cut them off, this kingdom will become rich.
+190|Kuma's Church
+191|Elderly Village
+192|Lawless Area
+193|It's that easy...
+194|Prison
+195|Why are you guys in here, too?
+196|We ran amok, saying we wanted you back...
+197|They beat the hell out of us.
+198|We did something out of character...
+199|But it felt good.
+200|This is wrong...
+201|Just because you're living in the South, you'll be enslaved...
+202|Kumachi...
+203|Ginny. This country is turning into a place where the poor suffer harsh discrimination.
+204|King Bekori is the Celestial Dragons' puppet.
+205|This policy was put in his head from above.
+206|If we want to rebel against this country,
+207|we must be determined to fight the World Government.
+208|Who are you people?!
+209|Your Majesty! Please evacuate!
+210|I won't let you escape. You stupid Celestial Dragon wannabe!
+211|How sickening!
+212|D-Don't tell me you're...
+213|Thanks to outside intervention,
+214|the Sorbet Kingdom narrowly avoided that evil policy.
+215|The king has given in!
+216|The slave policy is repealed!
+217|Thank goodness! I don't wanna live in such a country.
+218|Seems like your favorite guy really created a scene.
+219|I'm sure you'll like him at first sight, Dragon.
+220|Kuma! Ginny! You guys were caught!
+221|I'm here to get you out!
+222|What?! Iva-chan?!
+223|Big Bro?!
+224|And that man you're with...
+225|Dragon?!
+226|Hey, Kuma!
+227|If you're still the same man you were then,
+228|join us to change the world together!
+229|Okay!
+230|I'm going, too!
+231|Heehaw!
+232|The Freedom Fighters, who transformed people's anger at governments into protests,
+233|decided to take up arms...
+234|...in response to the advent of the Pirate Era and the tragedy of Ohara.
+235|Adding Kuma to their twin pillars of Dragon and Ivankov,
+236|they transformed themselves into the Revolutionary Army,
+237|which would become infamous throughout the world.
+238|We still don't have enough money.
+239|Like mercenaries, we'll help those who aspire to rebel to overthrow their kings.
+240|Those who wish to join will be taught how to use weapons and fight with them.
+241|Eventually, I want it to be a huge army spread across the world.
+242|When did you learn how to use weapons, Dragon?
+243|I spent a short time in the Marines.
+244|Unfortunately, I couldn't find any "justice" there.
+245|Both the Marines and the Revolutionary Army...
+246|...just want to help people.
+247|I'm with you to the end, Dragon.
+248|Me too!
+249|You won't regret it.
+250|Oh! You returned, Kumachi!
+251|I was worried about you all.
+252|I'll be back to see you from time to time.
+253|How sweet.
+254|Is anybody sick or hurt?
+255|And eight more years passed.
+256|14 years ago, in a certain kingdom...
+257|Revolutionary Army Captain, Eastern Forces, Ginny
+258|Kumachi! Kumachi!
+259|Kumachi! Kumachi!
+260|You look happy, Ginny-san.
+261|Oh, is it showing?
+262|Because tomorrow...
+263|...we'll meet up with Kumachi's group.
+264|I really can't wait!
+265|I wish I were Captain Kuma.
+266|He's loved by everyone's crush.
+267|What? You've got a crush on me?!
+268|Ew! You snotty brats!
+269|So harsh.
+270|Baltigo, Revolutionary Army Headquarters
+271|Dragon-san! Dragon-san!
+272|Ginny's been...
+273|...abducted?!
+274|I'm sorry! The enemy caught us off guard...

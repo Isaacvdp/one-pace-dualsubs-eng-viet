@@ -1,0 +1,269 @@
+1|Tôi xin cậu, Vegapunk!
+2|Hãy cùng tôi nghiên cứu Thế Kỷ Trống!
+3|Thế giới này có một bóng tối quá sâu để làm ngơ!
+4|Để nghiên cứu cần cả kiến thức từ các lĩnh vực khác nữa.
+5|Làm ơn, cậu phải giúp tôi!
+6|Như cậu thấy đấy, giờ tôi là nhà khoa học của Chính phủ.
+7|Tôi không thể cung cấp dữ liệu cho cậu.
+8|Cậu bị bắt bao nhiêu lần rồi? Chắc chắn cậu đã nằm trong tầm ngắm của Chính phủ!
+9|Cậu hiểu vì sao họ giữ cậu sống chứ?
+10|Họ thả cậu đi lại tự do để lần ra đồng bọn của cậu!
+11|Rút lui ngay đi.
+12|Vậy còn "bóng tối" thì sao?
+13|Không ai có thể đo được thiện ác của quá khứ!
+14|Từng có một người mang họ "D" bị giết ngay trước mặt tôi.
+15|Chuyện xảy ra bất ngờ...
+16|Nó lớn lên cùng tôi, ở bên tôi từ khi tôi sinh ra...
+17|Anh ấy là anh trai tôi.
+18|Tên thật của tôi là Clou D. Clover.
+19|Lời nói dối lúc đó đã giữ cho tôi sống sót.
+20|A... Anh ấy chỉ là bạn tôi thôi!
+21|Không ai...
+22|Không ai trên đời này phải chết chỉ vì nói ra tên mình!
+23|Có những ghi chép lịch sử đang bị xóa bỏ một cách bí mật...
+24|Tôi sẽ không giúp cậu, và tôi sẽ quên là cậu từng nói chuyện này.
+25|Hãy hết sức cẩn thận ngoài kia.
+26|Vegapunk!
+27|Tôi sẽ làm mọi điều cần thiết để tìm ra sự thật!
+28|Tiếng nói của quá khứ sẽ được lắng nghe!
+29|Nghe tin chưa?!
+30|Nghe nói Buster Call đang được phát lệnh nhắm vào Ohara ở West Blue!
+31|Tôi muốn tận mắt thấy cuộc tàn sát!
+32|Là về Clover, nhà khảo cổ!
+33|Có vẻ Chính phủ Thế giới cuối cùng cũng nắm được bằng chứng về ông ta!
+34|Sẽ không ai dám nghiên cứu Thế Kỷ Trống nữa!
+35|Đúng là một tấm gương điển hình!
+36|Tôi xin cậu, Vegapunk!
+37|Nghe nói có một đứa trẻ Ohara thoát được Buster Call!
+38|Hả?!
+39|Họ đưa cả đứa trẻ nhỏ thế này vào danh sách truy nã sao?
+40|Chắc chắn các người có thời gian để trốn...
+41|Clover!
+42|Các người chết hết chỉ để bảo tồn kho sách đồ sộ này cho tương lai sao?!
+43|Thật vô lý!
+44|Phải điên đến mức nào mới...
+45|dám liều chết chắc chắn để tiếp tục nghiên cứu?!
+46|Có người từng nói với tôi rằng tiếng nói của quá khứ sẽ được lắng nghe...
+47|Lịch sử do kẻ chiến thắng viết nên.
+48|Tiếng nói của những kẻ bại trận, chìm sâu dưới đáy biển, gần như không nghe thấy.
+49|Nhưng sự thật, được tìm ra bằng hy sinh to lớn...
+50|giờ đã được truyền đến thế giới.
+51|Tôi cầu nguyện buổi phát sóng này, cho đến lúc này, đã đến được tai mọi người an toàn.
+52|Này, còn chờ gì nữa?! Phóng đi thôi!
+53|Không, không làm vậy được!
+54|Lão ngựa đó sẽ lại tấn công bọn mình!
+55|Chính vì vậy mà chúng ta không thể rời đi!
+56|Tôi biết con tàu này có bộ tăng tốc đủ phóng chúng ta đi một ki-lô-mét.
+57|Nhưng nếu con quái vật đó làm chậm vận tốc tiếp cận của chúng ta dù chỉ một chút,
+58|chúng ta sẽ lệch quỹ đạo!
+59|Gió đang thổi về hướng bắc! Gió xuôi sẽ làm giảm lực nâng,
+60|và theo ước tính của tôi, tàu sẽ không tới được mặt nước,
+61|mà đâm xuống đất!
+62|Nói cách khác, trừ khi diệt được lão già đó...
+63|Hả?!
+64|Hả?
+65|Atlas?!
+66|Lợn rừng, rắn, chim và robot khổng lồ?!
+67|Chuyện gì vậy, Phó Đô đốc Hound?!
+68|Không biết... Tôi chưa nghe gì về chuyện này!
+69|Robo khổng lồ!
+70|Đó là một Người Khổng Lồ Sắt sao?!
+71|Joyboy.
+72|Tôi vui quá. Được gặp lại cậu.
+73|Tôi đang nói với ông đấy!
+74|Cậu đang nói về ai vậy?
+75|Cậu đi đi.
+76|Kẻ thù của cậu là kẻ thù của tôi...
+77|Ôi, tôi vui quá...
+78|Tôi lại được chiến đấu vì cậu.
+79|Joyboy!
+80|Tuyệt quá! Cậu nói được sao!
+81|Trừ khi nghiền nát nó thành từng mảnh nhỏ...
+82|Bài phát biểu của Vegapunk sẽ không kết thúc, có vẻ vậy.
+83|Joyboy đang gặp nguy hiểm...
+84|Tôi phải bảo vệ ông ấy!
+85|Được rồi, anh em!
+86|Cho tàu chạy đi!
+87|Này! Thứ đó đứng về phía chúng ta không, Mũ Rơm?
+88|Ừm, không biết nữa...
+89|nhưng nó nói là sẽ bảo vệ người tên Joyboy này.
+90|Là ai vậy?
+91|"Nói" sao?!
+92|Tôi có nghe gì đâu!
+93|Hả? Thật sao?
+94|Đừng để chúng chạy thoát! Tiếp tục bắn!
+95|Thật dại dột nếu chỉ nghe kể về cuộc chiến 900 năm trước từ một phía.
+96|Lịch sử phải được xem xét từ nhiều góc nhìn.
+97|Giá mà tôi có thêm thời gian.
+98|có những thế lực đang chuyển động mà không ai ngăn được nữa!
+99|Nó đang nạp năng lượng! Nó sắp bắn thứ gì đó!
+100|Hả...?
+101|Coi chừng, Robo!
+102|Aaahhh! Robo!
+103|Đó là vũ khí 900 năm tuổi! Tất nhiên là không hiệu quả!
+104|Peter! Nghiến nát nó giữa hai hàm đi!
+105|Chặn buổi phát sóng lại!
+106|Không thể thoát khỏi ta đâu,
+107|Kuma! Bonney!
+108|Cô không sao chứ, Lilith?!
+109|S-Sao ngươi làm vậy với Lilith?!
+110|Chăm sóc Lilith nhé!
+111|Hả...?
+112|Cái gì?!
+113|Gì vậy? Atlas?
+114|Cất cánh đi! Tôi sẽ dọn mọi thứ cản đường!
+115|Cậu nói vậy là sao?!
+116|Quyền truy cập của Lilith bị cắt rồi! Chỉ còn Atlas thôi!
+117|Thôi nào, Atlas! Nói với bọn tôi đi, chuyện gì vậy?!
+118|Này!
+119|Zoro! Đưa Lilith vào trong!
+120|Tôi làm đây!
+121|Jinbe?!
+122|Đi thôi!
+123|Nếu không hành động nhanh, chúng ta sẽ hối hận!
+124|Brook! Làm đi!
+125|Như ngài muốn, Zoro!
+126|Coup De...
+127|...Burst!
+128|Sunny!
+129|Bám chặt vào! Đi xuống đây!
+130|Không!
+131|Khoan đã...
+132|Liệu bọn mình có tới nơi không?!
+133|Cậu định hy sinh bản thân sao...?
+134|Không... Dịch vụ này miễn phí.
+135|Hả...?
+136|Chúng ta sẽ tới nơi...
+137|ngay tới mặt nước!
+138|Không, cậu không được làm vậy với chúng tôi, Atlas!
+139|Không đúng!
+140|Atlas đi rồi!
+141|Giờ tôi là Vegapunk duy nhất trên đời!
+142|Không, vẫn chưa...
+143|Không khi Stella vẫn còn lải nhải!
+144|25 năm trước,
+145|hải tặc Gol D. Roger cuối cùng đã hoàn thành chuyến vòng quanh thế giới đầu tiên.
+146|Và ông cùng băng của mình chắc chắn đã nghe thấy...
+147|...tiếng nói thuần khiết nhất của quá khứ.
+148|C-Cái gì?!
+149|"Gol D." là sao?
+150|Vậy nên,
+151|Tôi nghĩ giờ mọi người đều đã nhận ra,
+152|nhưng đây là dự đoán của tôi về tương lai.
+153|Chúng ta sẽ chặn nó ngay lập tức!
+154|Tất nhiên rồi.
+155|Ôi không, không, không...
+156|Giờ tôi gỉ hết rồi...
+157|Đây là thời điểm thích hợp, đúng không?
+158|Joyboy...
+159|Tôi sẽ dùng nó.
+160|Bắn!
+161|Đừng chạm vào móng vuốt! Chúng có độc!
+162|Bọn tôi cũng đâu muốn vậy!
+163|Nhưng nó không chịu dừng!
+164|Nó cứ lao tới, đến phút cuối cùng!
+165|Saturn!
+166|Nếu có một món nợ tôi phải thanh toán...
+167|thì là với ngươi!
+168|Nhóc hải tặc!
+169|Ngươi sẽ là kẻ đầu tiên chết!
+170|Ngươi dám...!
+171|...tôi Tự Do Nhất!
+172|Bonney?!
+173|Ngài Saturn!
+174|Tao sẽ xử mày!
+175|Đúng rồi, Bonney! Làm đi!
+176|Một ngày nào đó, ký ức về Thế Kỷ Trống sẽ trỗi dậy!
+177|Thực tế, những vũ khí đã nhấn chìm mọi lục địa trong một thảm họa nhân tạo...
+178|...vẫn còn tồn tại đến ngày nay, theo ý đồ của ai đó.
+179|Những mưu đồ của lịch sử và số phận dường như đòi xóa sổ...
+180|những hậu duệ cuối cùng của các chủng tộc hiếm!
+181|Ngươi có phải là Buccaneer không?!
+182|Máu của tôi khác người khác ở chỗ nào?
+183|Nghe nói ngày xưa có một "Vùng đất của các Vị Thần" trên Red Line.
+184|Ngươi là Lunarian, đúng không?
+185|Chính phủ sẽ trả một trăm triệu beri cho thông tin!
+186|Phải nói thật, ngươi rợn người thật!
+187|Nhìn kìa, nó có ba mắt!
+188|Là Nika!
+189|Đúng là đồ nhái thảm hại!
+190|Saturn!
+191|Ha, đồ khốn!
+192|Đi theo các Nika!
+193|Sao ông dám làm vậy với bố tôi?!
+194|Các ngươi chỉ có hai lựa chọn: nô lệ hoặc cái chết.
+195|Đó là phán quyết của lịch sử.
+196|Sao ông dám làm vậy với mẹ tôi?!
+197|Chính ta cũng là kẻ thí nghiệm thuốc lên mẹ ngươi.
+198|Các người không thể là thần được...
+199|Nhưng thần có thật!
+200|Bonney. Là mẹ đây!
+201|Người đó sẽ xuất hiện và cứu con!
+202|Và anh hùng cũng có thật!
+203|Ước gì ba chúng ta được sống cùng nhau!
+204|Bao lần tôi đã nghĩ thà chết còn hơn cô đơn!
+205|Nhưng không... con sẽ sống!
+206|Vì bố mẹ con...
+207|muốn tôi được hạnh phúc!
+208|Ngoan, ngoan nào. Con gái ngoan!
+209|Này, Kumachi...
+210|Tôi vui quá.
+211|Tôi cũng vậy.
+212|Bonney.
+213|Vì đã được sinh ra.
+214|Đồ côn trùng đáng nguyền rủa, tất cả các ngươi!
+215|Biến đi!
+216|Giải Phóng...
+217|Nếu có chuyện gì xảy ra,
+218|tôi thật lòng mong tất cả các bạn giữ an toàn.
+219|Dù chuyện gì xảy ra,
+220|tôi tin vào trí tuệ con người!
+221|Tôi tin vào khoa học!
+222|Đã 25 năm kể từ khi Roger chết.
+223|Đã hai năm kể từ khi Râu Trắng chết.
+224|Nhưng sự sụp đổ của những huyền thoại này chỉ là màn mở đầu của một kỷ nguyên mới!
+225|Vì vậy...
+226|những ai không chịu khuất phục trước mọi sự áp bức...
+227|có thể, thật mỉa mai...
+228|lại là những người gần sự thật nhất!
+229|Đánh bay hắn rồi!
+230|Này! Bonney!
+231|Làm tốt lắm!
+232|Nhìn kìa.
+233|Đó là tàu của mấy cậu đúng không?!
+234|Sunny!
+235|Rơi-- chết-- cứu-- rơi-- chết-- cứu!
+236|Hoặc không, có lẽ Roger đã sắp đặt để mọi chuyện diễn ra như vậy.
+237|Các ngươi muốn kho báu của ta sao?
+238|Cứ mách đi!
+239|Hãy tìm nó đi!
+240|Mọi thứ vẫn nằm đúng nơi tôi để lại!
+241|Không có gì đảm bảo người Joyboy muốn cuối cùng sẽ giành được nó.
+242|Ray...
+243|Ông sẽ cảm lạnh đấy.
+244|Rõ.
+245|Vegapunk.
+246|Tôi thích những gì ông nói!
+247|Chuẩn Đô đốc và mấy người kia vẫn chưa về sao?!
+248|Ta không thể đứng yên được!
+249|Sếp! Sếp uống nhiều quá rồi!
+250|Im đi! Tao không say!
+251|Thuyền trưởng!
+252|Chủ tịch Buggy!
+253|Hả?
+254|Chúng tôi không sai!
+255|Hả...?
+256|Chúng tôi đã không nhận ra mình đang đứng trước điều gì!
+257|Hả...?
+258|Tham vọng của ngài không có giới hạn!
+259|Hửửử?
+260|Buggy! Buggy!
+261|Buggy! Buggy! Buggy!
+262|Không được để nó rơi vào tay hải tặc!
+263|Có lẽ nếu chúng ta tìm thấy nó trước...
+264|Vậy ai sẽ bảo vệ dân thường? Một lũ ngu chết tiệt!
+265|Những gì đã được khởi động giờ không thể dừng lại.
+266|Vận mệnh của thế giới giờ nằm...
+267|trong tay người tìm ra nó!
+268|Người giành được...
+269|One Piece!

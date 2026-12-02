@@ -1,0 +1,244 @@
+1|Toàn bộ tàu, chuẩn bị pháo kích!
+2|Rút lui! Rút lui!
+3|Toàn quân, sơ tán khỏi đảo! Lên tàu!
+4|CÔNG LÝ
+5|Chuyện gì xảy ra ở trung tâm đảo vậy?!
+6|Tôi không biết! Cứ làm theo lệnh thôi!
+7|Ngài Saturn! Đô đốc Borsalino!
+8|Nguy hiểm lắm. Xin hãy mau đến tàu của các ngài.
+9|Kizaru và ta sẽ ở lại đây.
+10|Ngay khi chuẩn bị xong,
+11|bắt đầu pháo kích!
+12|Cái gì?! Nhưng...
+13|Đi đi.
+14|Rõ, thưa ngài!
+15|Chẳng phải...
+16|Chẳng phải mọi chuyện sẽ kết thúc nếu các vị giết tôi sao?!
+17|Ngài Saturn!
+18|Egghead...
+19|...chứa những thành quả nghiên cứu mới nhất của mọi lĩnh vực!
+20|Nếu phá hủy nó, tiến bộ khoa học sẽ lùi lại 100 năm!
+21|Thu hồi Buster Call đi!
+22|Làm ơn, Kizaru!
+23|Ngươi còn giấu chúng ta điều gì nữa sao?
+24|Có lẽ điều đó...
+25|...cũng gây rắc rối cho Chính phủ Thế giới.
+26|Chúng ta không cần tiến bộ!
+27|Tôi cầu xin các vị!
+28|Vì nhân loại!
+29|À...
+30|Ta quên nói với ngươi...
+31|Là về con tàu rời đảo hôm qua.
+32|Ta đã ra lệnh truy đuổi và tấn công nó rồi.
+33|Vì có thể có ai đó trên tàu đã biết điều gì về Thế Kỷ Trống.
+34|Để chắc chắn không ai sống sót...
+35|Ta đã cử một chiến hạm.
+36|Sao các người có thể làm vậy?!
+37|Họ không biết gì cả!
+38|Họ là những người vô tội!
+39|Ngươi đã kéo họ vào chuyện này, Vegapunk!
+40|Giống như người dân Ohara, ngươi đã phạm luật...
+41|...khuất phục trước thôi thúc khám phá
+42|và đào sâu vào quá khứ.
+43|Pacifista, ở lại trên đảo!
+44|Các binh sĩ khác, lên tàu của mình!
+45|Ngay khi chuẩn bị xong, chúng ta sẽ bắt đầu pháo kích!
+46|Tàu 54, sẵn sàng!
+47|Tàu 21, sẵn sàng!
+48|Chúng tôi sẵn sàng khai hỏa!
+49|Nhanh lên! Vào Vacuum Rocket!
+50|Trong lúc Vegapunk đang đánh lạc hướng chúng!
+51|Điểm hẹn là cửa sau của Labophase!
+52|Chúng ta sẽ rời Egghead khi mọi người đến đủ!
+53|Rõ!
+54|Sanji! Vegapunk thì sao?!
+55|Đừng lo, Bonney-chan!
+56|Anh sẽ lo cho ông ấy!
+57|Giao cho cậu đấy, Sanji!
+58|Cứ tin tôi!
+59|Nami-san, là anh đây! Tình hình em thế nào?
+60|Bọn em đã ở cửa sau rồi!
+61|Dưới kia ồn ào gì vậy?!
+62|Cái gì?!
+63|Buster Call sao?!
+64|Hòn đảo này xong đời rồi!
+65|Chúng ta còn phải đối mặt với Buster Call bao nhiêu lần nữa?!
+66|Tôi lo cho Stella...
+67|Mau lên!
+68|Chạy thôi! Nhanh lên, mọi người!
+69|Robin!
+70|Mọi chuyện ổn rồi, nên cậu cứ nghỉ ngơi tiếp đi.
+71|Sanji-kun? Luffy đang làm gì vậy?
+72|Cậu ấy ở đó, đúng không?
+73|Franky và Bonney cũng xuống đó rồi!
+74|Cậu ấy không nằm trong tầm mắt anh, nhưng vẫn ổn!
+75|Báo tình hình bên em đi!
+76|Zoro vẫn bị Lucci cầm chân...
+77|Jinbe đang đến đó để chặn lại.
+78|Nếu bỏ Zoro, cậu ấy sẽ lạc mất.
+79|Và...
+80|...Brook đã đi giúp Lilith, người ở lại Sunny.
+81|Nhưng có một vấn đề.
+82|Kế hoạch dùng Vegaforce-01 chở chúng ta từ đây không còn khả thi nữa.
+83|Vì nó đã bị Kizaru phá hủy!
+84|Cái gì?! Vậy làm sao thoát khỏi đây?!
+85|Ừm...
+86|Có vẻ Brook có ý tưởng...
+87|Với tôi thì,
+88|đưa tàu chạy trên đất liền dễ như ăn kẹo!
+89|Tuyệt quá, Bone!
+90|Với cái này, chúng ta sẽ tới cửa sau trong nháy mắt!
+91|Đóng băng Mây Đảo rồi cho tàu trượt trên đó là ý tưởng tuyệt vời!
+92|Được thiên tài vĩ đại nhất thế giới khen thật vinh dự!
+93|Vui quá!
+94|Và làm sao chúng ta dừng lại?
+95|Ồ, tôi chưa nghĩ đến chuyện đó.
+96|Vậy chúng ta sẽ rơi mất!
+97|Anh định làm gì đây?!
+98|Tôi phải làm sao đây, Lilith-san?!
+99|Mau nghĩ ra cái gì đi!
+100|Rào chắn ở Labophase vẫn còn.
+101|Toàn bộ tàu!
+102|Mục tiêu là khu đô thị của Egghead.
+103|Phá hủy nhà máy trung tâm và thành phố tương lai!
+104|Khai hỏa!
+105|Khoan! Chúng tôi chưa lên tàu!
+106|C-Cẩn thận Pacifista!
+107|Egghead...
+108|Rời Fabiriophase, hướng đến Labophase. Chúng ta đang khởi hành.
+109|Được rồi!
+110|Đi nào, Vacuum Rocket!
+111|Phóng!
+112|Cái quái gì thế này?! Nhanh quá!
+113|Thời gian di chuyển là 32 giây.
+114|Thánh Kiếm Murakumo.
+115|Kizaru chết tiệt!
+116|Bonney-chan! Anh đến đây!
+117|Pacifista.
+118|Bắn chết Bonney và Kuma...
+119|...đi!
+120|Thật là tuyệt hảo!
+121|Đứa con gái mà hắn hy sinh bản thân để cứu...
+122|...giờ lại bị chính bản sao của hắn giết. Thật là ngu xuẩn tột cùng.
+123|Một kết cục xứng đáng cho con sâu bọ như cô ta...
+124|Đó là đỉnh cao của sự ngu xuẩn!
+125|Bố...
+126|Bonney!
+127|Khi nghe tin con trở thành hải tặc,
+128|điều tồi tệ nhất lóe lên trong đầu bố.
+129|Theo lệnh của Hải Quân, các Pacifista mang hình dạng cha ngươi...
+130|...bắn ngươi...
+131|...mà không nhận ra ngươi là con gái!
+132|Bonney-chan!
+133|Tôi không ăn nổi nữa...
+134|Này! Hắn là Mũ Rơm đúng không?!
+135|Ôi không... tôi không cử động nổi, no quá...
+136|Bắt hắn ngay! Hắn là một Tứ Hoàng!
+137|Phá hủy tàu thoát thân thất bại...
+138|L-Liên lạc với ngài Kizaru...
+139|Và báo ngài ấy là chúng đang hướng đến Egghead!
+140|Nhìn bọn chúng đánh nhau kìa!
+141|Đúng như tờ báo nói!
+142|Hắn tiêu hóa hết chỗ đồ ăn đó rồi sao?!
+143|Hắn có thể nuốt chửng ta nếu ta lại gần...
+144|Vậy hắn không phải con người sao?
+145|Suýt nữa thì toi!
+146|Ôi không! Chúng ta sắp bị nhấn chìm trong lửa!
+147|Chúng ta không thể ở lại hòn đảo này nữa!
+148|Dù hắn là một Tứ Hoàng, tất cả cùng làm thì được!
+149|Đếm đến ba, chúng ta sẽ còng Hải Lâu Thạch vào hắn!
+150|Một, hai, ba!
+151|Lên tàu!
+152|Mau lên! Mau lên!
+153|Egghead tiêu rồi!
+154|Thiêu rụi mọi thứ từ bờ biển! Bắn!
+155|Kuma! Bonney!
+156|Này! Nghe tôi không, Atlas?!
+157|Bắn gia đình ngu ngốc đó, một lần cho xong!
+158|Atlas! Nói với Bonney!
+159|Bonney-chan.
+160|Tôi hiểu rồi, Stella!
+161|Bonney...
+162|Atlas!
+163|Đừng bắn!
+164|Bố...
+165|Giúp bọn con thoát...
+166|...khỏi hòn đảo này!
+167|Hửm? Sao vậy?!
+168|Tôi nghĩ mình nghe thấy một giọng nói...
+169|Hả?
+170|Làm sao nghe được gì trong tiếng ồn điếc tai này?
+171|Để cứu...
+172|N-Này, nhìn các Pacifista kìa!
+173|Sao chúng quay về phía này?!
+174|Các Pacifista nổi loạn rồi!
+175|Tôi chỉ có một mối lo.
+176|Bonney.
+177|Tôi lo rằng...
+178|...cậu có thể bị chính người cha yêu quý giết chết.
+179|Kuma ư?!
+180|Tôi lo rằng...
+181|...cậu sẽ làm hại đứa con gái yêu quý bằng chính đôi tay mình.
+182|Đó là bi kịch tôi không thể để xảy ra!
+183|Vì thế tôi đã...
+184|...lập trình một thứ vào toàn bộ các đơn vị giống Kuma.
+185|Vậy nên...
+186|...dù ông ấy bị quyền lực cao nhất thế giới ra lệnh,
+187|dù ông ấy bị cả thế giới quay lưng,
+188|Bonney?!
+189|Kuma sẽ luôn...
+190|...đứng về phía con!
+191|Đây chỉ là mong muốn ích kỷ của tôi!
+192|Vậy nên,
+193|...tôi biết rõ...
+194|...có những hậu quả không thể tránh...
+195|...khi làm một việc như vậy!
+196|Vegapunk!
+197|Chết tiệt! Vegapunk!
+198|Loại bỏ chúng đi, Kizaru.
+199|Ngay lập tức!
+200|Kizaru?!
+201|Chết tiệt!
+202|Ta sẽ chém cả hai người làm đôi.
+203|Sẽ không đau đâu, Bonney.
+204|Mũ Rơm.
+205|Hắn ở đâu?!
+206|Bụng no, sức mạnh đầy!
+207|Càng lúc càng vui!
+208|Bonney-chan, em ổn chứ?!
+209|Hòn đảo đang lúc lắc!
+210|Chúng ta có vấn đề lớn hơn!
+211|Ngăn các Pacifista lại!
+212|Vegapunk.
+213|Vegapunk
+214|Vegapunk! Chạy thôi!
+215|Ông sẽ bị giết!
+216|Nhịp điệu này...
+217|Nika!
+218|Phải, anh ấy là người hùng của tôi.
+219|Anh ấy sẽ đến trong tiếng cười, nhún nhảy theo nhịp điệu này.
+220|...Bonney
+221|Vậy là cháu chưa nhận ra...
+222|Tôi cũng không chắc cho đến khi tận mắt thấy.
+223|Chính Mũ Rơm Luffy mà Kuma đã để mắt đến
+224|là Nika, Thần Mặt Trời!
+225|CÁI GÌ
+226|Kuma đã đúng...
+227|Buster Call là vô ích.
+228|Vì có những người khắp thế giới đã chờ đợi cậu ấy...
+229|...suốt nhiều thế kỷ!
+230|Chúng ta đang ở ngoài bờ đông bắc! Có một con tàu khổng lồ đang tiến đến!
+231|Chắc chắn là bọn họ!
+232|Nhưng tôi tưởng họ đã giải tán hơn 100 năm trước!
+233|Sao họ lại ở đây?!
+234|Có dừng lại không?!
+235|Không, cứ xông lên!
+236|Chúng đang tiến về phía này!
+237|Bắn!
+238|Chết tiệt! Sao Người Khổng Lồ lại ở đây?!
+239|Chúng cứ hỏi "Sao", Dorry!
+240|Chúng không biết mọi thứ trên đời này đều có lý do sao, Brogy?!
+241|Bọn ta đến vì ngươi, Mũ Rơm!
+242|Thần Mặt Trời!
+243|Khẩn cấp!
+244|Băng Hải Tặc Người Khổng Lồ đã xuất hiện!
