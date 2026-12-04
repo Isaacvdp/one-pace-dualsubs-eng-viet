@@ -789,12 +789,14 @@ def vi_font_files(name):
         files = [f for d in folders if d.is_dir() for f in d.iterdir() if f.suffix.lower() in (".ttf", ".otf")]
         try:
             from PIL import ImageFont
-            def family(f):
+            def names(f):
                 try:
-                    return ImageFont.truetype(str(f), 10).getname()[0]
+                    return ImageFont.truetype(str(f), 10).getname()
                 except OSError:
-                    return None
-            found = [f for f in files if family(f) == name]
+                    return None, None
+            # Only the four normal styles: Arial Narrow and Arial Black also call themselves "Arial",
+            # and a player could pick Narrow for a line that asks for plain Arial.
+            found = [f for f in files if names(f) in {(name, s) for s in ("Regular", "Bold", "Italic", "Bold Italic")}]
         except ImportError:  # no Pillow: match on the file name, e.g. arial.ttf, ariali.ttf
             stem = name.lower().replace(" ", "")
             found = [f for f in files if re.fullmatch(re.escape(stem) + r"(bd|i|bi|z)?", f.stem.lower())]
