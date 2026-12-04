@@ -775,6 +775,36 @@ def dialogue_fonts():
     return paths
 
 
+_vi_font_files = {}
+
+
+def vi_font_files(name):
+    """The installed files of the Vietnamese line's font (regular, bold, italic), to put in the mkv.
+    Players without the font (Jellyfin on a TV) otherwise draw it in a stand-in that mangles the
+    Vietnamese accents, and Jellyfin's web players wait for a fallback font before showing the line."""
+    if name not in _vi_font_files:
+        import os
+        folders = [Path(os.environ.get("WINDIR", r"C:\Windows")) / "Fonts",
+                   Path(os.environ.get("LOCALAPPDATA", "")) / "Microsoft" / "Windows" / "Fonts"]
+        files = [f for d in folders if d.is_dir() for f in d.iterdir() if f.suffix.lower() in (".ttf", ".otf")]
+        try:
+            from PIL import ImageFont
+            def family(f):
+                try:
+                    return ImageFont.truetype(str(f), 10).getname()[0]
+                except OSError:
+                    return None
+            found = [f for f in files if family(f) == name]
+        except ImportError:  # no Pillow: match on the file name, e.g. arial.ttf, ariali.ttf
+            stem = name.lower().replace(" ", "")
+            found = [f for f in files if re.fullmatch(re.escape(stem) + r"(bd|i|bi|z)?", f.stem.lower())]
+        if not found:
+            print(f"  ! font {name!r} isn't installed here, so it can't go into the video: "
+                  "TVs will show the Vietnamese in a stand-in font")
+        _vi_font_files[name] = found
+    return _vi_font_files[name]
+
+
 def extract_english(video, tracks, folder):
     """Write the video's own English .ass track into folder; None if it has none."""
     english = sorted((t for t in tracks if t["type"] == "subtitles" and t["codec"] == "SubStationAlpha"),
@@ -1018,6 +1048,11 @@ def mux(arc, ep, src, args):
     # One Pace's mkvs bring their own fonts; mp4s and anime releases (restyled to Impress BT) don't.
     if not info.get("attachments") or args.anime and not args.anime_font:
         for font in dialogue_fonts():
+            cmd += ["--attachment-mime-type", "font/ttf", "--attach-file", str(font)]
+    # The Vietnamese line's own font goes in too, so it looks the same everywhere (TVs, Jellyfin).
+    attached = {a.get("file_name", "").lower() for a in info.get("attachments", [])}
+    for font in vi_font_files(args.font):
+        if font.name.lower() not in attached:
             cmd += ["--attachment-mime-type", "font/ttf", "--attach-file", str(font)]
     cmd += ["--track-order", ",".join([f"0:{t}" for t in others] + ["1:0"] + [f"0:{t}" for t in subs])]
     cuts = song_cuts(arc, video, src, args.video_dir, info) if args.anime and not args.keep_songs else []
